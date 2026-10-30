@@ -1,0 +1,59 @@
+# Bước dữ liệu (Mục 4.1 của bài). Chạy: rlfe-ids run configs/data_pipeline.yaml
+description: Tiền xử lý + chia tập + tập con 500 luồng cho mọi bộ dữ liệu
+runs:
+- name: prepare_cic17o
+  command: prepare
+  args:
+    ds: cic17o
+- name: split_cic17o
+  command: split
+  args:
+    ds: cic17o
+- name: select500_cic17o
+  command: select
+  args:
+    ds: cic17o
+    n: 500
+    q: 10
+- name: prepare_cse18
+  command: prepare
+  args:
+    ds: cse18
+- name: split_cse18
+  command: split
+  args:
+    ds: cse18
+- name: select500_cse18
+  command: select
+  args:
+    ds: cse18
+    n: 500
+    q: 10
+- name: prepare_cse18o
+  command: prepare
+  args:
+    ds: cse18o
+- name: split_cse18o
+  command: split
+  args:
+    ds: cse18o
+- name: select500_cse18o
+  command: select
+  args:
+    ds: cse18o
+    n: 500
+    q: 10
+- name: prepare_ciot23
+  command: prepare
+  args:
+    ds: ciot23
+- name: split_ciot23
+  command: split
+  args:
+    ds: ciot23
+- name: select500_ciot23
+  command: select
+  args:
+    ds: ciot23
+    n: 500
+    q: 10

@@ -1,0 +1,17 @@
+# Bảng 4: Euclid vs Mahalanobis (5-shot, CIC-IDS2017, 2.000 luồng)
+defaults:
+  command: rag
+  args:
+    protocol: prefix
+    ds: cic17o
+    k: 5
+    n: 2000
+    server: http://127.0.0.1:8090
+runs:
+- name: euclid
+  args:
+    dist: euclid
+- name: mahalanobis_kb
+  args:
+    dist: mahal
+    cov: kb

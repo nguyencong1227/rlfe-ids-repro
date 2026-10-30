@@ -1,0 +1,22 @@
+# dữ liệu, kết quả chạy, mô hình, checkpoint — KHÔNG đưa vào git (chỉ thư mục ở gốc repo, không ảnh hưởng src/rlfe_ids/data, src/rlfe_ids/models)
+/data/
+/raw/
+/runs/
+/models/
+/checkpoints/
+*.pt
+*.pth
+*.safetensors
+*.gguf
+*.parquet
+*.npy
+*.f32
+*.jsonl
+# python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+.pytest_cache/

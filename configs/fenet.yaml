@@ -1,0 +1,41 @@
+# FE-Net (Mục 3.2.3, Hình 6/7). Bản dùng cho MỌI kết quả RAG: fenet_v3 -> runs/fenet_final_cic17o.pt
+# v1/v2/l2 chỉ để tham chiếu (huấn luyện đúng mô tả bài không ổn định).
+defaults:
+  command: train-fenet
+  args:
+    ds: cic17o
+    epochs: 150
+    bs: 32
+    lr: 0.001
+    device: cuda
+runs:
+- name: fenet_v3
+  args:
+    strategy: episodic
+    n_support: 5
+    tag: _v3
+    final_name: cic17o
+    max_hours: 22
+- name: fenet_v1_paper
+  args:
+    strategy: epoch
+    proto_n: 100
+    tag: ''
+    final_name: cic17o_v1
+- name: fenet_v2_refresh
+  args:
+    strategy: refresh
+    proto_every: 500
+    tag: _v2
+    final_name: cic17o_v2
+- name: fenet_l2
+  args:
+    strategy: l2
+    scale: 10.0
+    max_hours: 10
+- name: diag_bn_v1
+  command: diag-bn
+  args:
+    ds: cic17o
+    ckpt: ${RLFE_OUT_DIR}/fenet_ckpt_cic17o.pt
+    threads: 6

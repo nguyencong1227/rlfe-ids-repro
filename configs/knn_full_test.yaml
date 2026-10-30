@@ -1,0 +1,16 @@
+# Đối chứng không LLM: FE-Net + k-NN (k=1,3,5), KB tĩnh 100/lớp, TOÀN BỘ test
+defaults:
+  command: knn-eval
+  args:
+    fenet: cic17o
+    device: cuda
+runs:
+- name: cic17o
+  args:
+    ds: cic17o
+- name: cse18
+  args:
+    ds: cse18
+- name: ciot23
+  args:
+    ds: ciot23

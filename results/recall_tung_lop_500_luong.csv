@@ -1,0 +1,2217 @@
+﻿Tên thí nghiệm,Bộ dữ liệu,Cách lấy nhãn dự đoán,Lớp,Recall của lớp trên 500 luồng,Accuracy toàn bộ 500 luồng,Macro recall
+c17_k0_gram,CIC-IDS2017,nghiêm ngặt (strict),BENIGN,0.0,0.014,0.0667
+c17_k0_gram,CIC-IDS2017,nghiêm ngặt (strict),Bot,0.0,0.014,0.0667
+c17_k0_gram,CIC-IDS2017,nghiêm ngặt (strict),DDoS,0.0,0.014,0.0667
+c17_k0_gram,CIC-IDS2017,nghiêm ngặt (strict),DoS GoldenEye,0.0,0.014,0.0667
+c17_k0_gram,CIC-IDS2017,nghiêm ngặt (strict),DoS Hulk,0.0,0.014,0.0667
+c17_k0_gram,CIC-IDS2017,nghiêm ngặt (strict),DoS Slowhttptest,0.0,0.014,0.0667
+c17_k0_gram,CIC-IDS2017,nghiêm ngặt (strict),DoS slowloris,0.0,0.014,0.0667
+c17_k0_gram,CIC-IDS2017,nghiêm ngặt (strict),FTP-Patator,0.0,0.014,0.0667
+c17_k0_gram,CIC-IDS2017,nghiêm ngặt (strict),Heartbleed,0.0,0.014,0.0667
+c17_k0_gram,CIC-IDS2017,nghiêm ngặt (strict),Infiltration,1.0,0.014,0.0667
+c17_k0_gram,CIC-IDS2017,nghiêm ngặt (strict),PortScan,0.0,0.014,0.0667
+c17_k0_gram,CIC-IDS2017,nghiêm ngặt (strict),SSH-Patator,0.0,0.014,0.0667
+c17_k0_gram,CIC-IDS2017,nghiêm ngặt (strict),Web Attack - Brute Force,0.0,0.014,0.0667
+c17_k0_gram,CIC-IDS2017,nghiêm ngặt (strict),Web Attack - Sql Injection,0.0,0.014,0.0667
+c17_k0_gram,CIC-IDS2017,nghiêm ngặt (strict),Web Attack - XSS,0.0,0.014,0.0667
+c17_k0_gram,CIC-IDS2017,dự phòng (fallback),BENIGN,0.0,0.014,0.0667
+c17_k0_gram,CIC-IDS2017,dự phòng (fallback),Bot,0.0,0.014,0.0667
+c17_k0_gram,CIC-IDS2017,dự phòng (fallback),DDoS,0.0,0.014,0.0667
+c17_k0_gram,CIC-IDS2017,dự phòng (fallback),DoS GoldenEye,0.0,0.014,0.0667
+c17_k0_gram,CIC-IDS2017,dự phòng (fallback),DoS Hulk,0.0,0.014,0.0667
+c17_k0_gram,CIC-IDS2017,dự phòng (fallback),DoS Slowhttptest,0.0,0.014,0.0667
+c17_k0_gram,CIC-IDS2017,dự phòng (fallback),DoS slowloris,0.0,0.014,0.0667
+c17_k0_gram,CIC-IDS2017,dự phòng (fallback),FTP-Patator,0.0,0.014,0.0667
+c17_k0_gram,CIC-IDS2017,dự phòng (fallback),Heartbleed,0.0,0.014,0.0667
+c17_k0_gram,CIC-IDS2017,dự phòng (fallback),Infiltration,1.0,0.014,0.0667
+c17_k0_gram,CIC-IDS2017,dự phòng (fallback),PortScan,0.0,0.014,0.0667
+c17_k0_gram,CIC-IDS2017,dự phòng (fallback),SSH-Patator,0.0,0.014,0.0667
+c17_k0_gram,CIC-IDS2017,dự phòng (fallback),Web Attack - Brute Force,0.0,0.014,0.0667
+c17_k0_gram,CIC-IDS2017,dự phòng (fallback),Web Attack - Sql Injection,0.0,0.014,0.0667
+c17_k0_gram,CIC-IDS2017,dự phòng (fallback),Web Attack - XSS,0.0,0.014,0.0667
+c17_k0_list,CIC-IDS2017,nghiêm ngặt (strict),BENIGN,0.0,0.026,0.0348
+c17_k0_list,CIC-IDS2017,nghiêm ngặt (strict),Bot,0.0,0.026,0.0348
+c17_k0_list,CIC-IDS2017,nghiêm ngặt (strict),DDoS,0.0,0.026,0.0348
+c17_k0_list,CIC-IDS2017,nghiêm ngặt (strict),DoS GoldenEye,0.2727,0.026,0.0348
+c17_k0_list,CIC-IDS2017,nghiêm ngặt (strict),DoS Hulk,0.25,0.026,0.0348
+c17_k0_list,CIC-IDS2017,nghiêm ngặt (strict),DoS Slowhttptest,0.0,0.026,0.0348
+c17_k0_list,CIC-IDS2017,nghiêm ngặt (strict),DoS slowloris,0.0,0.026,0.0348
+c17_k0_list,CIC-IDS2017,nghiêm ngặt (strict),FTP-Patator,0.0,0.026,0.0348
+c17_k0_list,CIC-IDS2017,nghiêm ngặt (strict),Heartbleed,0.0,0.026,0.0348
+c17_k0_list,CIC-IDS2017,nghiêm ngặt (strict),Infiltration,0.0,0.026,0.0348
+c17_k0_list,CIC-IDS2017,nghiêm ngặt (strict),PortScan,0.0,0.026,0.0348
+c17_k0_list,CIC-IDS2017,nghiêm ngặt (strict),SSH-Patator,0.0,0.026,0.0348
+c17_k0_list,CIC-IDS2017,nghiêm ngặt (strict),Web Attack - Brute Force,0.0,0.026,0.0348
+c17_k0_list,CIC-IDS2017,nghiêm ngặt (strict),Web Attack - Sql Injection,0.0,0.026,0.0348
+c17_k0_list,CIC-IDS2017,nghiêm ngặt (strict),Web Attack - XSS,0.0,0.026,0.0348
+c17_k0_list,CIC-IDS2017,dự phòng (fallback),BENIGN,0.0,0.026,0.0348
+c17_k0_list,CIC-IDS2017,dự phòng (fallback),Bot,0.0,0.026,0.0348
+c17_k0_list,CIC-IDS2017,dự phòng (fallback),DDoS,0.0,0.026,0.0348
+c17_k0_list,CIC-IDS2017,dự phòng (fallback),DoS GoldenEye,0.2727,0.026,0.0348
+c17_k0_list,CIC-IDS2017,dự phòng (fallback),DoS Hulk,0.25,0.026,0.0348
+c17_k0_list,CIC-IDS2017,dự phòng (fallback),DoS Slowhttptest,0.0,0.026,0.0348
+c17_k0_list,CIC-IDS2017,dự phòng (fallback),DoS slowloris,0.0,0.026,0.0348
+c17_k0_list,CIC-IDS2017,dự phòng (fallback),FTP-Patator,0.0,0.026,0.0348
+c17_k0_list,CIC-IDS2017,dự phòng (fallback),Heartbleed,0.0,0.026,0.0348
+c17_k0_list,CIC-IDS2017,dự phòng (fallback),Infiltration,0.0,0.026,0.0348
+c17_k0_list,CIC-IDS2017,dự phòng (fallback),PortScan,0.0,0.026,0.0348
+c17_k0_list,CIC-IDS2017,dự phòng (fallback),SSH-Patator,0.0,0.026,0.0348
+c17_k0_list,CIC-IDS2017,dự phòng (fallback),Web Attack - Brute Force,0.0,0.026,0.0348
+c17_k0_list,CIC-IDS2017,dự phòng (fallback),Web Attack - Sql Injection,0.0,0.026,0.0348
+c17_k0_list,CIC-IDS2017,dự phòng (fallback),Web Attack - XSS,0.0,0.026,0.0348
+c17_k0_paper,CIC-IDS2017,nghiêm ngặt (strict),BENIGN,0.0,0.0,0.0
+c17_k0_paper,CIC-IDS2017,nghiêm ngặt (strict),Bot,0.0,0.0,0.0
+c17_k0_paper,CIC-IDS2017,nghiêm ngặt (strict),DDoS,0.0,0.0,0.0
+c17_k0_paper,CIC-IDS2017,nghiêm ngặt (strict),DoS GoldenEye,0.0,0.0,0.0
+c17_k0_paper,CIC-IDS2017,nghiêm ngặt (strict),DoS Hulk,0.0,0.0,0.0
+c17_k0_paper,CIC-IDS2017,nghiêm ngặt (strict),DoS Slowhttptest,0.0,0.0,0.0
+c17_k0_paper,CIC-IDS2017,nghiêm ngặt (strict),DoS slowloris,0.0,0.0,0.0
+c17_k0_paper,CIC-IDS2017,nghiêm ngặt (strict),FTP-Patator,0.0,0.0,0.0
+c17_k0_paper,CIC-IDS2017,nghiêm ngặt (strict),Heartbleed,0.0,0.0,0.0
+c17_k0_paper,CIC-IDS2017,nghiêm ngặt (strict),Infiltration,0.0,0.0,0.0
+c17_k0_paper,CIC-IDS2017,nghiêm ngặt (strict),PortScan,0.0,0.0,0.0
+c17_k0_paper,CIC-IDS2017,nghiêm ngặt (strict),SSH-Patator,0.0,0.0,0.0
+c17_k0_paper,CIC-IDS2017,nghiêm ngặt (strict),Web Attack - Brute Force,0.0,0.0,0.0
+c17_k0_paper,CIC-IDS2017,nghiêm ngặt (strict),Web Attack - Sql Injection,0.0,0.0,0.0
+c17_k0_paper,CIC-IDS2017,nghiêm ngặt (strict),Web Attack - XSS,0.0,0.0,0.0
+c17_k0_paper,CIC-IDS2017,dự phòng (fallback),BENIGN,0.0,0.0,0.0
+c17_k0_paper,CIC-IDS2017,dự phòng (fallback),Bot,0.0,0.0,0.0
+c17_k0_paper,CIC-IDS2017,dự phòng (fallback),DDoS,0.0,0.0,0.0
+c17_k0_paper,CIC-IDS2017,dự phòng (fallback),DoS GoldenEye,0.0,0.0,0.0
+c17_k0_paper,CIC-IDS2017,dự phòng (fallback),DoS Hulk,0.0,0.0,0.0
+c17_k0_paper,CIC-IDS2017,dự phòng (fallback),DoS Slowhttptest,0.0,0.0,0.0
+c17_k0_paper,CIC-IDS2017,dự phòng (fallback),DoS slowloris,0.0,0.0,0.0
+c17_k0_paper,CIC-IDS2017,dự phòng (fallback),FTP-Patator,0.0,0.0,0.0
+c17_k0_paper,CIC-IDS2017,dự phòng (fallback),Heartbleed,0.0,0.0,0.0
+c17_k0_paper,CIC-IDS2017,dự phòng (fallback),Infiltration,0.0,0.0,0.0
+c17_k0_paper,CIC-IDS2017,dự phòng (fallback),PortScan,0.0,0.0,0.0
+c17_k0_paper,CIC-IDS2017,dự phòng (fallback),SSH-Patator,0.0,0.0,0.0
+c17_k0_paper,CIC-IDS2017,dự phòng (fallback),Web Attack - Brute Force,0.0,0.0,0.0
+c17_k0_paper,CIC-IDS2017,dự phòng (fallback),Web Attack - Sql Injection,0.0,0.0,0.0
+c17_k0_paper,CIC-IDS2017,dự phòng (fallback),Web Attack - XSS,0.0,0.0,0.0
+c17_k1_gram,CIC-IDS2017,nghiêm ngặt (strict),BENIGN,0.3213,0.486,0.597
+c17_k1_gram,CIC-IDS2017,nghiêm ngặt (strict),Bot,0.5,0.486,0.597
+c17_k1_gram,CIC-IDS2017,nghiêm ngặt (strict),DDoS,1.0,0.486,0.597
+c17_k1_gram,CIC-IDS2017,nghiêm ngặt (strict),DoS GoldenEye,0.9091,0.486,0.597
+c17_k1_gram,CIC-IDS2017,nghiêm ngặt (strict),DoS Hulk,0.875,0.486,0.597
+c17_k1_gram,CIC-IDS2017,nghiêm ngặt (strict),DoS Slowhttptest,1.0,0.486,0.597
+c17_k1_gram,CIC-IDS2017,nghiêm ngặt (strict),DoS slowloris,0.0,0.486,0.597
+c17_k1_gram,CIC-IDS2017,nghiêm ngặt (strict),FTP-Patator,1.0,0.486,0.597
+c17_k1_gram,CIC-IDS2017,nghiêm ngặt (strict),Heartbleed,0.0,0.486,0.597
+c17_k1_gram,CIC-IDS2017,nghiêm ngặt (strict),Infiltration,1.0,0.486,0.597
+c17_k1_gram,CIC-IDS2017,nghiêm ngặt (strict),PortScan,1.0,0.486,0.597
+c17_k1_gram,CIC-IDS2017,nghiêm ngặt (strict),SSH-Patator,0.0,0.486,0.597
+c17_k1_gram,CIC-IDS2017,nghiêm ngặt (strict),Web Attack - Brute Force,0.4,0.486,0.597
+c17_k1_gram,CIC-IDS2017,nghiêm ngặt (strict),Web Attack - Sql Injection,0.75,0.486,0.597
+c17_k1_gram,CIC-IDS2017,nghiêm ngặt (strict),Web Attack - XSS,0.2,0.486,0.597
+c17_k1_gram,CIC-IDS2017,dự phòng (fallback),BENIGN,0.3213,0.486,0.597
+c17_k1_gram,CIC-IDS2017,dự phòng (fallback),Bot,0.5,0.486,0.597
+c17_k1_gram,CIC-IDS2017,dự phòng (fallback),DDoS,1.0,0.486,0.597
+c17_k1_gram,CIC-IDS2017,dự phòng (fallback),DoS GoldenEye,0.9091,0.486,0.597
+c17_k1_gram,CIC-IDS2017,dự phòng (fallback),DoS Hulk,0.875,0.486,0.597
+c17_k1_gram,CIC-IDS2017,dự phòng (fallback),DoS Slowhttptest,1.0,0.486,0.597
+c17_k1_gram,CIC-IDS2017,dự phòng (fallback),DoS slowloris,0.0,0.486,0.597
+c17_k1_gram,CIC-IDS2017,dự phòng (fallback),FTP-Patator,1.0,0.486,0.597
+c17_k1_gram,CIC-IDS2017,dự phòng (fallback),Heartbleed,0.0,0.486,0.597
+c17_k1_gram,CIC-IDS2017,dự phòng (fallback),Infiltration,1.0,0.486,0.597
+c17_k1_gram,CIC-IDS2017,dự phòng (fallback),PortScan,1.0,0.486,0.597
+c17_k1_gram,CIC-IDS2017,dự phòng (fallback),SSH-Patator,0.0,0.486,0.597
+c17_k1_gram,CIC-IDS2017,dự phòng (fallback),Web Attack - Brute Force,0.4,0.486,0.597
+c17_k1_gram,CIC-IDS2017,dự phòng (fallback),Web Attack - Sql Injection,0.75,0.486,0.597
+c17_k1_gram,CIC-IDS2017,dự phòng (fallback),Web Attack - XSS,0.2,0.486,0.597
+c17_k1_paper,CIC-IDS2017,nghiêm ngặt (strict),BENIGN,0.6295,0.734,0.7963
+c17_k1_paper,CIC-IDS2017,nghiêm ngặt (strict),Bot,0.8,0.734,0.7963
+c17_k1_paper,CIC-IDS2017,nghiêm ngặt (strict),DDoS,1.0,0.734,0.7963
+c17_k1_paper,CIC-IDS2017,nghiêm ngặt (strict),DoS GoldenEye,1.0,0.734,0.7963
+c17_k1_paper,CIC-IDS2017,nghiêm ngặt (strict),DoS Hulk,1.0,0.734,0.7963
+c17_k1_paper,CIC-IDS2017,nghiêm ngặt (strict),DoS Slowhttptest,1.0,0.734,0.7963
+c17_k1_paper,CIC-IDS2017,nghiêm ngặt (strict),DoS slowloris,1.0,0.734,0.7963
+c17_k1_paper,CIC-IDS2017,nghiêm ngặt (strict),FTP-Patator,1.0,0.734,0.7963
+c17_k1_paper,CIC-IDS2017,nghiêm ngặt (strict),Heartbleed,1.0,0.734,0.7963
+c17_k1_paper,CIC-IDS2017,nghiêm ngặt (strict),Infiltration,0.7143,0.734,0.7963
+c17_k1_paper,CIC-IDS2017,nghiêm ngặt (strict),PortScan,1.0,0.734,0.7963
+c17_k1_paper,CIC-IDS2017,nghiêm ngặt (strict),SSH-Patator,1.0,0.734,0.7963
+c17_k1_paper,CIC-IDS2017,nghiêm ngặt (strict),Web Attack - Brute Force,0.3,0.734,0.7963
+c17_k1_paper,CIC-IDS2017,nghiêm ngặt (strict),Web Attack - Sql Injection,0.0,0.734,0.7963
+c17_k1_paper,CIC-IDS2017,nghiêm ngặt (strict),Web Attack - XSS,0.5,0.734,0.7963
+c17_k1_paper,CIC-IDS2017,dự phòng (fallback),BENIGN,0.9934,0.972,0.8938
+c17_k1_paper,CIC-IDS2017,dự phòng (fallback),Bot,1.0,0.972,0.8938
+c17_k1_paper,CIC-IDS2017,dự phòng (fallback),DDoS,1.0,0.972,0.8938
+c17_k1_paper,CIC-IDS2017,dự phòng (fallback),DoS GoldenEye,1.0,0.972,0.8938
+c17_k1_paper,CIC-IDS2017,dự phòng (fallback),DoS Hulk,1.0,0.972,0.8938
+c17_k1_paper,CIC-IDS2017,dự phòng (fallback),DoS Slowhttptest,1.0,0.972,0.8938
+c17_k1_paper,CIC-IDS2017,dự phòng (fallback),DoS slowloris,1.0,0.972,0.8938
+c17_k1_paper,CIC-IDS2017,dự phòng (fallback),FTP-Patator,1.0,0.972,0.8938
+c17_k1_paper,CIC-IDS2017,dự phòng (fallback),Heartbleed,1.0,0.972,0.8938
+c17_k1_paper,CIC-IDS2017,dự phòng (fallback),Infiltration,0.7143,0.972,0.8938
+c17_k1_paper,CIC-IDS2017,dự phòng (fallback),PortScan,1.0,0.972,0.8938
+c17_k1_paper,CIC-IDS2017,dự phòng (fallback),SSH-Patator,1.0,0.972,0.8938
+c17_k1_paper,CIC-IDS2017,dự phòng (fallback),Web Attack - Brute Force,0.6,0.972,0.8938
+c17_k1_paper,CIC-IDS2017,dự phòng (fallback),Web Attack - Sql Injection,0.5,0.972,0.8938
+c17_k1_paper,CIC-IDS2017,dự phòng (fallback),Web Attack - XSS,0.6,0.972,0.8938
+c17_k1_sys,CIC-IDS2017,nghiêm ngặt (strict),BENIGN,0.6262,0.724,0.7761
+c17_k1_sys,CIC-IDS2017,nghiêm ngặt (strict),Bot,0.8,0.724,0.7761
+c17_k1_sys,CIC-IDS2017,nghiêm ngặt (strict),DDoS,0.9259,0.724,0.7761
+c17_k1_sys,CIC-IDS2017,nghiêm ngặt (strict),DoS GoldenEye,1.0,0.724,0.7761
+c17_k1_sys,CIC-IDS2017,nghiêm ngặt (strict),DoS Hulk,1.0,0.724,0.7761
+c17_k1_sys,CIC-IDS2017,nghiêm ngặt (strict),DoS Slowhttptest,1.0,0.724,0.7761
+c17_k1_sys,CIC-IDS2017,nghiêm ngặt (strict),DoS slowloris,1.0,0.724,0.7761
+c17_k1_sys,CIC-IDS2017,nghiêm ngặt (strict),FTP-Patator,0.8182,0.724,0.7761
+c17_k1_sys,CIC-IDS2017,nghiêm ngặt (strict),Heartbleed,1.0,0.724,0.7761
+c17_k1_sys,CIC-IDS2017,nghiêm ngặt (strict),Infiltration,0.5714,0.724,0.7761
+c17_k1_sys,CIC-IDS2017,nghiêm ngặt (strict),PortScan,1.0,0.724,0.7761
+c17_k1_sys,CIC-IDS2017,nghiêm ngặt (strict),SSH-Patator,1.0,0.724,0.7761
+c17_k1_sys,CIC-IDS2017,nghiêm ngặt (strict),Web Attack - Brute Force,0.5,0.724,0.7761
+c17_k1_sys,CIC-IDS2017,nghiêm ngặt (strict),Web Attack - Sql Injection,0.0,0.724,0.7761
+c17_k1_sys,CIC-IDS2017,nghiêm ngặt (strict),Web Attack - XSS,0.4,0.724,0.7761
+c17_k1_sys,CIC-IDS2017,dự phòng (fallback),BENIGN,0.9934,0.97,0.8843
+c17_k1_sys,CIC-IDS2017,dự phòng (fallback),Bot,1.0,0.97,0.8843
+c17_k1_sys,CIC-IDS2017,dự phòng (fallback),DDoS,1.0,0.97,0.8843
+c17_k1_sys,CIC-IDS2017,dự phòng (fallback),DoS GoldenEye,1.0,0.97,0.8843
+c17_k1_sys,CIC-IDS2017,dự phòng (fallback),DoS Hulk,1.0,0.97,0.8843
+c17_k1_sys,CIC-IDS2017,dự phòng (fallback),DoS Slowhttptest,1.0,0.97,0.8843
+c17_k1_sys,CIC-IDS2017,dự phòng (fallback),DoS slowloris,1.0,0.97,0.8843
+c17_k1_sys,CIC-IDS2017,dự phòng (fallback),FTP-Patator,1.0,0.97,0.8843
+c17_k1_sys,CIC-IDS2017,dự phòng (fallback),Heartbleed,1.0,0.97,0.8843
+c17_k1_sys,CIC-IDS2017,dự phòng (fallback),Infiltration,0.5714,0.97,0.8843
+c17_k1_sys,CIC-IDS2017,dự phòng (fallback),PortScan,1.0,0.97,0.8843
+c17_k1_sys,CIC-IDS2017,dự phòng (fallback),SSH-Patator,1.0,0.97,0.8843
+c17_k1_sys,CIC-IDS2017,dự phòng (fallback),Web Attack - Brute Force,0.6,0.97,0.8843
+c17_k1_sys,CIC-IDS2017,dự phòng (fallback),Web Attack - Sql Injection,0.5,0.97,0.8843
+c17_k1_sys,CIC-IDS2017,dự phòng (fallback),Web Attack - XSS,0.6,0.97,0.8843
+c17_k3_paper,CIC-IDS2017,nghiêm ngặt (strict),BENIGN,0.9967,0.972,0.9158
+c17_k3_paper,CIC-IDS2017,nghiêm ngặt (strict),Bot,1.0,0.972,0.9158
+c17_k3_paper,CIC-IDS2017,nghiêm ngặt (strict),DDoS,0.9259,0.972,0.9158
+c17_k3_paper,CIC-IDS2017,nghiêm ngặt (strict),DoS GoldenEye,1.0,0.972,0.9158
+c17_k3_paper,CIC-IDS2017,nghiêm ngặt (strict),DoS Hulk,1.0,0.972,0.9158
+c17_k3_paper,CIC-IDS2017,nghiêm ngặt (strict),DoS Slowhttptest,1.0,0.972,0.9158
+c17_k3_paper,CIC-IDS2017,nghiêm ngặt (strict),DoS slowloris,1.0,0.972,0.9158
+c17_k3_paper,CIC-IDS2017,nghiêm ngặt (strict),FTP-Patator,1.0,0.972,0.9158
+c17_k3_paper,CIC-IDS2017,nghiêm ngặt (strict),Heartbleed,1.0,0.972,0.9158
+c17_k3_paper,CIC-IDS2017,nghiêm ngặt (strict),Infiltration,0.7143,0.972,0.9158
+c17_k3_paper,CIC-IDS2017,nghiêm ngặt (strict),PortScan,1.0,0.972,0.9158
+c17_k3_paper,CIC-IDS2017,nghiêm ngặt (strict),SSH-Patator,1.0,0.972,0.9158
+c17_k3_paper,CIC-IDS2017,nghiêm ngặt (strict),Web Attack - Brute Force,0.6,0.972,0.9158
+c17_k3_paper,CIC-IDS2017,nghiêm ngặt (strict),Web Attack - Sql Injection,1.0,0.972,0.9158
+c17_k3_paper,CIC-IDS2017,nghiêm ngặt (strict),Web Attack - XSS,0.5,0.972,0.9158
+c17_k3_paper,CIC-IDS2017,dự phòng (fallback),BENIGN,0.9967,0.976,0.9207
+c17_k3_paper,CIC-IDS2017,dự phòng (fallback),Bot,1.0,0.976,0.9207
+c17_k3_paper,CIC-IDS2017,dự phòng (fallback),DDoS,1.0,0.976,0.9207
+c17_k3_paper,CIC-IDS2017,dự phòng (fallback),DoS GoldenEye,1.0,0.976,0.9207
+c17_k3_paper,CIC-IDS2017,dự phòng (fallback),DoS Hulk,1.0,0.976,0.9207
+c17_k3_paper,CIC-IDS2017,dự phòng (fallback),DoS Slowhttptest,1.0,0.976,0.9207
+c17_k3_paper,CIC-IDS2017,dự phòng (fallback),DoS slowloris,1.0,0.976,0.9207
+c17_k3_paper,CIC-IDS2017,dự phòng (fallback),FTP-Patator,1.0,0.976,0.9207
+c17_k3_paper,CIC-IDS2017,dự phòng (fallback),Heartbleed,1.0,0.976,0.9207
+c17_k3_paper,CIC-IDS2017,dự phòng (fallback),Infiltration,0.7143,0.976,0.9207
+c17_k3_paper,CIC-IDS2017,dự phòng (fallback),PortScan,1.0,0.976,0.9207
+c17_k3_paper,CIC-IDS2017,dự phòng (fallback),SSH-Patator,1.0,0.976,0.9207
+c17_k3_paper,CIC-IDS2017,dự phòng (fallback),Web Attack - Brute Force,0.6,0.976,0.9207
+c17_k3_paper,CIC-IDS2017,dự phòng (fallback),Web Attack - Sql Injection,1.0,0.976,0.9207
+c17_k3_paper,CIC-IDS2017,dự phòng (fallback),Web Attack - XSS,0.5,0.976,0.9207
+c17_k5_bge_full,CIC-IDS2017,nghiêm ngặt (strict),BENIGN,0.7148,0.76,0.8123
+c17_k5_bge_full,CIC-IDS2017,nghiêm ngặt (strict),Bot,0.7,0.76,0.8123
+c17_k5_bge_full,CIC-IDS2017,nghiêm ngặt (strict),DDoS,0.9259,0.76,0.8123
+c17_k5_bge_full,CIC-IDS2017,nghiêm ngặt (strict),DoS GoldenEye,1.0,0.76,0.8123
+c17_k5_bge_full,CIC-IDS2017,nghiêm ngặt (strict),DoS Hulk,0.825,0.76,0.8123
+c17_k5_bge_full,CIC-IDS2017,nghiêm ngặt (strict),DoS Slowhttptest,1.0,0.76,0.8123
+c17_k5_bge_full,CIC-IDS2017,nghiêm ngặt (strict),DoS slowloris,0.8182,0.76,0.8123
+c17_k5_bge_full,CIC-IDS2017,nghiêm ngặt (strict),FTP-Patator,1.0,0.76,0.8123
+c17_k5_bge_full,CIC-IDS2017,nghiêm ngặt (strict),Heartbleed,1.0,0.76,0.8123
+c17_k5_bge_full,CIC-IDS2017,nghiêm ngặt (strict),Infiltration,1.0,0.76,0.8123
+c17_k5_bge_full,CIC-IDS2017,nghiêm ngặt (strict),PortScan,0.8,0.76,0.8123
+c17_k5_bge_full,CIC-IDS2017,nghiêm ngặt (strict),SSH-Patator,1.0,0.76,0.8123
+c17_k5_bge_full,CIC-IDS2017,nghiêm ngặt (strict),Web Attack - Brute Force,0.2,0.76,0.8123
+c17_k5_bge_full,CIC-IDS2017,nghiêm ngặt (strict),Web Attack - Sql Injection,0.5,0.76,0.8123
+c17_k5_bge_full,CIC-IDS2017,nghiêm ngặt (strict),Web Attack - XSS,0.7,0.76,0.8123
+c17_k5_bge_full,CIC-IDS2017,dự phòng (fallback),BENIGN,0.7246,0.77,0.822
+c17_k5_bge_full,CIC-IDS2017,dự phòng (fallback),Bot,0.8,0.77,0.822
+c17_k5_bge_full,CIC-IDS2017,dự phòng (fallback),DDoS,0.963,0.77,0.822
+c17_k5_bge_full,CIC-IDS2017,dự phòng (fallback),DoS GoldenEye,1.0,0.77,0.822
+c17_k5_bge_full,CIC-IDS2017,dự phòng (fallback),DoS Hulk,0.825,0.77,0.822
+c17_k5_bge_full,CIC-IDS2017,dự phòng (fallback),DoS Slowhttptest,1.0,0.77,0.822
+c17_k5_bge_full,CIC-IDS2017,dự phòng (fallback),DoS slowloris,0.8182,0.77,0.822
+c17_k5_bge_full,CIC-IDS2017,dự phòng (fallback),FTP-Patator,1.0,0.77,0.822
+c17_k5_bge_full,CIC-IDS2017,dự phòng (fallback),Heartbleed,1.0,0.77,0.822
+c17_k5_bge_full,CIC-IDS2017,dự phòng (fallback),Infiltration,1.0,0.77,0.822
+c17_k5_bge_full,CIC-IDS2017,dự phòng (fallback),PortScan,0.8,0.77,0.822
+c17_k5_bge_full,CIC-IDS2017,dự phòng (fallback),SSH-Patator,1.0,0.77,0.822
+c17_k5_bge_full,CIC-IDS2017,dự phòng (fallback),Web Attack - Brute Force,0.2,0.77,0.822
+c17_k5_bge_full,CIC-IDS2017,dự phòng (fallback),Web Attack - Sql Injection,0.5,0.77,0.822
+c17_k5_bge_full,CIC-IDS2017,dự phòng (fallback),Web Attack - XSS,0.7,0.77,0.822
+c17_k5_bge_nonzero,CIC-IDS2017,nghiêm ngặt (strict),BENIGN,0.7279,0.774,0.7892
+c17_k5_bge_nonzero,CIC-IDS2017,nghiêm ngặt (strict),Bot,0.7,0.774,0.7892
+c17_k5_bge_nonzero,CIC-IDS2017,nghiêm ngặt (strict),DDoS,0.8148,0.774,0.7892
+c17_k5_bge_nonzero,CIC-IDS2017,nghiêm ngặt (strict),DoS GoldenEye,1.0,0.774,0.7892
+c17_k5_bge_nonzero,CIC-IDS2017,nghiêm ngặt (strict),DoS Hulk,0.9,0.774,0.7892
+c17_k5_bge_nonzero,CIC-IDS2017,nghiêm ngặt (strict),DoS Slowhttptest,1.0,0.774,0.7892
+c17_k5_bge_nonzero,CIC-IDS2017,nghiêm ngặt (strict),DoS slowloris,0.6364,0.774,0.7892
+c17_k5_bge_nonzero,CIC-IDS2017,nghiêm ngặt (strict),FTP-Patator,1.0,0.774,0.7892
+c17_k5_bge_nonzero,CIC-IDS2017,nghiêm ngặt (strict),Heartbleed,0.5,0.774,0.7892
+c17_k5_bge_nonzero,CIC-IDS2017,nghiêm ngặt (strict),Infiltration,1.0,0.774,0.7892
+c17_k5_bge_nonzero,CIC-IDS2017,nghiêm ngặt (strict),PortScan,1.0,0.774,0.7892
+c17_k5_bge_nonzero,CIC-IDS2017,nghiêm ngặt (strict),SSH-Patator,0.9091,0.774,0.7892
+c17_k5_bge_nonzero,CIC-IDS2017,nghiêm ngặt (strict),Web Attack - Brute Force,0.1,0.774,0.7892
+c17_k5_bge_nonzero,CIC-IDS2017,nghiêm ngặt (strict),Web Attack - Sql Injection,0.75,0.774,0.7892
+c17_k5_bge_nonzero,CIC-IDS2017,nghiêm ngặt (strict),Web Attack - XSS,0.8,0.774,0.7892
+c17_k5_bge_nonzero,CIC-IDS2017,dự phòng (fallback),BENIGN,0.7311,0.778,0.7961
+c17_k5_bge_nonzero,CIC-IDS2017,dự phòng (fallback),Bot,0.8,0.778,0.7961
+c17_k5_bge_nonzero,CIC-IDS2017,dự phòng (fallback),DDoS,0.8148,0.778,0.7961
+c17_k5_bge_nonzero,CIC-IDS2017,dự phòng (fallback),DoS GoldenEye,1.0,0.778,0.7961
+c17_k5_bge_nonzero,CIC-IDS2017,dự phòng (fallback),DoS Hulk,0.9,0.778,0.7961
+c17_k5_bge_nonzero,CIC-IDS2017,dự phòng (fallback),DoS Slowhttptest,1.0,0.778,0.7961
+c17_k5_bge_nonzero,CIC-IDS2017,dự phòng (fallback),DoS slowloris,0.6364,0.778,0.7961
+c17_k5_bge_nonzero,CIC-IDS2017,dự phòng (fallback),FTP-Patator,1.0,0.778,0.7961
+c17_k5_bge_nonzero,CIC-IDS2017,dự phòng (fallback),Heartbleed,0.5,0.778,0.7961
+c17_k5_bge_nonzero,CIC-IDS2017,dự phòng (fallback),Infiltration,1.0,0.778,0.7961
+c17_k5_bge_nonzero,CIC-IDS2017,dự phòng (fallback),PortScan,1.0,0.778,0.7961
+c17_k5_bge_nonzero,CIC-IDS2017,dự phòng (fallback),SSH-Patator,0.9091,0.778,0.7961
+c17_k5_bge_nonzero,CIC-IDS2017,dự phòng (fallback),Web Attack - Brute Force,0.1,0.778,0.7961
+c17_k5_bge_nonzero,CIC-IDS2017,dự phòng (fallback),Web Attack - Sql Injection,0.75,0.778,0.7961
+c17_k5_bge_nonzero,CIC-IDS2017,dự phòng (fallback),Web Attack - XSS,0.8,0.778,0.7961
+c17_k5_gram,CIC-IDS2017,nghiêm ngặt (strict),BENIGN,0.8295,0.866,0.8876
+c17_k5_gram,CIC-IDS2017,nghiêm ngặt (strict),Bot,1.0,0.866,0.8876
+c17_k5_gram,CIC-IDS2017,nghiêm ngặt (strict),DDoS,1.0,0.866,0.8876
+c17_k5_gram,CIC-IDS2017,nghiêm ngặt (strict),DoS GoldenEye,1.0,0.866,0.8876
+c17_k5_gram,CIC-IDS2017,nghiêm ngặt (strict),DoS Hulk,1.0,0.866,0.8876
+c17_k5_gram,CIC-IDS2017,nghiêm ngặt (strict),DoS Slowhttptest,1.0,0.866,0.8876
+c17_k5_gram,CIC-IDS2017,nghiêm ngặt (strict),DoS slowloris,0.7273,0.866,0.8876
+c17_k5_gram,CIC-IDS2017,nghiêm ngặt (strict),FTP-Patator,1.0,0.866,0.8876
+c17_k5_gram,CIC-IDS2017,nghiêm ngặt (strict),Heartbleed,1.0,0.866,0.8876
+c17_k5_gram,CIC-IDS2017,nghiêm ngặt (strict),Infiltration,0.8571,0.866,0.8876
+c17_k5_gram,CIC-IDS2017,nghiêm ngặt (strict),PortScan,1.0,0.866,0.8876
+c17_k5_gram,CIC-IDS2017,nghiêm ngặt (strict),SSH-Patator,1.0,0.866,0.8876
+c17_k5_gram,CIC-IDS2017,nghiêm ngặt (strict),Web Attack - Brute Force,0.2,0.866,0.8876
+c17_k5_gram,CIC-IDS2017,nghiêm ngặt (strict),Web Attack - Sql Injection,1.0,0.866,0.8876
+c17_k5_gram,CIC-IDS2017,nghiêm ngặt (strict),Web Attack - XSS,0.7,0.866,0.8876
+c17_k5_gram,CIC-IDS2017,dự phòng (fallback),BENIGN,0.8295,0.866,0.8876
+c17_k5_gram,CIC-IDS2017,dự phòng (fallback),Bot,1.0,0.866,0.8876
+c17_k5_gram,CIC-IDS2017,dự phòng (fallback),DDoS,1.0,0.866,0.8876
+c17_k5_gram,CIC-IDS2017,dự phòng (fallback),DoS GoldenEye,1.0,0.866,0.8876
+c17_k5_gram,CIC-IDS2017,dự phòng (fallback),DoS Hulk,1.0,0.866,0.8876
+c17_k5_gram,CIC-IDS2017,dự phòng (fallback),DoS Slowhttptest,1.0,0.866,0.8876
+c17_k5_gram,CIC-IDS2017,dự phòng (fallback),DoS slowloris,0.7273,0.866,0.8876
+c17_k5_gram,CIC-IDS2017,dự phòng (fallback),FTP-Patator,1.0,0.866,0.8876
+c17_k5_gram,CIC-IDS2017,dự phòng (fallback),Heartbleed,1.0,0.866,0.8876
+c17_k5_gram,CIC-IDS2017,dự phòng (fallback),Infiltration,0.8571,0.866,0.8876
+c17_k5_gram,CIC-IDS2017,dự phòng (fallback),PortScan,1.0,0.866,0.8876
+c17_k5_gram,CIC-IDS2017,dự phòng (fallback),SSH-Patator,1.0,0.866,0.8876
+c17_k5_gram,CIC-IDS2017,dự phòng (fallback),Web Attack - Brute Force,0.2,0.866,0.8876
+c17_k5_gram,CIC-IDS2017,dự phòng (fallback),Web Attack - Sql Injection,1.0,0.866,0.8876
+c17_k5_gram,CIC-IDS2017,dự phòng (fallback),Web Attack - XSS,0.7,0.866,0.8876
+c17_k5_mahal_diag,CIC-IDS2017,nghiêm ngặt (strict),BENIGN,0.9672,0.954,0.8954
+c17_k5_mahal_diag,CIC-IDS2017,nghiêm ngặt (strict),Bot,1.0,0.954,0.8954
+c17_k5_mahal_diag,CIC-IDS2017,nghiêm ngặt (strict),DDoS,1.0,0.954,0.8954
+c17_k5_mahal_diag,CIC-IDS2017,nghiêm ngặt (strict),DoS GoldenEye,1.0,0.954,0.8954
+c17_k5_mahal_diag,CIC-IDS2017,nghiêm ngặt (strict),DoS Hulk,1.0,0.954,0.8954
+c17_k5_mahal_diag,CIC-IDS2017,nghiêm ngặt (strict),DoS Slowhttptest,1.0,0.954,0.8954
+c17_k5_mahal_diag,CIC-IDS2017,nghiêm ngặt (strict),DoS slowloris,1.0,0.954,0.8954
+c17_k5_mahal_diag,CIC-IDS2017,nghiêm ngặt (strict),FTP-Patator,1.0,0.954,0.8954
+c17_k5_mahal_diag,CIC-IDS2017,nghiêm ngặt (strict),Heartbleed,1.0,0.954,0.8954
+c17_k5_mahal_diag,CIC-IDS2017,nghiêm ngặt (strict),Infiltration,0.7143,0.954,0.8954
+c17_k5_mahal_diag,CIC-IDS2017,nghiêm ngặt (strict),PortScan,1.0,0.954,0.8954
+c17_k5_mahal_diag,CIC-IDS2017,nghiêm ngặt (strict),SSH-Patator,1.0,0.954,0.8954
+c17_k5_mahal_diag,CIC-IDS2017,nghiêm ngặt (strict),Web Attack - Brute Force,0.3,0.954,0.8954
+c17_k5_mahal_diag,CIC-IDS2017,nghiêm ngặt (strict),Web Attack - Sql Injection,0.75,0.954,0.8954
+c17_k5_mahal_diag,CIC-IDS2017,nghiêm ngặt (strict),Web Attack - XSS,0.7,0.954,0.8954
+c17_k5_mahal_diag,CIC-IDS2017,dự phòng (fallback),BENIGN,0.9934,0.97,0.8972
+c17_k5_mahal_diag,CIC-IDS2017,dự phòng (fallback),Bot,1.0,0.97,0.8972
+c17_k5_mahal_diag,CIC-IDS2017,dự phòng (fallback),DDoS,1.0,0.97,0.8972
+c17_k5_mahal_diag,CIC-IDS2017,dự phòng (fallback),DoS GoldenEye,1.0,0.97,0.8972
+c17_k5_mahal_diag,CIC-IDS2017,dự phòng (fallback),DoS Hulk,1.0,0.97,0.8972
+c17_k5_mahal_diag,CIC-IDS2017,dự phòng (fallback),DoS Slowhttptest,1.0,0.97,0.8972
+c17_k5_mahal_diag,CIC-IDS2017,dự phòng (fallback),DoS slowloris,1.0,0.97,0.8972
+c17_k5_mahal_diag,CIC-IDS2017,dự phòng (fallback),FTP-Patator,1.0,0.97,0.8972
+c17_k5_mahal_diag,CIC-IDS2017,dự phòng (fallback),Heartbleed,1.0,0.97,0.8972
+c17_k5_mahal_diag,CIC-IDS2017,dự phòng (fallback),Infiltration,0.7143,0.97,0.8972
+c17_k5_mahal_diag,CIC-IDS2017,dự phòng (fallback),PortScan,1.0,0.97,0.8972
+c17_k5_mahal_diag,CIC-IDS2017,dự phòng (fallback),SSH-Patator,1.0,0.97,0.8972
+c17_k5_mahal_diag,CIC-IDS2017,dự phòng (fallback),Web Attack - Brute Force,0.3,0.97,0.8972
+c17_k5_mahal_diag,CIC-IDS2017,dự phòng (fallback),Web Attack - Sql Injection,0.75,0.97,0.8972
+c17_k5_mahal_diag,CIC-IDS2017,dự phòng (fallback),Web Attack - XSS,0.7,0.97,0.8972
+c17_k5_mahal_kb,CIC-IDS2017,nghiêm ngặt (strict),BENIGN,0.9049,0.776,0.5968
+c17_k5_mahal_kb,CIC-IDS2017,nghiêm ngặt (strict),Bot,0.8,0.776,0.5968
+c17_k5_mahal_kb,CIC-IDS2017,nghiêm ngặt (strict),DDoS,0.2963,0.776,0.5968
+c17_k5_mahal_kb,CIC-IDS2017,nghiêm ngặt (strict),DoS GoldenEye,0.2727,0.776,0.5968
+c17_k5_mahal_kb,CIC-IDS2017,nghiêm ngặt (strict),DoS Hulk,0.325,0.776,0.5968
+c17_k5_mahal_kb,CIC-IDS2017,nghiêm ngặt (strict),DoS Slowhttptest,1.0,0.776,0.5968
+c17_k5_mahal_kb,CIC-IDS2017,nghiêm ngặt (strict),DoS slowloris,0.7273,0.776,0.5968
+c17_k5_mahal_kb,CIC-IDS2017,nghiêm ngặt (strict),FTP-Patator,1.0,0.776,0.5968
+c17_k5_mahal_kb,CIC-IDS2017,nghiêm ngặt (strict),Heartbleed,0.0,0.776,0.5968
+c17_k5_mahal_kb,CIC-IDS2017,nghiêm ngặt (strict),Infiltration,0.0,0.776,0.5968
+c17_k5_mahal_kb,CIC-IDS2017,nghiêm ngặt (strict),PortScan,0.8667,0.776,0.5968
+c17_k5_mahal_kb,CIC-IDS2017,nghiêm ngặt (strict),SSH-Patator,0.9091,0.776,0.5968
+c17_k5_mahal_kb,CIC-IDS2017,nghiêm ngặt (strict),Web Attack - Brute Force,0.4,0.776,0.5968
+c17_k5_mahal_kb,CIC-IDS2017,nghiêm ngặt (strict),Web Attack - Sql Injection,0.75,0.776,0.5968
+c17_k5_mahal_kb,CIC-IDS2017,nghiêm ngặt (strict),Web Attack - XSS,0.7,0.776,0.5968
+c17_k5_mahal_kb,CIC-IDS2017,dự phòng (fallback),BENIGN,0.9344,0.796,0.6054
+c17_k5_mahal_kb,CIC-IDS2017,dự phòng (fallback),Bot,0.9,0.796,0.6054
+c17_k5_mahal_kb,CIC-IDS2017,dự phòng (fallback),DDoS,0.2963,0.796,0.6054
+c17_k5_mahal_kb,CIC-IDS2017,dự phòng (fallback),DoS GoldenEye,0.2727,0.796,0.6054
+c17_k5_mahal_kb,CIC-IDS2017,dự phòng (fallback),DoS Hulk,0.325,0.796,0.6054
+c17_k5_mahal_kb,CIC-IDS2017,dự phòng (fallback),DoS Slowhttptest,1.0,0.796,0.6054
+c17_k5_mahal_kb,CIC-IDS2017,dự phòng (fallback),DoS slowloris,0.7273,0.796,0.6054
+c17_k5_mahal_kb,CIC-IDS2017,dự phòng (fallback),FTP-Patator,1.0,0.796,0.6054
+c17_k5_mahal_kb,CIC-IDS2017,dự phòng (fallback),Heartbleed,0.0,0.796,0.6054
+c17_k5_mahal_kb,CIC-IDS2017,dự phòng (fallback),Infiltration,0.0,0.796,0.6054
+c17_k5_mahal_kb,CIC-IDS2017,dự phòng (fallback),PortScan,0.8667,0.796,0.6054
+c17_k5_mahal_kb,CIC-IDS2017,dự phòng (fallback),SSH-Patator,0.9091,0.796,0.6054
+c17_k5_mahal_kb,CIC-IDS2017,dự phòng (fallback),Web Attack - Brute Force,0.4,0.796,0.6054
+c17_k5_mahal_kb,CIC-IDS2017,dự phòng (fallback),Web Attack - Sql Injection,0.75,0.796,0.6054
+c17_k5_mahal_kb,CIC-IDS2017,dự phòng (fallback),Web Attack - XSS,0.7,0.796,0.6054
+c17_k5_mahal_train,CIC-IDS2017,nghiêm ngặt (strict),BENIGN,0.9574,0.886,0.8175
+c17_k5_mahal_train,CIC-IDS2017,nghiêm ngặt (strict),Bot,0.9,0.886,0.8175
+c17_k5_mahal_train,CIC-IDS2017,nghiêm ngặt (strict),DDoS,0.5556,0.886,0.8175
+c17_k5_mahal_train,CIC-IDS2017,nghiêm ngặt (strict),DoS GoldenEye,1.0,0.886,0.8175
+c17_k5_mahal_train,CIC-IDS2017,nghiêm ngặt (strict),DoS Hulk,0.65,0.886,0.8175
+c17_k5_mahal_train,CIC-IDS2017,nghiêm ngặt (strict),DoS Slowhttptest,1.0,0.886,0.8175
+c17_k5_mahal_train,CIC-IDS2017,nghiêm ngặt (strict),DoS slowloris,0.9091,0.886,0.8175
+c17_k5_mahal_train,CIC-IDS2017,nghiêm ngặt (strict),FTP-Patator,1.0,0.886,0.8175
+c17_k5_mahal_train,CIC-IDS2017,nghiêm ngặt (strict),Heartbleed,1.0,0.886,0.8175
+c17_k5_mahal_train,CIC-IDS2017,nghiêm ngặt (strict),Infiltration,0.7143,0.886,0.8175
+c17_k5_mahal_train,CIC-IDS2017,nghiêm ngặt (strict),PortScan,0.8667,0.886,0.8175
+c17_k5_mahal_train,CIC-IDS2017,nghiêm ngặt (strict),SSH-Patator,0.9091,0.886,0.8175
+c17_k5_mahal_train,CIC-IDS2017,nghiêm ngặt (strict),Web Attack - Brute Force,0.6,0.886,0.8175
+c17_k5_mahal_train,CIC-IDS2017,nghiêm ngặt (strict),Web Attack - Sql Injection,0.5,0.886,0.8175
+c17_k5_mahal_train,CIC-IDS2017,nghiêm ngặt (strict),Web Attack - XSS,0.7,0.886,0.8175
+c17_k5_mahal_train,CIC-IDS2017,dự phòng (fallback),BENIGN,0.9934,0.91,0.8265
+c17_k5_mahal_train,CIC-IDS2017,dự phòng (fallback),Bot,1.0,0.91,0.8265
+c17_k5_mahal_train,CIC-IDS2017,dự phòng (fallback),DDoS,0.5556,0.91,0.8265
+c17_k5_mahal_train,CIC-IDS2017,dự phòng (fallback),DoS GoldenEye,1.0,0.91,0.8265
+c17_k5_mahal_train,CIC-IDS2017,dự phòng (fallback),DoS Hulk,0.65,0.91,0.8265
+c17_k5_mahal_train,CIC-IDS2017,dự phòng (fallback),DoS Slowhttptest,1.0,0.91,0.8265
+c17_k5_mahal_train,CIC-IDS2017,dự phòng (fallback),DoS slowloris,0.9091,0.91,0.8265
+c17_k5_mahal_train,CIC-IDS2017,dự phòng (fallback),FTP-Patator,1.0,0.91,0.8265
+c17_k5_mahal_train,CIC-IDS2017,dự phòng (fallback),Heartbleed,1.0,0.91,0.8265
+c17_k5_mahal_train,CIC-IDS2017,dự phòng (fallback),Infiltration,0.7143,0.91,0.8265
+c17_k5_mahal_train,CIC-IDS2017,dự phòng (fallback),PortScan,0.8667,0.91,0.8265
+c17_k5_mahal_train,CIC-IDS2017,dự phòng (fallback),SSH-Patator,0.9091,0.91,0.8265
+c17_k5_mahal_train,CIC-IDS2017,dự phòng (fallback),Web Attack - Brute Force,0.6,0.91,0.8265
+c17_k5_mahal_train,CIC-IDS2017,dự phòng (fallback),Web Attack - Sql Injection,0.5,0.91,0.8265
+c17_k5_mahal_train,CIC-IDS2017,dự phòng (fallback),Web Attack - XSS,0.7,0.91,0.8265
+c17_k5_paper,CIC-IDS2017,nghiêm ngặt (strict),BENIGN,0.9705,0.954,0.899
+c17_k5_paper,CIC-IDS2017,nghiêm ngặt (strict),Bot,0.9,0.954,0.899
+c17_k5_paper,CIC-IDS2017,nghiêm ngặt (strict),DDoS,1.0,0.954,0.899
+c17_k5_paper,CIC-IDS2017,nghiêm ngặt (strict),DoS GoldenEye,1.0,0.954,0.899
+c17_k5_paper,CIC-IDS2017,nghiêm ngặt (strict),DoS Hulk,1.0,0.954,0.899
+c17_k5_paper,CIC-IDS2017,nghiêm ngặt (strict),DoS Slowhttptest,1.0,0.954,0.899
+c17_k5_paper,CIC-IDS2017,nghiêm ngặt (strict),DoS slowloris,1.0,0.954,0.899
+c17_k5_paper,CIC-IDS2017,nghiêm ngặt (strict),FTP-Patator,1.0,0.954,0.899
+c17_k5_paper,CIC-IDS2017,nghiêm ngặt (strict),Heartbleed,1.0,0.954,0.899
+c17_k5_paper,CIC-IDS2017,nghiêm ngặt (strict),Infiltration,0.7143,0.954,0.899
+c17_k5_paper,CIC-IDS2017,nghiêm ngặt (strict),PortScan,1.0,0.954,0.899
+c17_k5_paper,CIC-IDS2017,nghiêm ngặt (strict),SSH-Patator,1.0,0.954,0.899
+c17_k5_paper,CIC-IDS2017,nghiêm ngặt (strict),Web Attack - Brute Force,0.2,0.954,0.899
+c17_k5_paper,CIC-IDS2017,nghiêm ngặt (strict),Web Attack - Sql Injection,1.0,0.954,0.899
+c17_k5_paper,CIC-IDS2017,nghiêm ngặt (strict),Web Attack - XSS,0.7,0.954,0.899
+c17_k5_paper,CIC-IDS2017,dự phòng (fallback),BENIGN,0.9967,0.972,0.9074
+c17_k5_paper,CIC-IDS2017,dự phòng (fallback),Bot,1.0,0.972,0.9074
+c17_k5_paper,CIC-IDS2017,dự phòng (fallback),DDoS,1.0,0.972,0.9074
+c17_k5_paper,CIC-IDS2017,dự phòng (fallback),DoS GoldenEye,1.0,0.972,0.9074
+c17_k5_paper,CIC-IDS2017,dự phòng (fallback),DoS Hulk,1.0,0.972,0.9074
+c17_k5_paper,CIC-IDS2017,dự phòng (fallback),DoS Slowhttptest,1.0,0.972,0.9074
+c17_k5_paper,CIC-IDS2017,dự phòng (fallback),DoS slowloris,1.0,0.972,0.9074
+c17_k5_paper,CIC-IDS2017,dự phòng (fallback),FTP-Patator,1.0,0.972,0.9074
+c17_k5_paper,CIC-IDS2017,dự phòng (fallback),Heartbleed,1.0,0.972,0.9074
+c17_k5_paper,CIC-IDS2017,dự phòng (fallback),Infiltration,0.7143,0.972,0.9074
+c17_k5_paper,CIC-IDS2017,dự phòng (fallback),PortScan,1.0,0.972,0.9074
+c17_k5_paper,CIC-IDS2017,dự phòng (fallback),SSH-Patator,1.0,0.972,0.9074
+c17_k5_paper,CIC-IDS2017,dự phòng (fallback),Web Attack - Brute Force,0.2,0.972,0.9074
+c17_k5_paper,CIC-IDS2017,dự phòng (fallback),Web Attack - Sql Injection,1.0,0.972,0.9074
+c17_k5_paper,CIC-IDS2017,dự phòng (fallback),Web Attack - XSS,0.7,0.972,0.9074
+cic17o_k1_base_knn,CIC-IDS2017,nghiêm ngặt (strict),BENIGN,0.9934,0.972,0.9038
+cic17o_k1_base_knn,CIC-IDS2017,nghiêm ngặt (strict),Bot,1.0,0.972,0.9038
+cic17o_k1_base_knn,CIC-IDS2017,nghiêm ngặt (strict),DDoS,1.0,0.972,0.9038
+cic17o_k1_base_knn,CIC-IDS2017,nghiêm ngặt (strict),DoS GoldenEye,1.0,0.972,0.9038
+cic17o_k1_base_knn,CIC-IDS2017,nghiêm ngặt (strict),DoS Hulk,1.0,0.972,0.9038
+cic17o_k1_base_knn,CIC-IDS2017,nghiêm ngặt (strict),DoS Slowhttptest,1.0,0.972,0.9038
+cic17o_k1_base_knn,CIC-IDS2017,nghiêm ngặt (strict),DoS slowloris,1.0,0.972,0.9038
+cic17o_k1_base_knn,CIC-IDS2017,nghiêm ngặt (strict),FTP-Patator,1.0,0.972,0.9038
+cic17o_k1_base_knn,CIC-IDS2017,nghiêm ngặt (strict),Heartbleed,1.0,0.972,0.9038
+cic17o_k1_base_knn,CIC-IDS2017,nghiêm ngặt (strict),Infiltration,0.7143,0.972,0.9038
+cic17o_k1_base_knn,CIC-IDS2017,nghiêm ngặt (strict),PortScan,1.0,0.972,0.9038
+cic17o_k1_base_knn,CIC-IDS2017,nghiêm ngặt (strict),SSH-Patator,1.0,0.972,0.9038
+cic17o_k1_base_knn,CIC-IDS2017,nghiêm ngặt (strict),Web Attack - Brute Force,0.6,0.972,0.9038
+cic17o_k1_base_knn,CIC-IDS2017,nghiêm ngặt (strict),Web Attack - Sql Injection,0.75,0.972,0.9038
+cic17o_k1_base_knn,CIC-IDS2017,nghiêm ngặt (strict),Web Attack - XSS,0.5,0.972,0.9038
+cic17o_k1_u0_knn,CIC-IDS2017,nghiêm ngặt (strict),BENIGN,0.9934,0.972,0.9038
+cic17o_k1_u0_knn,CIC-IDS2017,nghiêm ngặt (strict),Bot,1.0,0.972,0.9038
+cic17o_k1_u0_knn,CIC-IDS2017,nghiêm ngặt (strict),DDoS,1.0,0.972,0.9038
+cic17o_k1_u0_knn,CIC-IDS2017,nghiêm ngặt (strict),DoS GoldenEye,1.0,0.972,0.9038
+cic17o_k1_u0_knn,CIC-IDS2017,nghiêm ngặt (strict),DoS Hulk,1.0,0.972,0.9038
+cic17o_k1_u0_knn,CIC-IDS2017,nghiêm ngặt (strict),DoS Slowhttptest,1.0,0.972,0.9038
+cic17o_k1_u0_knn,CIC-IDS2017,nghiêm ngặt (strict),DoS slowloris,1.0,0.972,0.9038
+cic17o_k1_u0_knn,CIC-IDS2017,nghiêm ngặt (strict),FTP-Patator,1.0,0.972,0.9038
+cic17o_k1_u0_knn,CIC-IDS2017,nghiêm ngặt (strict),Heartbleed,1.0,0.972,0.9038
+cic17o_k1_u0_knn,CIC-IDS2017,nghiêm ngặt (strict),Infiltration,0.7143,0.972,0.9038
+cic17o_k1_u0_knn,CIC-IDS2017,nghiêm ngặt (strict),PortScan,1.0,0.972,0.9038
+cic17o_k1_u0_knn,CIC-IDS2017,nghiêm ngặt (strict),SSH-Patator,1.0,0.972,0.9038
+cic17o_k1_u0_knn,CIC-IDS2017,nghiêm ngặt (strict),Web Attack - Brute Force,0.6,0.972,0.9038
+cic17o_k1_u0_knn,CIC-IDS2017,nghiêm ngặt (strict),Web Attack - Sql Injection,0.75,0.972,0.9038
+cic17o_k1_u0_knn,CIC-IDS2017,nghiêm ngặt (strict),Web Attack - XSS,0.5,0.972,0.9038
+cic17o_k1_u2_knn,CIC-IDS2017,nghiêm ngặt (strict),BENIGN,0.9934,0.972,0.9038
+cic17o_k1_u2_knn,CIC-IDS2017,nghiêm ngặt (strict),Bot,1.0,0.972,0.9038
+cic17o_k1_u2_knn,CIC-IDS2017,nghiêm ngặt (strict),DDoS,1.0,0.972,0.9038
+cic17o_k1_u2_knn,CIC-IDS2017,nghiêm ngặt (strict),DoS GoldenEye,1.0,0.972,0.9038
+cic17o_k1_u2_knn,CIC-IDS2017,nghiêm ngặt (strict),DoS Hulk,1.0,0.972,0.9038
+cic17o_k1_u2_knn,CIC-IDS2017,nghiêm ngặt (strict),DoS Slowhttptest,1.0,0.972,0.9038
+cic17o_k1_u2_knn,CIC-IDS2017,nghiêm ngặt (strict),DoS slowloris,1.0,0.972,0.9038
+cic17o_k1_u2_knn,CIC-IDS2017,nghiêm ngặt (strict),FTP-Patator,1.0,0.972,0.9038
+cic17o_k1_u2_knn,CIC-IDS2017,nghiêm ngặt (strict),Heartbleed,1.0,0.972,0.9038
+cic17o_k1_u2_knn,CIC-IDS2017,nghiêm ngặt (strict),Infiltration,0.7143,0.972,0.9038
+cic17o_k1_u2_knn,CIC-IDS2017,nghiêm ngặt (strict),PortScan,1.0,0.972,0.9038
+cic17o_k1_u2_knn,CIC-IDS2017,nghiêm ngặt (strict),SSH-Patator,1.0,0.972,0.9038
+cic17o_k1_u2_knn,CIC-IDS2017,nghiêm ngặt (strict),Web Attack - Brute Force,0.6,0.972,0.9038
+cic17o_k1_u2_knn,CIC-IDS2017,nghiêm ngặt (strict),Web Attack - Sql Injection,0.75,0.972,0.9038
+cic17o_k1_u2_knn,CIC-IDS2017,nghiêm ngặt (strict),Web Attack - XSS,0.5,0.972,0.9038
+cic17o_k5_base_knn,CIC-IDS2017,nghiêm ngặt (strict),BENIGN,0.9967,0.98,0.9341
+cic17o_k5_base_knn,CIC-IDS2017,nghiêm ngặt (strict),Bot,1.0,0.98,0.9341
+cic17o_k5_base_knn,CIC-IDS2017,nghiêm ngặt (strict),DDoS,1.0,0.98,0.9341
+cic17o_k5_base_knn,CIC-IDS2017,nghiêm ngặt (strict),DoS GoldenEye,1.0,0.98,0.9341
+cic17o_k5_base_knn,CIC-IDS2017,nghiêm ngặt (strict),DoS Hulk,1.0,0.98,0.9341
+cic17o_k5_base_knn,CIC-IDS2017,nghiêm ngặt (strict),DoS Slowhttptest,1.0,0.98,0.9341
+cic17o_k5_base_knn,CIC-IDS2017,nghiêm ngặt (strict),DoS slowloris,1.0,0.98,0.9341
+cic17o_k5_base_knn,CIC-IDS2017,nghiêm ngặt (strict),FTP-Patator,1.0,0.98,0.9341
+cic17o_k5_base_knn,CIC-IDS2017,nghiêm ngặt (strict),Heartbleed,1.0,0.98,0.9341
+cic17o_k5_base_knn,CIC-IDS2017,nghiêm ngặt (strict),Infiltration,0.7143,0.98,0.9341
+cic17o_k5_base_knn,CIC-IDS2017,nghiêm ngặt (strict),PortScan,1.0,0.98,0.9341
+cic17o_k5_base_knn,CIC-IDS2017,nghiêm ngặt (strict),SSH-Patator,1.0,0.98,0.9341
+cic17o_k5_base_knn,CIC-IDS2017,nghiêm ngặt (strict),Web Attack - Brute Force,0.6,0.98,0.9341
+cic17o_k5_base_knn,CIC-IDS2017,nghiêm ngặt (strict),Web Attack - Sql Injection,1.0,0.98,0.9341
+cic17o_k5_base_knn,CIC-IDS2017,nghiêm ngặt (strict),Web Attack - XSS,0.7,0.98,0.9341
+cic17o_k5_u0_knn,CIC-IDS2017,nghiêm ngặt (strict),BENIGN,0.9967,0.98,0.9341
+cic17o_k5_u0_knn,CIC-IDS2017,nghiêm ngặt (strict),Bot,1.0,0.98,0.9341
+cic17o_k5_u0_knn,CIC-IDS2017,nghiêm ngặt (strict),DDoS,1.0,0.98,0.9341
+cic17o_k5_u0_knn,CIC-IDS2017,nghiêm ngặt (strict),DoS GoldenEye,1.0,0.98,0.9341
+cic17o_k5_u0_knn,CIC-IDS2017,nghiêm ngặt (strict),DoS Hulk,1.0,0.98,0.9341
+cic17o_k5_u0_knn,CIC-IDS2017,nghiêm ngặt (strict),DoS Slowhttptest,1.0,0.98,0.9341
+cic17o_k5_u0_knn,CIC-IDS2017,nghiêm ngặt (strict),DoS slowloris,1.0,0.98,0.9341
+cic17o_k5_u0_knn,CIC-IDS2017,nghiêm ngặt (strict),FTP-Patator,1.0,0.98,0.9341
+cic17o_k5_u0_knn,CIC-IDS2017,nghiêm ngặt (strict),Heartbleed,1.0,0.98,0.9341
+cic17o_k5_u0_knn,CIC-IDS2017,nghiêm ngặt (strict),Infiltration,0.7143,0.98,0.9341
+cic17o_k5_u0_knn,CIC-IDS2017,nghiêm ngặt (strict),PortScan,1.0,0.98,0.9341
+cic17o_k5_u0_knn,CIC-IDS2017,nghiêm ngặt (strict),SSH-Patator,1.0,0.98,0.9341
+cic17o_k5_u0_knn,CIC-IDS2017,nghiêm ngặt (strict),Web Attack - Brute Force,0.6,0.98,0.9341
+cic17o_k5_u0_knn,CIC-IDS2017,nghiêm ngặt (strict),Web Attack - Sql Injection,1.0,0.98,0.9341
+cic17o_k5_u0_knn,CIC-IDS2017,nghiêm ngặt (strict),Web Attack - XSS,0.7,0.98,0.9341
+cic17o_k5_u2_knn,CIC-IDS2017,nghiêm ngặt (strict),BENIGN,0.9967,0.98,0.9341
+cic17o_k5_u2_knn,CIC-IDS2017,nghiêm ngặt (strict),Bot,1.0,0.98,0.9341
+cic17o_k5_u2_knn,CIC-IDS2017,nghiêm ngặt (strict),DDoS,1.0,0.98,0.9341
+cic17o_k5_u2_knn,CIC-IDS2017,nghiêm ngặt (strict),DoS GoldenEye,1.0,0.98,0.9341
+cic17o_k5_u2_knn,CIC-IDS2017,nghiêm ngặt (strict),DoS Hulk,1.0,0.98,0.9341
+cic17o_k5_u2_knn,CIC-IDS2017,nghiêm ngặt (strict),DoS Slowhttptest,1.0,0.98,0.9341
+cic17o_k5_u2_knn,CIC-IDS2017,nghiêm ngặt (strict),DoS slowloris,1.0,0.98,0.9341
+cic17o_k5_u2_knn,CIC-IDS2017,nghiêm ngặt (strict),FTP-Patator,1.0,0.98,0.9341
+cic17o_k5_u2_knn,CIC-IDS2017,nghiêm ngặt (strict),Heartbleed,1.0,0.98,0.9341
+cic17o_k5_u2_knn,CIC-IDS2017,nghiêm ngặt (strict),Infiltration,0.7143,0.98,0.9341
+cic17o_k5_u2_knn,CIC-IDS2017,nghiêm ngặt (strict),PortScan,1.0,0.98,0.9341
+cic17o_k5_u2_knn,CIC-IDS2017,nghiêm ngặt (strict),SSH-Patator,1.0,0.98,0.9341
+cic17o_k5_u2_knn,CIC-IDS2017,nghiêm ngặt (strict),Web Attack - Brute Force,0.6,0.98,0.9341
+cic17o_k5_u2_knn,CIC-IDS2017,nghiêm ngặt (strict),Web Attack - Sql Injection,1.0,0.98,0.9341
+cic17o_k5_u2_knn,CIC-IDS2017,nghiêm ngặt (strict),Web Attack - XSS,0.7,0.98,0.9341
+ciot23_k1_base_knn,CICIoT2023,nghiêm ngặt (strict),BENIGN,0.1429,0.556,0.4925
+ciot23_k1_base_knn,CICIoT2023,nghiêm ngặt (strict),Backdoor_Malware,0.0,0.556,0.4925
+ciot23_k1_base_knn,CICIoT2023,nghiêm ngặt (strict),BrowserHijacking,0.2,0.556,0.4925
+ciot23_k1_base_knn,CICIoT2023,nghiêm ngặt (strict),CommandInjection,0.1,0.556,0.4925
+ciot23_k1_base_knn,CICIoT2023,nghiêm ngặt (strict),DDoS-ACK_Fragmentation,1.0,0.556,0.4925
+ciot23_k1_base_knn,CICIoT2023,nghiêm ngặt (strict),DDoS-HTTP_Flood,0.6,0.556,0.4925
+ciot23_k1_base_knn,CICIoT2023,nghiêm ngặt (strict),DDoS-ICMP_Flood,1.0,0.556,0.4925
+ciot23_k1_base_knn,CICIoT2023,nghiêm ngặt (strict),DDoS-ICMP_Fragmentation,0.9167,0.556,0.4925
+ciot23_k1_base_knn,CICIoT2023,nghiêm ngặt (strict),DDoS-PSHACK_FLOOD,0.9583,0.556,0.4925
+ciot23_k1_base_knn,CICIoT2023,nghiêm ngặt (strict),DDoS-RSTFINFLOOD,1.0,0.556,0.4925
+ciot23_k1_base_knn,CICIoT2023,nghiêm ngặt (strict),DDoS-SYN_Flood,0.375,0.556,0.4925
+ciot23_k1_base_knn,CICIoT2023,nghiêm ngặt (strict),DDoS-SlowLoris,0.9,0.556,0.4925
+ciot23_k1_base_knn,CICIoT2023,nghiêm ngặt (strict),DDoS-SynonymousIP_Flood,0.3636,0.556,0.4925
+ciot23_k1_base_knn,CICIoT2023,nghiêm ngặt (strict),DDoS-TCP_Flood,0.6,0.556,0.4925
+ciot23_k1_base_knn,CICIoT2023,nghiêm ngặt (strict),DDoS-UDP_Flood,0.5862,0.556,0.4925
+ciot23_k1_base_knn,CICIoT2023,nghiêm ngặt (strict),DDoS-UDP_Fragmentation,1.0,0.556,0.4925
+ciot23_k1_base_knn,CICIoT2023,nghiêm ngặt (strict),DNS_Spoofing,0.3636,0.556,0.4925
+ciot23_k1_base_knn,CICIoT2023,nghiêm ngặt (strict),DictionaryBruteForce,0.0,0.556,0.4925
+ciot23_k1_base_knn,CICIoT2023,nghiêm ngặt (strict),DoS-HTTP_Flood,0.8,0.556,0.4925
+ciot23_k1_base_knn,CICIoT2023,nghiêm ngặt (strict),DoS-SYN_Flood,0.4706,0.556,0.4925
+ciot23_k1_base_knn,CICIoT2023,nghiêm ngặt (strict),DoS-TCP_Flood,0.5789,0.556,0.4925
+ciot23_k1_base_knn,CICIoT2023,nghiêm ngặt (strict),DoS-UDP_Flood,0.7143,0.556,0.4925
+ciot23_k1_base_knn,CICIoT2023,nghiêm ngặt (strict),MITM-ArpSpoofing,0.2727,0.556,0.4925
+ciot23_k1_base_knn,CICIoT2023,nghiêm ngặt (strict),Mirai-greeth_flood,0.6923,0.556,0.4925
+ciot23_k1_base_knn,CICIoT2023,nghiêm ngặt (strict),Mirai-greip_flood,0.5385,0.556,0.4925
+ciot23_k1_base_knn,CICIoT2023,nghiêm ngặt (strict),Mirai-udpplain,1.0,0.556,0.4925
+ciot23_k1_base_knn,CICIoT2023,nghiêm ngặt (strict),Recon-HostDiscovery,0.3,0.556,0.4925
+ciot23_k1_base_knn,CICIoT2023,nghiêm ngặt (strict),Recon-OSScan,0.1,0.556,0.4925
+ciot23_k1_base_knn,CICIoT2023,nghiêm ngặt (strict),Recon-PingSweep,0.2,0.556,0.4925
+ciot23_k1_base_knn,CICIoT2023,nghiêm ngặt (strict),Recon-PortScan,0.3,0.556,0.4925
+ciot23_k1_base_knn,CICIoT2023,nghiêm ngặt (strict),SqlInjection,0.1,0.556,0.4925
+ciot23_k1_base_knn,CICIoT2023,nghiêm ngặt (strict),Uploading_Attack,0.2,0.556,0.4925
+ciot23_k1_base_knn,CICIoT2023,nghiêm ngặt (strict),VulnerabilityScan,0.2727,0.556,0.4925
+ciot23_k1_base_knn,CICIoT2023,nghiêm ngặt (strict),XSS,0.1,0.556,0.4925
+ciot23_k1_g8_knn,CICIoT2023,nghiêm ngặt (strict),BENIGN,0.1429,0.71,0.5304
+ciot23_k1_g8_knn,CICIoT2023,nghiêm ngặt (strict),BruteForce,0.0,0.71,0.5304
+ciot23_k1_g8_knn,CICIoT2023,nghiêm ngặt (strict),DDoS,0.8354,0.71,0.5304
+ciot23_k1_g8_knn,CICIoT2023,nghiêm ngặt (strict),DoS,0.6269,0.71,0.5304
+ciot23_k1_g8_knn,CICIoT2023,nghiêm ngặt (strict),Mirai,1.0,0.71,0.5304
+ciot23_k1_g8_knn,CICIoT2023,nghiêm ngặt (strict),Recon,0.5882,0.71,0.5304
+ciot23_k1_g8_knn,CICIoT2023,nghiêm ngặt (strict),Spoofing,0.5,0.71,0.5304
+ciot23_k1_g8_knn,CICIoT2023,nghiêm ngặt (strict),Web,0.55,0.71,0.5304
+ciot23_k1_kb1000_knn,CICIoT2023,nghiêm ngặt (strict),BENIGN,0.1429,0.606,0.5507
+ciot23_k1_kb1000_knn,CICIoT2023,nghiêm ngặt (strict),Backdoor_Malware,0.2,0.606,0.5507
+ciot23_k1_kb1000_knn,CICIoT2023,nghiêm ngặt (strict),BrowserHijacking,0.4,0.606,0.5507
+ciot23_k1_kb1000_knn,CICIoT2023,nghiêm ngặt (strict),CommandInjection,0.2,0.606,0.5507
+ciot23_k1_kb1000_knn,CICIoT2023,nghiêm ngặt (strict),DDoS-ACK_Fragmentation,1.0,0.606,0.5507
+ciot23_k1_kb1000_knn,CICIoT2023,nghiêm ngặt (strict),DDoS-HTTP_Flood,0.8,0.606,0.5507
+ciot23_k1_kb1000_knn,CICIoT2023,nghiêm ngặt (strict),DDoS-ICMP_Flood,1.0,0.606,0.5507
+ciot23_k1_kb1000_knn,CICIoT2023,nghiêm ngặt (strict),DDoS-ICMP_Fragmentation,0.9167,0.606,0.5507
+ciot23_k1_kb1000_knn,CICIoT2023,nghiêm ngặt (strict),DDoS-PSHACK_FLOOD,1.0,0.606,0.5507
+ciot23_k1_kb1000_knn,CICIoT2023,nghiêm ngặt (strict),DDoS-RSTFINFLOOD,1.0,0.606,0.5507
+ciot23_k1_kb1000_knn,CICIoT2023,nghiêm ngặt (strict),DDoS-SYN_Flood,0.625,0.606,0.5507
+ciot23_k1_kb1000_knn,CICIoT2023,nghiêm ngặt (strict),DDoS-SlowLoris,0.9,0.606,0.5507
+ciot23_k1_kb1000_knn,CICIoT2023,nghiêm ngặt (strict),DDoS-SynonymousIP_Flood,0.3182,0.606,0.5507
+ciot23_k1_kb1000_knn,CICIoT2023,nghiêm ngặt (strict),DDoS-TCP_Flood,0.88,0.606,0.5507
+ciot23_k1_kb1000_knn,CICIoT2023,nghiêm ngặt (strict),DDoS-UDP_Flood,0.7931,0.606,0.5507
+ciot23_k1_kb1000_knn,CICIoT2023,nghiêm ngặt (strict),DDoS-UDP_Fragmentation,1.0,0.606,0.5507
+ciot23_k1_kb1000_knn,CICIoT2023,nghiêm ngặt (strict),DNS_Spoofing,0.6364,0.606,0.5507
+ciot23_k1_kb1000_knn,CICIoT2023,nghiêm ngặt (strict),DictionaryBruteForce,0.3,0.606,0.5507
+ciot23_k1_kb1000_knn,CICIoT2023,nghiêm ngặt (strict),DoS-HTTP_Flood,1.0,0.606,0.5507
+ciot23_k1_kb1000_knn,CICIoT2023,nghiêm ngặt (strict),DoS-SYN_Flood,0.1176,0.606,0.5507
+ciot23_k1_kb1000_knn,CICIoT2023,nghiêm ngặt (strict),DoS-TCP_Flood,0.4737,0.606,0.5507
+ciot23_k1_kb1000_knn,CICIoT2023,nghiêm ngặt (strict),DoS-UDP_Flood,0.381,0.606,0.5507
+ciot23_k1_kb1000_knn,CICIoT2023,nghiêm ngặt (strict),MITM-ArpSpoofing,0.4545,0.606,0.5507
+ciot23_k1_kb1000_knn,CICIoT2023,nghiêm ngặt (strict),Mirai-greeth_flood,0.7692,0.606,0.5507
+ciot23_k1_kb1000_knn,CICIoT2023,nghiêm ngặt (strict),Mirai-greip_flood,0.4615,0.606,0.5507
+ciot23_k1_kb1000_knn,CICIoT2023,nghiêm ngặt (strict),Mirai-udpplain,1.0,0.606,0.5507
+ciot23_k1_kb1000_knn,CICIoT2023,nghiêm ngặt (strict),Recon-HostDiscovery,0.4,0.606,0.5507
+ciot23_k1_kb1000_knn,CICIoT2023,nghiêm ngặt (strict),Recon-OSScan,0.0,0.606,0.5507
+ciot23_k1_kb1000_knn,CICIoT2023,nghiêm ngặt (strict),Recon-PingSweep,0.1,0.606,0.5507
+ciot23_k1_kb1000_knn,CICIoT2023,nghiêm ngặt (strict),Recon-PortScan,0.4,0.606,0.5507
+ciot23_k1_kb1000_knn,CICIoT2023,nghiêm ngặt (strict),SqlInjection,0.3,0.606,0.5507
+ciot23_k1_kb1000_knn,CICIoT2023,nghiêm ngặt (strict),Uploading_Attack,0.1,0.606,0.5507
+ciot23_k1_kb1000_knn,CICIoT2023,nghiêm ngặt (strict),VulnerabilityScan,0.4545,0.606,0.5507
+ciot23_k1_kb1000_knn,CICIoT2023,nghiêm ngặt (strict),XSS,0.2,0.606,0.5507
+ciot23_k1_kb500_knn,CICIoT2023,nghiêm ngặt (strict),BENIGN,0.1429,0.586,0.53
+ciot23_k1_kb500_knn,CICIoT2023,nghiêm ngặt (strict),Backdoor_Malware,0.0,0.586,0.53
+ciot23_k1_kb500_knn,CICIoT2023,nghiêm ngặt (strict),BrowserHijacking,0.2,0.586,0.53
+ciot23_k1_kb500_knn,CICIoT2023,nghiêm ngặt (strict),CommandInjection,0.4,0.586,0.53
+ciot23_k1_kb500_knn,CICIoT2023,nghiêm ngặt (strict),DDoS-ACK_Fragmentation,1.0,0.586,0.53
+ciot23_k1_kb500_knn,CICIoT2023,nghiêm ngặt (strict),DDoS-HTTP_Flood,0.8,0.586,0.53
+ciot23_k1_kb500_knn,CICIoT2023,nghiêm ngặt (strict),DDoS-ICMP_Flood,1.0,0.586,0.53
+ciot23_k1_kb500_knn,CICIoT2023,nghiêm ngặt (strict),DDoS-ICMP_Fragmentation,0.9167,0.586,0.53
+ciot23_k1_kb500_knn,CICIoT2023,nghiêm ngặt (strict),DDoS-PSHACK_FLOOD,1.0,0.586,0.53
+ciot23_k1_kb500_knn,CICIoT2023,nghiêm ngặt (strict),DDoS-RSTFINFLOOD,1.0,0.586,0.53
+ciot23_k1_kb500_knn,CICIoT2023,nghiêm ngặt (strict),DDoS-SYN_Flood,0.5833,0.586,0.53
+ciot23_k1_kb500_knn,CICIoT2023,nghiêm ngặt (strict),DDoS-SlowLoris,0.9,0.586,0.53
+ciot23_k1_kb500_knn,CICIoT2023,nghiêm ngặt (strict),DDoS-SynonymousIP_Flood,0.1818,0.586,0.53
+ciot23_k1_kb500_knn,CICIoT2023,nghiêm ngặt (strict),DDoS-TCP_Flood,0.76,0.586,0.53
+ciot23_k1_kb500_knn,CICIoT2023,nghiêm ngặt (strict),DDoS-UDP_Flood,0.6207,0.586,0.53
+ciot23_k1_kb500_knn,CICIoT2023,nghiêm ngặt (strict),DDoS-UDP_Fragmentation,1.0,0.586,0.53
+ciot23_k1_kb500_knn,CICIoT2023,nghiêm ngặt (strict),DNS_Spoofing,0.5455,0.586,0.53
+ciot23_k1_kb500_knn,CICIoT2023,nghiêm ngặt (strict),DictionaryBruteForce,0.1,0.586,0.53
+ciot23_k1_kb500_knn,CICIoT2023,nghiêm ngặt (strict),DoS-HTTP_Flood,0.9,0.586,0.53
+ciot23_k1_kb500_knn,CICIoT2023,nghiêm ngặt (strict),DoS-SYN_Flood,0.2941,0.586,0.53
+ciot23_k1_kb500_knn,CICIoT2023,nghiêm ngặt (strict),DoS-TCP_Flood,0.4737,0.586,0.53
+ciot23_k1_kb500_knn,CICIoT2023,nghiêm ngặt (strict),DoS-UDP_Flood,0.6667,0.586,0.53
+ciot23_k1_kb500_knn,CICIoT2023,nghiêm ngặt (strict),MITM-ArpSpoofing,0.3636,0.586,0.53
+ciot23_k1_kb500_knn,CICIoT2023,nghiêm ngặt (strict),Mirai-greeth_flood,0.6154,0.586,0.53
+ciot23_k1_kb500_knn,CICIoT2023,nghiêm ngặt (strict),Mirai-greip_flood,0.6923,0.586,0.53
+ciot23_k1_kb500_knn,CICIoT2023,nghiêm ngặt (strict),Mirai-udpplain,1.0,0.586,0.53
+ciot23_k1_kb500_knn,CICIoT2023,nghiêm ngặt (strict),Recon-HostDiscovery,0.5,0.586,0.53
+ciot23_k1_kb500_knn,CICIoT2023,nghiêm ngặt (strict),Recon-OSScan,0.1,0.586,0.53
+ciot23_k1_kb500_knn,CICIoT2023,nghiêm ngặt (strict),Recon-PingSweep,0.3,0.586,0.53
+ciot23_k1_kb500_knn,CICIoT2023,nghiêm ngặt (strict),Recon-PortScan,0.3,0.586,0.53
+ciot23_k1_kb500_knn,CICIoT2023,nghiêm ngặt (strict),SqlInjection,0.2,0.586,0.53
+ciot23_k1_kb500_knn,CICIoT2023,nghiêm ngặt (strict),Uploading_Attack,0.1,0.586,0.53
+ciot23_k1_kb500_knn,CICIoT2023,nghiêm ngặt (strict),VulnerabilityScan,0.3636,0.586,0.53
+ciot23_k1_kb500_knn,CICIoT2023,nghiêm ngặt (strict),XSS,0.0,0.586,0.53
+ciot23_k1_norm_knn,CICIoT2023,nghiêm ngặt (strict),BENIGN,0.2143,0.55,0.4951
+ciot23_k1_norm_knn,CICIoT2023,nghiêm ngặt (strict),Backdoor_Malware,0.2,0.55,0.4951
+ciot23_k1_norm_knn,CICIoT2023,nghiêm ngặt (strict),BrowserHijacking,0.1,0.55,0.4951
+ciot23_k1_norm_knn,CICIoT2023,nghiêm ngặt (strict),CommandInjection,0.3,0.55,0.4951
+ciot23_k1_norm_knn,CICIoT2023,nghiêm ngặt (strict),DDoS-ACK_Fragmentation,1.0,0.55,0.4951
+ciot23_k1_norm_knn,CICIoT2023,nghiêm ngặt (strict),DDoS-HTTP_Flood,0.6,0.55,0.4951
+ciot23_k1_norm_knn,CICIoT2023,nghiêm ngặt (strict),DDoS-ICMP_Flood,1.0,0.55,0.4951
+ciot23_k1_norm_knn,CICIoT2023,nghiêm ngặt (strict),DDoS-ICMP_Fragmentation,0.9167,0.55,0.4951
+ciot23_k1_norm_knn,CICIoT2023,nghiêm ngặt (strict),DDoS-PSHACK_FLOOD,1.0,0.55,0.4951
+ciot23_k1_norm_knn,CICIoT2023,nghiêm ngặt (strict),DDoS-RSTFINFLOOD,1.0,0.55,0.4951
+ciot23_k1_norm_knn,CICIoT2023,nghiêm ngặt (strict),DDoS-SYN_Flood,0.25,0.55,0.4951
+ciot23_k1_norm_knn,CICIoT2023,nghiêm ngặt (strict),DDoS-SlowLoris,0.9,0.55,0.4951
+ciot23_k1_norm_knn,CICIoT2023,nghiêm ngặt (strict),DDoS-SynonymousIP_Flood,0.3182,0.55,0.4951
+ciot23_k1_norm_knn,CICIoT2023,nghiêm ngặt (strict),DDoS-TCP_Flood,0.48,0.55,0.4951
+ciot23_k1_norm_knn,CICIoT2023,nghiêm ngặt (strict),DDoS-UDP_Flood,0.5517,0.55,0.4951
+ciot23_k1_norm_knn,CICIoT2023,nghiêm ngặt (strict),DDoS-UDP_Fragmentation,1.0,0.55,0.4951
+ciot23_k1_norm_knn,CICIoT2023,nghiêm ngặt (strict),DNS_Spoofing,0.2727,0.55,0.4951
+ciot23_k1_norm_knn,CICIoT2023,nghiêm ngặt (strict),DictionaryBruteForce,0.3,0.55,0.4951
+ciot23_k1_norm_knn,CICIoT2023,nghiêm ngặt (strict),DoS-HTTP_Flood,1.0,0.55,0.4951
+ciot23_k1_norm_knn,CICIoT2023,nghiêm ngặt (strict),DoS-SYN_Flood,0.3529,0.55,0.4951
+ciot23_k1_norm_knn,CICIoT2023,nghiêm ngặt (strict),DoS-TCP_Flood,0.6316,0.55,0.4951
+ciot23_k1_norm_knn,CICIoT2023,nghiêm ngặt (strict),DoS-UDP_Flood,0.7143,0.55,0.4951
+ciot23_k1_norm_knn,CICIoT2023,nghiêm ngặt (strict),MITM-ArpSpoofing,0.3636,0.55,0.4951
+ciot23_k1_norm_knn,CICIoT2023,nghiêm ngặt (strict),Mirai-greeth_flood,0.7692,0.55,0.4951
+ciot23_k1_norm_knn,CICIoT2023,nghiêm ngặt (strict),Mirai-greip_flood,0.6154,0.55,0.4951
+ciot23_k1_norm_knn,CICIoT2023,nghiêm ngặt (strict),Mirai-udpplain,1.0,0.55,0.4951
+ciot23_k1_norm_knn,CICIoT2023,nghiêm ngặt (strict),Recon-HostDiscovery,0.2,0.55,0.4951
+ciot23_k1_norm_knn,CICIoT2023,nghiêm ngặt (strict),Recon-OSScan,0.2,0.55,0.4951
+ciot23_k1_norm_knn,CICIoT2023,nghiêm ngặt (strict),Recon-PingSweep,0.2,0.55,0.4951
+ciot23_k1_norm_knn,CICIoT2023,nghiêm ngặt (strict),Recon-PortScan,0.1,0.55,0.4951
+ciot23_k1_norm_knn,CICIoT2023,nghiêm ngặt (strict),SqlInjection,0.0,0.55,0.4951
+ciot23_k1_norm_knn,CICIoT2023,nghiêm ngặt (strict),Uploading_Attack,0.1,0.55,0.4951
+ciot23_k1_norm_knn,CICIoT2023,nghiêm ngặt (strict),VulnerabilityScan,0.1818,0.55,0.4951
+ciot23_k1_norm_knn,CICIoT2023,nghiêm ngặt (strict),XSS,0.0,0.55,0.4951
+ciot23_k1_raw_knn,CICIoT2023,nghiêm ngặt (strict),BENIGN,0.4286,0.584,0.5319
+ciot23_k1_raw_knn,CICIoT2023,nghiêm ngặt (strict),Backdoor_Malware,0.2,0.584,0.5319
+ciot23_k1_raw_knn,CICIoT2023,nghiêm ngặt (strict),BrowserHijacking,0.1,0.584,0.5319
+ciot23_k1_raw_knn,CICIoT2023,nghiêm ngặt (strict),CommandInjection,0.1,0.584,0.5319
+ciot23_k1_raw_knn,CICIoT2023,nghiêm ngặt (strict),DDoS-ACK_Fragmentation,1.0,0.584,0.5319
+ciot23_k1_raw_knn,CICIoT2023,nghiêm ngặt (strict),DDoS-HTTP_Flood,0.6,0.584,0.5319
+ciot23_k1_raw_knn,CICIoT2023,nghiêm ngặt (strict),DDoS-ICMP_Flood,1.0,0.584,0.5319
+ciot23_k1_raw_knn,CICIoT2023,nghiêm ngặt (strict),DDoS-ICMP_Fragmentation,1.0,0.584,0.5319
+ciot23_k1_raw_knn,CICIoT2023,nghiêm ngặt (strict),DDoS-PSHACK_FLOOD,1.0,0.584,0.5319
+ciot23_k1_raw_knn,CICIoT2023,nghiêm ngặt (strict),DDoS-RSTFINFLOOD,1.0,0.584,0.5319
+ciot23_k1_raw_knn,CICIoT2023,nghiêm ngặt (strict),DDoS-SYN_Flood,0.2917,0.584,0.5319
+ciot23_k1_raw_knn,CICIoT2023,nghiêm ngặt (strict),DDoS-SlowLoris,0.9,0.584,0.5319
+ciot23_k1_raw_knn,CICIoT2023,nghiêm ngặt (strict),DDoS-SynonymousIP_Flood,0.3182,0.584,0.5319
+ciot23_k1_raw_knn,CICIoT2023,nghiêm ngặt (strict),DDoS-TCP_Flood,0.6,0.584,0.5319
+ciot23_k1_raw_knn,CICIoT2023,nghiêm ngặt (strict),DDoS-UDP_Flood,0.6207,0.584,0.5319
+ciot23_k1_raw_knn,CICIoT2023,nghiêm ngặt (strict),DDoS-UDP_Fragmentation,1.0,0.584,0.5319
+ciot23_k1_raw_knn,CICIoT2023,nghiêm ngặt (strict),DNS_Spoofing,0.2727,0.584,0.5319
+ciot23_k1_raw_knn,CICIoT2023,nghiêm ngặt (strict),DictionaryBruteForce,0.4,0.584,0.5319
+ciot23_k1_raw_knn,CICIoT2023,nghiêm ngặt (strict),DoS-HTTP_Flood,1.0,0.584,0.5319
+ciot23_k1_raw_knn,CICIoT2023,nghiêm ngặt (strict),DoS-SYN_Flood,0.3529,0.584,0.5319
+ciot23_k1_raw_knn,CICIoT2023,nghiêm ngặt (strict),DoS-TCP_Flood,0.6316,0.584,0.5319
+ciot23_k1_raw_knn,CICIoT2023,nghiêm ngặt (strict),DoS-UDP_Flood,0.7143,0.584,0.5319
+ciot23_k1_raw_knn,CICIoT2023,nghiêm ngặt (strict),MITM-ArpSpoofing,0.3636,0.584,0.5319
+ciot23_k1_raw_knn,CICIoT2023,nghiêm ngặt (strict),Mirai-greeth_flood,0.6923,0.584,0.5319
+ciot23_k1_raw_knn,CICIoT2023,nghiêm ngặt (strict),Mirai-greip_flood,0.6154,0.584,0.5319
+ciot23_k1_raw_knn,CICIoT2023,nghiêm ngặt (strict),Mirai-udpplain,1.0,0.584,0.5319
+ciot23_k1_raw_knn,CICIoT2023,nghiêm ngặt (strict),Recon-HostDiscovery,0.3,0.584,0.5319
+ciot23_k1_raw_knn,CICIoT2023,nghiêm ngặt (strict),Recon-OSScan,0.2,0.584,0.5319
+ciot23_k1_raw_knn,CICIoT2023,nghiêm ngặt (strict),Recon-PingSweep,0.4,0.584,0.5319
+ciot23_k1_raw_knn,CICIoT2023,nghiêm ngặt (strict),Recon-PortScan,0.2,0.584,0.5319
+ciot23_k1_raw_knn,CICIoT2023,nghiêm ngặt (strict),SqlInjection,0.2,0.584,0.5319
+ciot23_k1_raw_knn,CICIoT2023,nghiêm ngặt (strict),Uploading_Attack,0.2,0.584,0.5319
+ciot23_k1_raw_knn,CICIoT2023,nghiêm ngặt (strict),VulnerabilityScan,0.1818,0.584,0.5319
+ciot23_k1_raw_knn,CICIoT2023,nghiêm ngặt (strict),XSS,0.2,0.584,0.5319
+ciot23_k1_u0_knn,CICIoT2023,nghiêm ngặt (strict),BENIGN,0.1429,0.548,0.4859
+ciot23_k1_u0_knn,CICIoT2023,nghiêm ngặt (strict),Backdoor_Malware,0.0,0.548,0.4859
+ciot23_k1_u0_knn,CICIoT2023,nghiêm ngặt (strict),BrowserHijacking,0.2,0.548,0.4859
+ciot23_k1_u0_knn,CICIoT2023,nghiêm ngặt (strict),CommandInjection,0.1,0.548,0.4859
+ciot23_k1_u0_knn,CICIoT2023,nghiêm ngặt (strict),DDoS-ACK_Fragmentation,1.0,0.548,0.4859
+ciot23_k1_u0_knn,CICIoT2023,nghiêm ngặt (strict),DDoS-HTTP_Flood,0.6,0.548,0.4859
+ciot23_k1_u0_knn,CICIoT2023,nghiêm ngặt (strict),DDoS-ICMP_Flood,1.0,0.548,0.4859
+ciot23_k1_u0_knn,CICIoT2023,nghiêm ngặt (strict),DDoS-ICMP_Fragmentation,0.9167,0.548,0.4859
+ciot23_k1_u0_knn,CICIoT2023,nghiêm ngặt (strict),DDoS-PSHACK_FLOOD,0.9167,0.548,0.4859
+ciot23_k1_u0_knn,CICIoT2023,nghiêm ngặt (strict),DDoS-RSTFINFLOOD,1.0,0.548,0.4859
+ciot23_k1_u0_knn,CICIoT2023,nghiêm ngặt (strict),DDoS-SYN_Flood,0.375,0.548,0.4859
+ciot23_k1_u0_knn,CICIoT2023,nghiêm ngặt (strict),DDoS-SlowLoris,0.9,0.548,0.4859
+ciot23_k1_u0_knn,CICIoT2023,nghiêm ngặt (strict),DDoS-SynonymousIP_Flood,0.3182,0.548,0.4859
+ciot23_k1_u0_knn,CICIoT2023,nghiêm ngặt (strict),DDoS-TCP_Flood,0.56,0.548,0.4859
+ciot23_k1_u0_knn,CICIoT2023,nghiêm ngặt (strict),DDoS-UDP_Flood,0.5862,0.548,0.4859
+ciot23_k1_u0_knn,CICIoT2023,nghiêm ngặt (strict),DDoS-UDP_Fragmentation,1.0,0.548,0.4859
+ciot23_k1_u0_knn,CICIoT2023,nghiêm ngặt (strict),DNS_Spoofing,0.3636,0.548,0.4859
+ciot23_k1_u0_knn,CICIoT2023,nghiêm ngặt (strict),DictionaryBruteForce,0.0,0.548,0.4859
+ciot23_k1_u0_knn,CICIoT2023,nghiêm ngặt (strict),DoS-HTTP_Flood,0.8,0.548,0.4859
+ciot23_k1_u0_knn,CICIoT2023,nghiêm ngặt (strict),DoS-SYN_Flood,0.4706,0.548,0.4859
+ciot23_k1_u0_knn,CICIoT2023,nghiêm ngặt (strict),DoS-TCP_Flood,0.5789,0.548,0.4859
+ciot23_k1_u0_knn,CICIoT2023,nghiêm ngặt (strict),DoS-UDP_Flood,0.7143,0.548,0.4859
+ciot23_k1_u0_knn,CICIoT2023,nghiêm ngặt (strict),MITM-ArpSpoofing,0.2727,0.548,0.4859
+ciot23_k1_u0_knn,CICIoT2023,nghiêm ngặt (strict),Mirai-greeth_flood,0.6923,0.548,0.4859
+ciot23_k1_u0_knn,CICIoT2023,nghiêm ngặt (strict),Mirai-greip_flood,0.5385,0.548,0.4859
+ciot23_k1_u0_knn,CICIoT2023,nghiêm ngặt (strict),Mirai-udpplain,1.0,0.548,0.4859
+ciot23_k1_u0_knn,CICIoT2023,nghiêm ngặt (strict),Recon-HostDiscovery,0.3,0.548,0.4859
+ciot23_k1_u0_knn,CICIoT2023,nghiêm ngặt (strict),Recon-OSScan,0.1,0.548,0.4859
+ciot23_k1_u0_knn,CICIoT2023,nghiêm ngặt (strict),Recon-PingSweep,0.1,0.548,0.4859
+ciot23_k1_u0_knn,CICIoT2023,nghiêm ngặt (strict),Recon-PortScan,0.3,0.548,0.4859
+ciot23_k1_u0_knn,CICIoT2023,nghiêm ngặt (strict),SqlInjection,0.1,0.548,0.4859
+ciot23_k1_u0_knn,CICIoT2023,nghiêm ngặt (strict),Uploading_Attack,0.2,0.548,0.4859
+ciot23_k1_u0_knn,CICIoT2023,nghiêm ngặt (strict),VulnerabilityScan,0.2727,0.548,0.4859
+ciot23_k1_u0_knn,CICIoT2023,nghiêm ngặt (strict),XSS,0.1,0.548,0.4859
+ciot23_k1_u2_knn,CICIoT2023,nghiêm ngặt (strict),BENIGN,0.1429,0.554,0.4905
+ciot23_k1_u2_knn,CICIoT2023,nghiêm ngặt (strict),Backdoor_Malware,0.0,0.554,0.4905
+ciot23_k1_u2_knn,CICIoT2023,nghiêm ngặt (strict),BrowserHijacking,0.2,0.554,0.4905
+ciot23_k1_u2_knn,CICIoT2023,nghiêm ngặt (strict),CommandInjection,0.1,0.554,0.4905
+ciot23_k1_u2_knn,CICIoT2023,nghiêm ngặt (strict),DDoS-ACK_Fragmentation,1.0,0.554,0.4905
+ciot23_k1_u2_knn,CICIoT2023,nghiêm ngặt (strict),DDoS-HTTP_Flood,0.6,0.554,0.4905
+ciot23_k1_u2_knn,CICIoT2023,nghiêm ngặt (strict),DDoS-ICMP_Flood,1.0,0.554,0.4905
+ciot23_k1_u2_knn,CICIoT2023,nghiêm ngặt (strict),DDoS-ICMP_Fragmentation,0.9167,0.554,0.4905
+ciot23_k1_u2_knn,CICIoT2023,nghiêm ngặt (strict),DDoS-PSHACK_FLOOD,0.9583,0.554,0.4905
+ciot23_k1_u2_knn,CICIoT2023,nghiêm ngặt (strict),DDoS-RSTFINFLOOD,1.0,0.554,0.4905
+ciot23_k1_u2_knn,CICIoT2023,nghiêm ngặt (strict),DDoS-SYN_Flood,0.5,0.554,0.4905
+ciot23_k1_u2_knn,CICIoT2023,nghiêm ngặt (strict),DDoS-SlowLoris,0.9,0.554,0.4905
+ciot23_k1_u2_knn,CICIoT2023,nghiêm ngặt (strict),DDoS-SynonymousIP_Flood,0.3182,0.554,0.4905
+ciot23_k1_u2_knn,CICIoT2023,nghiêm ngặt (strict),DDoS-TCP_Flood,0.52,0.554,0.4905
+ciot23_k1_u2_knn,CICIoT2023,nghiêm ngặt (strict),DDoS-UDP_Flood,0.6207,0.554,0.4905
+ciot23_k1_u2_knn,CICIoT2023,nghiêm ngặt (strict),DDoS-UDP_Fragmentation,1.0,0.554,0.4905
+ciot23_k1_u2_knn,CICIoT2023,nghiêm ngặt (strict),DNS_Spoofing,0.3636,0.554,0.4905
+ciot23_k1_u2_knn,CICIoT2023,nghiêm ngặt (strict),DictionaryBruteForce,0.0,0.554,0.4905
+ciot23_k1_u2_knn,CICIoT2023,nghiêm ngặt (strict),DoS-HTTP_Flood,0.8,0.554,0.4905
+ciot23_k1_u2_knn,CICIoT2023,nghiêm ngặt (strict),DoS-SYN_Flood,0.4706,0.554,0.4905
+ciot23_k1_u2_knn,CICIoT2023,nghiêm ngặt (strict),DoS-TCP_Flood,0.5789,0.554,0.4905
+ciot23_k1_u2_knn,CICIoT2023,nghiêm ngặt (strict),DoS-UDP_Flood,0.619,0.554,0.4905
+ciot23_k1_u2_knn,CICIoT2023,nghiêm ngặt (strict),MITM-ArpSpoofing,0.2727,0.554,0.4905
+ciot23_k1_u2_knn,CICIoT2023,nghiêm ngặt (strict),Mirai-greeth_flood,0.6923,0.554,0.4905
+ciot23_k1_u2_knn,CICIoT2023,nghiêm ngặt (strict),Mirai-greip_flood,0.5385,0.554,0.4905
+ciot23_k1_u2_knn,CICIoT2023,nghiêm ngặt (strict),Mirai-udpplain,1.0,0.554,0.4905
+ciot23_k1_u2_knn,CICIoT2023,nghiêm ngặt (strict),Recon-HostDiscovery,0.3,0.554,0.4905
+ciot23_k1_u2_knn,CICIoT2023,nghiêm ngặt (strict),Recon-OSScan,0.1,0.554,0.4905
+ciot23_k1_u2_knn,CICIoT2023,nghiêm ngặt (strict),Recon-PingSweep,0.1,0.554,0.4905
+ciot23_k1_u2_knn,CICIoT2023,nghiêm ngặt (strict),Recon-PortScan,0.3,0.554,0.4905
+ciot23_k1_u2_knn,CICIoT2023,nghiêm ngặt (strict),SqlInjection,0.1,0.554,0.4905
+ciot23_k1_u2_knn,CICIoT2023,nghiêm ngặt (strict),Uploading_Attack,0.2,0.554,0.4905
+ciot23_k1_u2_knn,CICIoT2023,nghiêm ngặt (strict),VulnerabilityScan,0.3636,0.554,0.4905
+ciot23_k1_u2_knn,CICIoT2023,nghiêm ngặt (strict),XSS,0.1,0.554,0.4905
+ciot23_k5_base_knn,CICIoT2023,nghiêm ngặt (strict),BENIGN,0.2857,0.576,0.5123
+ciot23_k5_base_knn,CICIoT2023,nghiêm ngặt (strict),Backdoor_Malware,0.0,0.576,0.5123
+ciot23_k5_base_knn,CICIoT2023,nghiêm ngặt (strict),BrowserHijacking,0.1,0.576,0.5123
+ciot23_k5_base_knn,CICIoT2023,nghiêm ngặt (strict),CommandInjection,0.1,0.576,0.5123
+ciot23_k5_base_knn,CICIoT2023,nghiêm ngặt (strict),DDoS-ACK_Fragmentation,1.0,0.576,0.5123
+ciot23_k5_base_knn,CICIoT2023,nghiêm ngặt (strict),DDoS-HTTP_Flood,0.7,0.576,0.5123
+ciot23_k5_base_knn,CICIoT2023,nghiêm ngặt (strict),DDoS-ICMP_Flood,1.0,0.576,0.5123
+ciot23_k5_base_knn,CICIoT2023,nghiêm ngặt (strict),DDoS-ICMP_Fragmentation,0.9167,0.576,0.5123
+ciot23_k5_base_knn,CICIoT2023,nghiêm ngặt (strict),DDoS-PSHACK_FLOOD,1.0,0.576,0.5123
+ciot23_k5_base_knn,CICIoT2023,nghiêm ngặt (strict),DDoS-RSTFINFLOOD,1.0,0.576,0.5123
+ciot23_k5_base_knn,CICIoT2023,nghiêm ngặt (strict),DDoS-SYN_Flood,0.4583,0.576,0.5123
+ciot23_k5_base_knn,CICIoT2023,nghiêm ngặt (strict),DDoS-SlowLoris,0.9,0.576,0.5123
+ciot23_k5_base_knn,CICIoT2023,nghiêm ngặt (strict),DDoS-SynonymousIP_Flood,0.4091,0.576,0.5123
+ciot23_k5_base_knn,CICIoT2023,nghiêm ngặt (strict),DDoS-TCP_Flood,0.64,0.576,0.5123
+ciot23_k5_base_knn,CICIoT2023,nghiêm ngặt (strict),DDoS-UDP_Flood,0.6207,0.576,0.5123
+ciot23_k5_base_knn,CICIoT2023,nghiêm ngặt (strict),DDoS-UDP_Fragmentation,1.0,0.576,0.5123
+ciot23_k5_base_knn,CICIoT2023,nghiêm ngặt (strict),DNS_Spoofing,0.4545,0.576,0.5123
+ciot23_k5_base_knn,CICIoT2023,nghiêm ngặt (strict),DictionaryBruteForce,0.0,0.576,0.5123
+ciot23_k5_base_knn,CICIoT2023,nghiêm ngặt (strict),DoS-HTTP_Flood,0.8,0.576,0.5123
+ciot23_k5_base_knn,CICIoT2023,nghiêm ngặt (strict),DoS-SYN_Flood,0.4118,0.576,0.5123
+ciot23_k5_base_knn,CICIoT2023,nghiêm ngặt (strict),DoS-TCP_Flood,0.6316,0.576,0.5123
+ciot23_k5_base_knn,CICIoT2023,nghiêm ngặt (strict),DoS-UDP_Flood,0.6667,0.576,0.5123
+ciot23_k5_base_knn,CICIoT2023,nghiêm ngặt (strict),MITM-ArpSpoofing,0.0909,0.576,0.5123
+ciot23_k5_base_knn,CICIoT2023,nghiêm ngặt (strict),Mirai-greeth_flood,0.3077,0.576,0.5123
+ciot23_k5_base_knn,CICIoT2023,nghiêm ngặt (strict),Mirai-greip_flood,0.7692,0.576,0.5123
+ciot23_k5_base_knn,CICIoT2023,nghiêm ngặt (strict),Mirai-udpplain,1.0,0.576,0.5123
+ciot23_k5_base_knn,CICIoT2023,nghiêm ngặt (strict),Recon-HostDiscovery,0.6,0.576,0.5123
+ciot23_k5_base_knn,CICIoT2023,nghiêm ngặt (strict),Recon-OSScan,0.0,0.576,0.5123
+ciot23_k5_base_knn,CICIoT2023,nghiêm ngặt (strict),Recon-PingSweep,0.2,0.576,0.5123
+ciot23_k5_base_knn,CICIoT2023,nghiêm ngặt (strict),Recon-PortScan,0.1,0.576,0.5123
+ciot23_k5_base_knn,CICIoT2023,nghiêm ngặt (strict),SqlInjection,0.2,0.576,0.5123
+ciot23_k5_base_knn,CICIoT2023,nghiêm ngặt (strict),Uploading_Attack,0.3,0.576,0.5123
+ciot23_k5_base_knn,CICIoT2023,nghiêm ngặt (strict),VulnerabilityScan,0.4545,0.576,0.5123
+ciot23_k5_base_knn,CICIoT2023,nghiêm ngặt (strict),XSS,0.3,0.576,0.5123
+ciot23_k5_g8_knn,CICIoT2023,nghiêm ngặt (strict),BENIGN,0.2143,0.724,0.5291
+ciot23_k5_g8_knn,CICIoT2023,nghiêm ngặt (strict),BruteForce,0.0,0.724,0.5291
+ciot23_k5_g8_knn,CICIoT2023,nghiêm ngặt (strict),DDoS,0.8692,0.724,0.5291
+ciot23_k5_g8_knn,CICIoT2023,nghiêm ngặt (strict),DoS,0.5672,0.724,0.5291
+ciot23_k5_g8_knn,CICIoT2023,nghiêm ngặt (strict),Mirai,1.0,0.724,0.5291
+ciot23_k5_g8_knn,CICIoT2023,nghiêm ngặt (strict),Recon,0.5686,0.724,0.5291
+ciot23_k5_g8_knn,CICIoT2023,nghiêm ngặt (strict),Spoofing,0.3636,0.724,0.5291
+ciot23_k5_g8_knn,CICIoT2023,nghiêm ngặt (strict),Web,0.65,0.724,0.5291
+ciot23_k5_kb1000_knn,CICIoT2023,nghiêm ngặt (strict),BENIGN,0.2143,0.626,0.5749
+ciot23_k5_kb1000_knn,CICIoT2023,nghiêm ngặt (strict),Backdoor_Malware,0.3,0.626,0.5749
+ciot23_k5_kb1000_knn,CICIoT2023,nghiêm ngặt (strict),BrowserHijacking,0.5,0.626,0.5749
+ciot23_k5_kb1000_knn,CICIoT2023,nghiêm ngặt (strict),CommandInjection,0.1,0.626,0.5749
+ciot23_k5_kb1000_knn,CICIoT2023,nghiêm ngặt (strict),DDoS-ACK_Fragmentation,1.0,0.626,0.5749
+ciot23_k5_kb1000_knn,CICIoT2023,nghiêm ngặt (strict),DDoS-HTTP_Flood,0.8,0.626,0.5749
+ciot23_k5_kb1000_knn,CICIoT2023,nghiêm ngặt (strict),DDoS-ICMP_Flood,1.0,0.626,0.5749
+ciot23_k5_kb1000_knn,CICIoT2023,nghiêm ngặt (strict),DDoS-ICMP_Fragmentation,0.9167,0.626,0.5749
+ciot23_k5_kb1000_knn,CICIoT2023,nghiêm ngặt (strict),DDoS-PSHACK_FLOOD,1.0,0.626,0.5749
+ciot23_k5_kb1000_knn,CICIoT2023,nghiêm ngặt (strict),DDoS-RSTFINFLOOD,1.0,0.626,0.5749
+ciot23_k5_kb1000_knn,CICIoT2023,nghiêm ngặt (strict),DDoS-SYN_Flood,0.5833,0.626,0.5749
+ciot23_k5_kb1000_knn,CICIoT2023,nghiêm ngặt (strict),DDoS-SlowLoris,1.0,0.626,0.5749
+ciot23_k5_kb1000_knn,CICIoT2023,nghiêm ngặt (strict),DDoS-SynonymousIP_Flood,0.4091,0.626,0.5749
+ciot23_k5_kb1000_knn,CICIoT2023,nghiêm ngặt (strict),DDoS-TCP_Flood,0.76,0.626,0.5749
+ciot23_k5_kb1000_knn,CICIoT2023,nghiêm ngặt (strict),DDoS-UDP_Flood,0.7586,0.626,0.5749
+ciot23_k5_kb1000_knn,CICIoT2023,nghiêm ngặt (strict),DDoS-UDP_Fragmentation,1.0,0.626,0.5749
+ciot23_k5_kb1000_knn,CICIoT2023,nghiêm ngặt (strict),DNS_Spoofing,0.6364,0.626,0.5749
+ciot23_k5_kb1000_knn,CICIoT2023,nghiêm ngặt (strict),DictionaryBruteForce,0.6,0.626,0.5749
+ciot23_k5_kb1000_knn,CICIoT2023,nghiêm ngặt (strict),DoS-HTTP_Flood,0.9,0.626,0.5749
+ciot23_k5_kb1000_knn,CICIoT2023,nghiêm ngặt (strict),DoS-SYN_Flood,0.2941,0.626,0.5749
+ciot23_k5_kb1000_knn,CICIoT2023,nghiêm ngặt (strict),DoS-TCP_Flood,0.6316,0.626,0.5749
+ciot23_k5_kb1000_knn,CICIoT2023,nghiêm ngặt (strict),DoS-UDP_Flood,0.4762,0.626,0.5749
+ciot23_k5_kb1000_knn,CICIoT2023,nghiêm ngặt (strict),MITM-ArpSpoofing,0.5455,0.626,0.5749
+ciot23_k5_kb1000_knn,CICIoT2023,nghiêm ngặt (strict),Mirai-greeth_flood,0.5385,0.626,0.5749
+ciot23_k5_kb1000_knn,CICIoT2023,nghiêm ngặt (strict),Mirai-greip_flood,0.5385,0.626,0.5749
+ciot23_k5_kb1000_knn,CICIoT2023,nghiêm ngặt (strict),Mirai-udpplain,1.0,0.626,0.5749
+ciot23_k5_kb1000_knn,CICIoT2023,nghiêm ngặt (strict),Recon-HostDiscovery,0.5,0.626,0.5749
+ciot23_k5_kb1000_knn,CICIoT2023,nghiêm ngặt (strict),Recon-OSScan,0.1,0.626,0.5749
+ciot23_k5_kb1000_knn,CICIoT2023,nghiêm ngặt (strict),Recon-PingSweep,0.1,0.626,0.5749
+ciot23_k5_kb1000_knn,CICIoT2023,nghiêm ngặt (strict),Recon-PortScan,0.2,0.626,0.5749
+ciot23_k5_kb1000_knn,CICIoT2023,nghiêm ngặt (strict),SqlInjection,0.1,0.626,0.5749
+ciot23_k5_kb1000_knn,CICIoT2023,nghiêm ngặt (strict),Uploading_Attack,0.4,0.626,0.5749
+ciot23_k5_kb1000_knn,CICIoT2023,nghiêm ngặt (strict),VulnerabilityScan,0.5455,0.626,0.5749
+ciot23_k5_kb1000_knn,CICIoT2023,nghiêm ngặt (strict),XSS,0.1,0.626,0.5749
+ciot23_k5_kb5000_knn,CICIoT2023,nghiêm ngặt (strict),BENIGN,0.6429,0.65,0.5997
+ciot23_k5_kb5000_knn,CICIoT2023,nghiêm ngặt (strict),Backdoor_Malware,0.1,0.65,0.5997
+ciot23_k5_kb5000_knn,CICIoT2023,nghiêm ngặt (strict),BrowserHijacking,0.6,0.65,0.5997
+ciot23_k5_kb5000_knn,CICIoT2023,nghiêm ngặt (strict),CommandInjection,0.2,0.65,0.5997
+ciot23_k5_kb5000_knn,CICIoT2023,nghiêm ngặt (strict),DDoS-ACK_Fragmentation,1.0,0.65,0.5997
+ciot23_k5_kb5000_knn,CICIoT2023,nghiêm ngặt (strict),DDoS-HTTP_Flood,0.7,0.65,0.5997
+ciot23_k5_kb5000_knn,CICIoT2023,nghiêm ngặt (strict),DDoS-ICMP_Flood,1.0,0.65,0.5997
+ciot23_k5_kb5000_knn,CICIoT2023,nghiêm ngặt (strict),DDoS-ICMP_Fragmentation,0.9167,0.65,0.5997
+ciot23_k5_kb5000_knn,CICIoT2023,nghiêm ngặt (strict),DDoS-PSHACK_FLOOD,1.0,0.65,0.5997
+ciot23_k5_kb5000_knn,CICIoT2023,nghiêm ngặt (strict),DDoS-RSTFINFLOOD,1.0,0.65,0.5997
+ciot23_k5_kb5000_knn,CICIoT2023,nghiêm ngặt (strict),DDoS-SYN_Flood,0.6667,0.65,0.5997
+ciot23_k5_kb5000_knn,CICIoT2023,nghiêm ngặt (strict),DDoS-SlowLoris,0.9,0.65,0.5997
+ciot23_k5_kb5000_knn,CICIoT2023,nghiêm ngặt (strict),DDoS-SynonymousIP_Flood,0.1364,0.65,0.5997
+ciot23_k5_kb5000_knn,CICIoT2023,nghiêm ngặt (strict),DDoS-TCP_Flood,0.88,0.65,0.5997
+ciot23_k5_kb5000_knn,CICIoT2023,nghiêm ngặt (strict),DDoS-UDP_Flood,0.8276,0.65,0.5997
+ciot23_k5_kb5000_knn,CICIoT2023,nghiêm ngặt (strict),DDoS-UDP_Fragmentation,1.0,0.65,0.5997
+ciot23_k5_kb5000_knn,CICIoT2023,nghiêm ngặt (strict),DNS_Spoofing,0.5455,0.65,0.5997
+ciot23_k5_kb5000_knn,CICIoT2023,nghiêm ngặt (strict),DictionaryBruteForce,0.2,0.65,0.5997
+ciot23_k5_kb5000_knn,CICIoT2023,nghiêm ngặt (strict),DoS-HTTP_Flood,1.0,0.65,0.5997
+ciot23_k5_kb5000_knn,CICIoT2023,nghiêm ngặt (strict),DoS-SYN_Flood,0.4118,0.65,0.5997
+ciot23_k5_kb5000_knn,CICIoT2023,nghiêm ngặt (strict),DoS-TCP_Flood,0.4737,0.65,0.5997
+ciot23_k5_kb5000_knn,CICIoT2023,nghiêm ngặt (strict),DoS-UDP_Flood,0.4762,0.65,0.5997
+ciot23_k5_kb5000_knn,CICIoT2023,nghiêm ngặt (strict),MITM-ArpSpoofing,0.6364,0.65,0.5997
+ciot23_k5_kb5000_knn,CICIoT2023,nghiêm ngặt (strict),Mirai-greeth_flood,0.7692,0.65,0.5997
+ciot23_k5_kb5000_knn,CICIoT2023,nghiêm ngặt (strict),Mirai-greip_flood,0.7692,0.65,0.5997
+ciot23_k5_kb5000_knn,CICIoT2023,nghiêm ngặt (strict),Mirai-udpplain,1.0,0.65,0.5997
+ciot23_k5_kb5000_knn,CICIoT2023,nghiêm ngặt (strict),Recon-HostDiscovery,0.5,0.65,0.5997
+ciot23_k5_kb5000_knn,CICIoT2023,nghiêm ngặt (strict),Recon-OSScan,0.1,0.65,0.5997
+ciot23_k5_kb5000_knn,CICIoT2023,nghiêm ngặt (strict),Recon-PingSweep,0.1,0.65,0.5997
+ciot23_k5_kb5000_knn,CICIoT2023,nghiêm ngặt (strict),Recon-PortScan,0.7,0.65,0.5997
+ciot23_k5_kb5000_knn,CICIoT2023,nghiêm ngặt (strict),SqlInjection,0.4,0.65,0.5997
+ciot23_k5_kb5000_knn,CICIoT2023,nghiêm ngặt (strict),Uploading_Attack,0.0,0.65,0.5997
+ciot23_k5_kb5000_knn,CICIoT2023,nghiêm ngặt (strict),VulnerabilityScan,0.6364,0.65,0.5997
+ciot23_k5_kb5000_knn,CICIoT2023,nghiêm ngặt (strict),XSS,0.1,0.65,0.5997
+ciot23_k5_kb500_knn,CICIoT2023,nghiêm ngặt (strict),BENIGN,0.2857,0.572,0.5171
+ciot23_k5_kb500_knn,CICIoT2023,nghiêm ngặt (strict),Backdoor_Malware,0.1,0.572,0.5171
+ciot23_k5_kb500_knn,CICIoT2023,nghiêm ngặt (strict),BrowserHijacking,0.2,0.572,0.5171
+ciot23_k5_kb500_knn,CICIoT2023,nghiêm ngặt (strict),CommandInjection,0.3,0.572,0.5171
+ciot23_k5_kb500_knn,CICIoT2023,nghiêm ngặt (strict),DDoS-ACK_Fragmentation,1.0,0.572,0.5171
+ciot23_k5_kb500_knn,CICIoT2023,nghiêm ngặt (strict),DDoS-HTTP_Flood,0.8,0.572,0.5171
+ciot23_k5_kb500_knn,CICIoT2023,nghiêm ngặt (strict),DDoS-ICMP_Flood,1.0,0.572,0.5171
+ciot23_k5_kb500_knn,CICIoT2023,nghiêm ngặt (strict),DDoS-ICMP_Fragmentation,0.9167,0.572,0.5171
+ciot23_k5_kb500_knn,CICIoT2023,nghiêm ngặt (strict),DDoS-PSHACK_FLOOD,1.0,0.572,0.5171
+ciot23_k5_kb500_knn,CICIoT2023,nghiêm ngặt (strict),DDoS-RSTFINFLOOD,1.0,0.572,0.5171
+ciot23_k5_kb500_knn,CICIoT2023,nghiêm ngặt (strict),DDoS-SYN_Flood,0.375,0.572,0.5171
+ciot23_k5_kb500_knn,CICIoT2023,nghiêm ngặt (strict),DDoS-SlowLoris,1.0,0.572,0.5171
+ciot23_k5_kb500_knn,CICIoT2023,nghiêm ngặt (strict),DDoS-SynonymousIP_Flood,0.3636,0.572,0.5171
+ciot23_k5_kb500_knn,CICIoT2023,nghiêm ngặt (strict),DDoS-TCP_Flood,0.64,0.572,0.5171
+ciot23_k5_kb500_knn,CICIoT2023,nghiêm ngặt (strict),DDoS-UDP_Flood,0.6207,0.572,0.5171
+ciot23_k5_kb500_knn,CICIoT2023,nghiêm ngặt (strict),DDoS-UDP_Fragmentation,1.0,0.572,0.5171
+ciot23_k5_kb500_knn,CICIoT2023,nghiêm ngặt (strict),DNS_Spoofing,0.4545,0.572,0.5171
+ciot23_k5_kb500_knn,CICIoT2023,nghiêm ngặt (strict),DictionaryBruteForce,0.1,0.572,0.5171
+ciot23_k5_kb500_knn,CICIoT2023,nghiêm ngặt (strict),DoS-HTTP_Flood,0.7,0.572,0.5171
+ciot23_k5_kb500_knn,CICIoT2023,nghiêm ngặt (strict),DoS-SYN_Flood,0.4118,0.572,0.5171
+ciot23_k5_kb500_knn,CICIoT2023,nghiêm ngặt (strict),DoS-TCP_Flood,0.5789,0.572,0.5171
+ciot23_k5_kb500_knn,CICIoT2023,nghiêm ngặt (strict),DoS-UDP_Flood,0.4762,0.572,0.5171
+ciot23_k5_kb500_knn,CICIoT2023,nghiêm ngặt (strict),MITM-ArpSpoofing,0.2727,0.572,0.5171
+ciot23_k5_kb500_knn,CICIoT2023,nghiêm ngặt (strict),Mirai-greeth_flood,0.6154,0.572,0.5171
+ciot23_k5_kb500_knn,CICIoT2023,nghiêm ngặt (strict),Mirai-greip_flood,0.6154,0.572,0.5171
+ciot23_k5_kb500_knn,CICIoT2023,nghiêm ngặt (strict),Mirai-udpplain,1.0,0.572,0.5171
+ciot23_k5_kb500_knn,CICIoT2023,nghiêm ngặt (strict),Recon-HostDiscovery,0.6,0.572,0.5171
+ciot23_k5_kb500_knn,CICIoT2023,nghiêm ngặt (strict),Recon-OSScan,0.0,0.572,0.5171
+ciot23_k5_kb500_knn,CICIoT2023,nghiêm ngặt (strict),Recon-PingSweep,0.3,0.572,0.5171
+ciot23_k5_kb500_knn,CICIoT2023,nghiêm ngặt (strict),Recon-PortScan,0.3,0.572,0.5171
+ciot23_k5_kb500_knn,CICIoT2023,nghiêm ngặt (strict),SqlInjection,0.0,0.572,0.5171
+ciot23_k5_kb500_knn,CICIoT2023,nghiêm ngặt (strict),Uploading_Attack,0.1,0.572,0.5171
+ciot23_k5_kb500_knn,CICIoT2023,nghiêm ngặt (strict),VulnerabilityScan,0.4545,0.572,0.5171
+ciot23_k5_kb500_knn,CICIoT2023,nghiêm ngặt (strict),XSS,0.0,0.572,0.5171
+ciot23_k5_norm_knn,CICIoT2023,nghiêm ngặt (strict),BENIGN,0.2857,0.566,0.5135
+ciot23_k5_norm_knn,CICIoT2023,nghiêm ngặt (strict),Backdoor_Malware,0.2,0.566,0.5135
+ciot23_k5_norm_knn,CICIoT2023,nghiêm ngặt (strict),BrowserHijacking,0.2,0.566,0.5135
+ciot23_k5_norm_knn,CICIoT2023,nghiêm ngặt (strict),CommandInjection,0.3,0.566,0.5135
+ciot23_k5_norm_knn,CICIoT2023,nghiêm ngặt (strict),DDoS-ACK_Fragmentation,1.0,0.566,0.5135
+ciot23_k5_norm_knn,CICIoT2023,nghiêm ngặt (strict),DDoS-HTTP_Flood,0.7,0.566,0.5135
+ciot23_k5_norm_knn,CICIoT2023,nghiêm ngặt (strict),DDoS-ICMP_Flood,1.0,0.566,0.5135
+ciot23_k5_norm_knn,CICIoT2023,nghiêm ngặt (strict),DDoS-ICMP_Fragmentation,0.9167,0.566,0.5135
+ciot23_k5_norm_knn,CICIoT2023,nghiêm ngặt (strict),DDoS-PSHACK_FLOOD,1.0,0.566,0.5135
+ciot23_k5_norm_knn,CICIoT2023,nghiêm ngặt (strict),DDoS-RSTFINFLOOD,1.0,0.566,0.5135
+ciot23_k5_norm_knn,CICIoT2023,nghiêm ngặt (strict),DDoS-SYN_Flood,0.4167,0.566,0.5135
+ciot23_k5_norm_knn,CICIoT2023,nghiêm ngặt (strict),DDoS-SlowLoris,0.8,0.566,0.5135
+ciot23_k5_norm_knn,CICIoT2023,nghiêm ngặt (strict),DDoS-SynonymousIP_Flood,0.3182,0.566,0.5135
+ciot23_k5_norm_knn,CICIoT2023,nghiêm ngặt (strict),DDoS-TCP_Flood,0.56,0.566,0.5135
+ciot23_k5_norm_knn,CICIoT2023,nghiêm ngặt (strict),DDoS-UDP_Flood,0.5862,0.566,0.5135
+ciot23_k5_norm_knn,CICIoT2023,nghiêm ngặt (strict),DDoS-UDP_Fragmentation,1.0,0.566,0.5135
+ciot23_k5_norm_knn,CICIoT2023,nghiêm ngặt (strict),DNS_Spoofing,0.3636,0.566,0.5135
+ciot23_k5_norm_knn,CICIoT2023,nghiêm ngặt (strict),DictionaryBruteForce,0.6,0.566,0.5135
+ciot23_k5_norm_knn,CICIoT2023,nghiêm ngặt (strict),DoS-HTTP_Flood,0.9,0.566,0.5135
+ciot23_k5_norm_knn,CICIoT2023,nghiêm ngặt (strict),DoS-SYN_Flood,0.2941,0.566,0.5135
+ciot23_k5_norm_knn,CICIoT2023,nghiêm ngặt (strict),DoS-TCP_Flood,0.4737,0.566,0.5135
+ciot23_k5_norm_knn,CICIoT2023,nghiêm ngặt (strict),DoS-UDP_Flood,0.6667,0.566,0.5135
+ciot23_k5_norm_knn,CICIoT2023,nghiêm ngặt (strict),MITM-ArpSpoofing,0.3636,0.566,0.5135
+ciot23_k5_norm_knn,CICIoT2023,nghiêm ngặt (strict),Mirai-greeth_flood,0.6154,0.566,0.5135
+ciot23_k5_norm_knn,CICIoT2023,nghiêm ngặt (strict),Mirai-greip_flood,0.6154,0.566,0.5135
+ciot23_k5_norm_knn,CICIoT2023,nghiêm ngặt (strict),Mirai-udpplain,1.0,0.566,0.5135
+ciot23_k5_norm_knn,CICIoT2023,nghiêm ngặt (strict),Recon-HostDiscovery,0.5,0.566,0.5135
+ciot23_k5_norm_knn,CICIoT2023,nghiêm ngặt (strict),Recon-OSScan,0.0,0.566,0.5135
+ciot23_k5_norm_knn,CICIoT2023,nghiêm ngặt (strict),Recon-PingSweep,0.3,0.566,0.5135
+ciot23_k5_norm_knn,CICIoT2023,nghiêm ngặt (strict),Recon-PortScan,0.2,0.566,0.5135
+ciot23_k5_norm_knn,CICIoT2023,nghiêm ngặt (strict),SqlInjection,0.0,0.566,0.5135
+ciot23_k5_norm_knn,CICIoT2023,nghiêm ngặt (strict),Uploading_Attack,0.1,0.566,0.5135
+ciot23_k5_norm_knn,CICIoT2023,nghiêm ngặt (strict),VulnerabilityScan,0.1818,0.566,0.5135
+ciot23_k5_norm_knn,CICIoT2023,nghiêm ngặt (strict),XSS,0.0,0.566,0.5135
+ciot23_k5_raw_knn,CICIoT2023,nghiêm ngặt (strict),BENIGN,0.3571,0.606,0.5563
+ciot23_k5_raw_knn,CICIoT2023,nghiêm ngặt (strict),Backdoor_Malware,0.2,0.606,0.5563
+ciot23_k5_raw_knn,CICIoT2023,nghiêm ngặt (strict),BrowserHijacking,0.1,0.606,0.5563
+ciot23_k5_raw_knn,CICIoT2023,nghiêm ngặt (strict),CommandInjection,0.3,0.606,0.5563
+ciot23_k5_raw_knn,CICIoT2023,nghiêm ngặt (strict),DDoS-ACK_Fragmentation,1.0,0.606,0.5563
+ciot23_k5_raw_knn,CICIoT2023,nghiêm ngặt (strict),DDoS-HTTP_Flood,0.7,0.606,0.5563
+ciot23_k5_raw_knn,CICIoT2023,nghiêm ngặt (strict),DDoS-ICMP_Flood,1.0,0.606,0.5563
+ciot23_k5_raw_knn,CICIoT2023,nghiêm ngặt (strict),DDoS-ICMP_Fragmentation,0.9167,0.606,0.5563
+ciot23_k5_raw_knn,CICIoT2023,nghiêm ngặt (strict),DDoS-PSHACK_FLOOD,1.0,0.606,0.5563
+ciot23_k5_raw_knn,CICIoT2023,nghiêm ngặt (strict),DDoS-RSTFINFLOOD,1.0,0.606,0.5563
+ciot23_k5_raw_knn,CICIoT2023,nghiêm ngặt (strict),DDoS-SYN_Flood,0.375,0.606,0.5563
+ciot23_k5_raw_knn,CICIoT2023,nghiêm ngặt (strict),DDoS-SlowLoris,0.9,0.606,0.5563
+ciot23_k5_raw_knn,CICIoT2023,nghiêm ngặt (strict),DDoS-SynonymousIP_Flood,0.4091,0.606,0.5563
+ciot23_k5_raw_knn,CICIoT2023,nghiêm ngặt (strict),DDoS-TCP_Flood,0.68,0.606,0.5563
+ciot23_k5_raw_knn,CICIoT2023,nghiêm ngặt (strict),DDoS-UDP_Flood,0.5517,0.606,0.5563
+ciot23_k5_raw_knn,CICIoT2023,nghiêm ngặt (strict),DDoS-UDP_Fragmentation,1.0,0.606,0.5563
+ciot23_k5_raw_knn,CICIoT2023,nghiêm ngặt (strict),DNS_Spoofing,0.4545,0.606,0.5563
+ciot23_k5_raw_knn,CICIoT2023,nghiêm ngặt (strict),DictionaryBruteForce,0.5,0.606,0.5563
+ciot23_k5_raw_knn,CICIoT2023,nghiêm ngặt (strict),DoS-HTTP_Flood,0.8,0.606,0.5563
+ciot23_k5_raw_knn,CICIoT2023,nghiêm ngặt (strict),DoS-SYN_Flood,0.4706,0.606,0.5563
+ciot23_k5_raw_knn,CICIoT2023,nghiêm ngặt (strict),DoS-TCP_Flood,0.6316,0.606,0.5563
+ciot23_k5_raw_knn,CICIoT2023,nghiêm ngặt (strict),DoS-UDP_Flood,0.7143,0.606,0.5563
+ciot23_k5_raw_knn,CICIoT2023,nghiêm ngặt (strict),MITM-ArpSpoofing,0.2727,0.606,0.5563
+ciot23_k5_raw_knn,CICIoT2023,nghiêm ngặt (strict),Mirai-greeth_flood,0.6923,0.606,0.5563
+ciot23_k5_raw_knn,CICIoT2023,nghiêm ngặt (strict),Mirai-greip_flood,0.6154,0.606,0.5563
+ciot23_k5_raw_knn,CICIoT2023,nghiêm ngặt (strict),Mirai-udpplain,1.0,0.606,0.5563
+ciot23_k5_raw_knn,CICIoT2023,nghiêm ngặt (strict),Recon-HostDiscovery,0.5,0.606,0.5563
+ciot23_k5_raw_knn,CICIoT2023,nghiêm ngặt (strict),Recon-OSScan,0.0,0.606,0.5563
+ciot23_k5_raw_knn,CICIoT2023,nghiêm ngặt (strict),Recon-PingSweep,0.5,0.606,0.5563
+ciot23_k5_raw_knn,CICIoT2023,nghiêm ngặt (strict),Recon-PortScan,0.2,0.606,0.5563
+ciot23_k5_raw_knn,CICIoT2023,nghiêm ngặt (strict),SqlInjection,0.3,0.606,0.5563
+ciot23_k5_raw_knn,CICIoT2023,nghiêm ngặt (strict),Uploading_Attack,0.2,0.606,0.5563
+ciot23_k5_raw_knn,CICIoT2023,nghiêm ngặt (strict),VulnerabilityScan,0.2727,0.606,0.5563
+ciot23_k5_raw_knn,CICIoT2023,nghiêm ngặt (strict),XSS,0.3,0.606,0.5563
+ciot23_k5_rawkb5000_knn,CICIoT2023,nghiêm ngặt (strict),BENIGN,0.3571,0.664,0.6322
+ciot23_k5_rawkb5000_knn,CICIoT2023,nghiêm ngặt (strict),Backdoor_Malware,0.4,0.664,0.6322
+ciot23_k5_rawkb5000_knn,CICIoT2023,nghiêm ngặt (strict),BrowserHijacking,0.6,0.664,0.6322
+ciot23_k5_rawkb5000_knn,CICIoT2023,nghiêm ngặt (strict),CommandInjection,0.5,0.664,0.6322
+ciot23_k5_rawkb5000_knn,CICIoT2023,nghiêm ngặt (strict),DDoS-ACK_Fragmentation,1.0,0.664,0.6322
+ciot23_k5_rawkb5000_knn,CICIoT2023,nghiêm ngặt (strict),DDoS-HTTP_Flood,0.9,0.664,0.6322
+ciot23_k5_rawkb5000_knn,CICIoT2023,nghiêm ngặt (strict),DDoS-ICMP_Flood,1.0,0.664,0.6322
+ciot23_k5_rawkb5000_knn,CICIoT2023,nghiêm ngặt (strict),DDoS-ICMP_Fragmentation,0.9167,0.664,0.6322
+ciot23_k5_rawkb5000_knn,CICIoT2023,nghiêm ngặt (strict),DDoS-PSHACK_FLOOD,1.0,0.664,0.6322
+ciot23_k5_rawkb5000_knn,CICIoT2023,nghiêm ngặt (strict),DDoS-RSTFINFLOOD,1.0,0.664,0.6322
+ciot23_k5_rawkb5000_knn,CICIoT2023,nghiêm ngặt (strict),DDoS-SYN_Flood,0.4583,0.664,0.6322
+ciot23_k5_rawkb5000_knn,CICIoT2023,nghiêm ngặt (strict),DDoS-SlowLoris,1.0,0.664,0.6322
+ciot23_k5_rawkb5000_knn,CICIoT2023,nghiêm ngặt (strict),DDoS-SynonymousIP_Flood,0.2273,0.664,0.6322
+ciot23_k5_rawkb5000_knn,CICIoT2023,nghiêm ngặt (strict),DDoS-TCP_Flood,0.64,0.664,0.6322
+ciot23_k5_rawkb5000_knn,CICIoT2023,nghiêm ngặt (strict),DDoS-UDP_Flood,0.7931,0.664,0.6322
+ciot23_k5_rawkb5000_knn,CICIoT2023,nghiêm ngặt (strict),DDoS-UDP_Fragmentation,1.0,0.664,0.6322
+ciot23_k5_rawkb5000_knn,CICIoT2023,nghiêm ngặt (strict),DNS_Spoofing,0.5455,0.664,0.6322
+ciot23_k5_rawkb5000_knn,CICIoT2023,nghiêm ngặt (strict),DictionaryBruteForce,0.6,0.664,0.6322
+ciot23_k5_rawkb5000_knn,CICIoT2023,nghiêm ngặt (strict),DoS-HTTP_Flood,1.0,0.664,0.6322
+ciot23_k5_rawkb5000_knn,CICIoT2023,nghiêm ngặt (strict),DoS-SYN_Flood,0.2941,0.664,0.6322
+ciot23_k5_rawkb5000_knn,CICIoT2023,nghiêm ngặt (strict),DoS-TCP_Flood,0.5789,0.664,0.6322
+ciot23_k5_rawkb5000_knn,CICIoT2023,nghiêm ngặt (strict),DoS-UDP_Flood,0.7143,0.664,0.6322
+ciot23_k5_rawkb5000_knn,CICIoT2023,nghiêm ngặt (strict),MITM-ArpSpoofing,0.5455,0.664,0.6322
+ciot23_k5_rawkb5000_knn,CICIoT2023,nghiêm ngặt (strict),Mirai-greeth_flood,0.9231,0.664,0.6322
+ciot23_k5_rawkb5000_knn,CICIoT2023,nghiêm ngặt (strict),Mirai-greip_flood,0.8462,0.664,0.6322
+ciot23_k5_rawkb5000_knn,CICIoT2023,nghiêm ngặt (strict),Mirai-udpplain,1.0,0.664,0.6322
+ciot23_k5_rawkb5000_knn,CICIoT2023,nghiêm ngặt (strict),Recon-HostDiscovery,0.5,0.664,0.6322
+ciot23_k5_rawkb5000_knn,CICIoT2023,nghiêm ngặt (strict),Recon-OSScan,0.6,0.664,0.6322
+ciot23_k5_rawkb5000_knn,CICIoT2023,nghiêm ngặt (strict),Recon-PingSweep,0.1,0.664,0.6322
+ciot23_k5_rawkb5000_knn,CICIoT2023,nghiêm ngặt (strict),Recon-PortScan,0.3,0.664,0.6322
+ciot23_k5_rawkb5000_knn,CICIoT2023,nghiêm ngặt (strict),SqlInjection,0.3,0.664,0.6322
+ciot23_k5_rawkb5000_knn,CICIoT2023,nghiêm ngặt (strict),Uploading_Attack,0.2,0.664,0.6322
+ciot23_k5_rawkb5000_knn,CICIoT2023,nghiêm ngặt (strict),VulnerabilityScan,0.4545,0.664,0.6322
+ciot23_k5_rawkb5000_knn,CICIoT2023,nghiêm ngặt (strict),XSS,0.2,0.664,0.6322
+ciot23_k5_u0_knn,CICIoT2023,nghiêm ngặt (strict),BENIGN,0.3571,0.558,0.499
+ciot23_k5_u0_knn,CICIoT2023,nghiêm ngặt (strict),Backdoor_Malware,0.0,0.558,0.499
+ciot23_k5_u0_knn,CICIoT2023,nghiêm ngặt (strict),BrowserHijacking,0.1,0.558,0.499
+ciot23_k5_u0_knn,CICIoT2023,nghiêm ngặt (strict),CommandInjection,0.1,0.558,0.499
+ciot23_k5_u0_knn,CICIoT2023,nghiêm ngặt (strict),DDoS-ACK_Fragmentation,1.0,0.558,0.499
+ciot23_k5_u0_knn,CICIoT2023,nghiêm ngặt (strict),DDoS-HTTP_Flood,0.7,0.558,0.499
+ciot23_k5_u0_knn,CICIoT2023,nghiêm ngặt (strict),DDoS-ICMP_Flood,1.0,0.558,0.499
+ciot23_k5_u0_knn,CICIoT2023,nghiêm ngặt (strict),DDoS-ICMP_Fragmentation,0.9167,0.558,0.499
+ciot23_k5_u0_knn,CICIoT2023,nghiêm ngặt (strict),DDoS-PSHACK_FLOOD,1.0,0.558,0.499
+ciot23_k5_u0_knn,CICIoT2023,nghiêm ngặt (strict),DDoS-RSTFINFLOOD,1.0,0.558,0.499
+ciot23_k5_u0_knn,CICIoT2023,nghiêm ngặt (strict),DDoS-SYN_Flood,0.375,0.558,0.499
+ciot23_k5_u0_knn,CICIoT2023,nghiêm ngặt (strict),DDoS-SlowLoris,0.9,0.558,0.499
+ciot23_k5_u0_knn,CICIoT2023,nghiêm ngặt (strict),DDoS-SynonymousIP_Flood,0.3182,0.558,0.499
+ciot23_k5_u0_knn,CICIoT2023,nghiêm ngặt (strict),DDoS-TCP_Flood,0.48,0.558,0.499
+ciot23_k5_u0_knn,CICIoT2023,nghiêm ngặt (strict),DDoS-UDP_Flood,0.6207,0.558,0.499
+ciot23_k5_u0_knn,CICIoT2023,nghiêm ngặt (strict),DDoS-UDP_Fragmentation,1.0,0.558,0.499
+ciot23_k5_u0_knn,CICIoT2023,nghiêm ngặt (strict),DNS_Spoofing,0.4545,0.558,0.499
+ciot23_k5_u0_knn,CICIoT2023,nghiêm ngặt (strict),DictionaryBruteForce,0.0,0.558,0.499
+ciot23_k5_u0_knn,CICIoT2023,nghiêm ngặt (strict),DoS-HTTP_Flood,0.8,0.558,0.499
+ciot23_k5_u0_knn,CICIoT2023,nghiêm ngặt (strict),DoS-SYN_Flood,0.3529,0.558,0.499
+ciot23_k5_u0_knn,CICIoT2023,nghiêm ngặt (strict),DoS-TCP_Flood,0.6316,0.558,0.499
+ciot23_k5_u0_knn,CICIoT2023,nghiêm ngặt (strict),DoS-UDP_Flood,0.7143,0.558,0.499
+ciot23_k5_u0_knn,CICIoT2023,nghiêm ngặt (strict),MITM-ArpSpoofing,0.0909,0.558,0.499
+ciot23_k5_u0_knn,CICIoT2023,nghiêm ngặt (strict),Mirai-greeth_flood,0.3077,0.558,0.499
+ciot23_k5_u0_knn,CICIoT2023,nghiêm ngặt (strict),Mirai-greip_flood,0.6923,0.558,0.499
+ciot23_k5_u0_knn,CICIoT2023,nghiêm ngặt (strict),Mirai-udpplain,1.0,0.558,0.499
+ciot23_k5_u0_knn,CICIoT2023,nghiêm ngặt (strict),Recon-HostDiscovery,0.6,0.558,0.499
+ciot23_k5_u0_knn,CICIoT2023,nghiêm ngặt (strict),Recon-OSScan,0.0,0.558,0.499
+ciot23_k5_u0_knn,CICIoT2023,nghiêm ngặt (strict),Recon-PingSweep,0.2,0.558,0.499
+ciot23_k5_u0_knn,CICIoT2023,nghiêm ngặt (strict),Recon-PortScan,0.1,0.558,0.499
+ciot23_k5_u0_knn,CICIoT2023,nghiêm ngặt (strict),SqlInjection,0.2,0.558,0.499
+ciot23_k5_u0_knn,CICIoT2023,nghiêm ngặt (strict),Uploading_Attack,0.3,0.558,0.499
+ciot23_k5_u0_knn,CICIoT2023,nghiêm ngặt (strict),VulnerabilityScan,0.4545,0.558,0.499
+ciot23_k5_u0_knn,CICIoT2023,nghiêm ngặt (strict),XSS,0.2,0.558,0.499
+ciot23_k5_u2_knn,CICIoT2023,nghiêm ngặt (strict),BENIGN,0.3571,0.562,0.5001
+ciot23_k5_u2_knn,CICIoT2023,nghiêm ngặt (strict),Backdoor_Malware,0.0,0.562,0.5001
+ciot23_k5_u2_knn,CICIoT2023,nghiêm ngặt (strict),BrowserHijacking,0.1,0.562,0.5001
+ciot23_k5_u2_knn,CICIoT2023,nghiêm ngặt (strict),CommandInjection,0.1,0.562,0.5001
+ciot23_k5_u2_knn,CICIoT2023,nghiêm ngặt (strict),DDoS-ACK_Fragmentation,1.0,0.562,0.5001
+ciot23_k5_u2_knn,CICIoT2023,nghiêm ngặt (strict),DDoS-HTTP_Flood,0.7,0.562,0.5001
+ciot23_k5_u2_knn,CICIoT2023,nghiêm ngặt (strict),DDoS-ICMP_Flood,1.0,0.562,0.5001
+ciot23_k5_u2_knn,CICIoT2023,nghiêm ngặt (strict),DDoS-ICMP_Fragmentation,0.9167,0.562,0.5001
+ciot23_k5_u2_knn,CICIoT2023,nghiêm ngặt (strict),DDoS-PSHACK_FLOOD,0.9583,0.562,0.5001
+ciot23_k5_u2_knn,CICIoT2023,nghiêm ngặt (strict),DDoS-RSTFINFLOOD,1.0,0.562,0.5001
+ciot23_k5_u2_knn,CICIoT2023,nghiêm ngặt (strict),DDoS-SYN_Flood,0.4167,0.562,0.5001
+ciot23_k5_u2_knn,CICIoT2023,nghiêm ngặt (strict),DDoS-SlowLoris,0.9,0.562,0.5001
+ciot23_k5_u2_knn,CICIoT2023,nghiêm ngặt (strict),DDoS-SynonymousIP_Flood,0.3182,0.562,0.5001
+ciot23_k5_u2_knn,CICIoT2023,nghiêm ngặt (strict),DDoS-TCP_Flood,0.56,0.562,0.5001
+ciot23_k5_u2_knn,CICIoT2023,nghiêm ngặt (strict),DDoS-UDP_Flood,0.7241,0.562,0.5001
+ciot23_k5_u2_knn,CICIoT2023,nghiêm ngặt (strict),DDoS-UDP_Fragmentation,1.0,0.562,0.5001
+ciot23_k5_u2_knn,CICIoT2023,nghiêm ngặt (strict),DNS_Spoofing,0.4545,0.562,0.5001
+ciot23_k5_u2_knn,CICIoT2023,nghiêm ngặt (strict),DictionaryBruteForce,0.0,0.562,0.5001
+ciot23_k5_u2_knn,CICIoT2023,nghiêm ngặt (strict),DoS-HTTP_Flood,0.8,0.562,0.5001
+ciot23_k5_u2_knn,CICIoT2023,nghiêm ngặt (strict),DoS-SYN_Flood,0.3529,0.562,0.5001
+ciot23_k5_u2_knn,CICIoT2023,nghiêm ngặt (strict),DoS-TCP_Flood,0.5789,0.562,0.5001
+ciot23_k5_u2_knn,CICIoT2023,nghiêm ngặt (strict),DoS-UDP_Flood,0.619,0.562,0.5001
+ciot23_k5_u2_knn,CICIoT2023,nghiêm ngặt (strict),MITM-ArpSpoofing,0.0909,0.562,0.5001
+ciot23_k5_u2_knn,CICIoT2023,nghiêm ngặt (strict),Mirai-greeth_flood,0.3077,0.562,0.5001
+ciot23_k5_u2_knn,CICIoT2023,nghiêm ngặt (strict),Mirai-greip_flood,0.6923,0.562,0.5001
+ciot23_k5_u2_knn,CICIoT2023,nghiêm ngặt (strict),Mirai-udpplain,1.0,0.562,0.5001
+ciot23_k5_u2_knn,CICIoT2023,nghiêm ngặt (strict),Recon-HostDiscovery,0.6,0.562,0.5001
+ciot23_k5_u2_knn,CICIoT2023,nghiêm ngặt (strict),Recon-OSScan,0.0,0.562,0.5001
+ciot23_k5_u2_knn,CICIoT2023,nghiêm ngặt (strict),Recon-PingSweep,0.1,0.562,0.5001
+ciot23_k5_u2_knn,CICIoT2023,nghiêm ngặt (strict),Recon-PortScan,0.1,0.562,0.5001
+ciot23_k5_u2_knn,CICIoT2023,nghiêm ngặt (strict),SqlInjection,0.3,0.562,0.5001
+ciot23_k5_u2_knn,CICIoT2023,nghiêm ngặt (strict),Uploading_Attack,0.3,0.562,0.5001
+ciot23_k5_u2_knn,CICIoT2023,nghiêm ngặt (strict),VulnerabilityScan,0.4545,0.562,0.5001
+ciot23_k5_u2_knn,CICIoT2023,nghiêm ngặt (strict),XSS,0.2,0.562,0.5001
+ciot_k1_paper,CICIoT2023,nghiêm ngặt (strict),BENIGN,0.1429,0.536,0.474
+ciot_k1_paper,CICIoT2023,nghiêm ngặt (strict),Backdoor_Malware,0.0,0.536,0.474
+ciot_k1_paper,CICIoT2023,nghiêm ngặt (strict),BrowserHijacking,0.2,0.536,0.474
+ciot_k1_paper,CICIoT2023,nghiêm ngặt (strict),CommandInjection,0.1,0.536,0.474
+ciot_k1_paper,CICIoT2023,nghiêm ngặt (strict),DDoS-ACK_Fragmentation,1.0,0.536,0.474
+ciot_k1_paper,CICIoT2023,nghiêm ngặt (strict),DDoS-HTTP_Flood,0.6,0.536,0.474
+ciot_k1_paper,CICIoT2023,nghiêm ngặt (strict),DDoS-ICMP_Flood,1.0,0.536,0.474
+ciot_k1_paper,CICIoT2023,nghiêm ngặt (strict),DDoS-ICMP_Fragmentation,0.8333,0.536,0.474
+ciot_k1_paper,CICIoT2023,nghiêm ngặt (strict),DDoS-PSHACK_FLOOD,0.9583,0.536,0.474
+ciot_k1_paper,CICIoT2023,nghiêm ngặt (strict),DDoS-RSTFINFLOOD,1.0,0.536,0.474
+ciot_k1_paper,CICIoT2023,nghiêm ngặt (strict),DDoS-SYN_Flood,0.25,0.536,0.474
+ciot_k1_paper,CICIoT2023,nghiêm ngặt (strict),DDoS-SlowLoris,0.9,0.536,0.474
+ciot_k1_paper,CICIoT2023,nghiêm ngặt (strict),DDoS-SynonymousIP_Flood,0.3636,0.536,0.474
+ciot_k1_paper,CICIoT2023,nghiêm ngặt (strict),DDoS-TCP_Flood,0.52,0.536,0.474
+ciot_k1_paper,CICIoT2023,nghiêm ngặt (strict),DDoS-UDP_Flood,0.5172,0.536,0.474
+ciot_k1_paper,CICIoT2023,nghiêm ngặt (strict),DDoS-UDP_Fragmentation,0.9091,0.536,0.474
+ciot_k1_paper,CICIoT2023,nghiêm ngặt (strict),DNS_Spoofing,0.3636,0.536,0.474
+ciot_k1_paper,CICIoT2023,nghiêm ngặt (strict),DictionaryBruteForce,0.0,0.536,0.474
+ciot_k1_paper,CICIoT2023,nghiêm ngặt (strict),DoS-HTTP_Flood,0.8,0.536,0.474
+ciot_k1_paper,CICIoT2023,nghiêm ngặt (strict),DoS-SYN_Flood,0.4706,0.536,0.474
+ciot_k1_paper,CICIoT2023,nghiêm ngặt (strict),DoS-TCP_Flood,0.6316,0.536,0.474
+ciot_k1_paper,CICIoT2023,nghiêm ngặt (strict),DoS-UDP_Flood,0.7619,0.536,0.474
+ciot_k1_paper,CICIoT2023,nghiêm ngặt (strict),MITM-ArpSpoofing,0.2727,0.536,0.474
+ciot_k1_paper,CICIoT2023,nghiêm ngặt (strict),Mirai-greeth_flood,0.6923,0.536,0.474
+ciot_k1_paper,CICIoT2023,nghiêm ngặt (strict),Mirai-greip_flood,0.5385,0.536,0.474
+ciot_k1_paper,CICIoT2023,nghiêm ngặt (strict),Mirai-udpplain,1.0,0.536,0.474
+ciot_k1_paper,CICIoT2023,nghiêm ngặt (strict),Recon-HostDiscovery,0.3,0.536,0.474
+ciot_k1_paper,CICIoT2023,nghiêm ngặt (strict),Recon-OSScan,0.1,0.536,0.474
+ciot_k1_paper,CICIoT2023,nghiêm ngặt (strict),Recon-PingSweep,0.2,0.536,0.474
+ciot_k1_paper,CICIoT2023,nghiêm ngặt (strict),Recon-PortScan,0.3,0.536,0.474
+ciot_k1_paper,CICIoT2023,nghiêm ngặt (strict),SqlInjection,0.1,0.536,0.474
+ciot_k1_paper,CICIoT2023,nghiêm ngặt (strict),Uploading_Attack,0.2,0.536,0.474
+ciot_k1_paper,CICIoT2023,nghiêm ngặt (strict),VulnerabilityScan,0.0909,0.536,0.474
+ciot_k1_paper,CICIoT2023,nghiêm ngặt (strict),XSS,0.0,0.536,0.474
+ciot_k1_paper,CICIoT2023,dự phòng (fallback),BENIGN,0.1429,0.544,0.4848
+ciot_k1_paper,CICIoT2023,dự phòng (fallback),Backdoor_Malware,0.0,0.544,0.4848
+ciot_k1_paper,CICIoT2023,dự phòng (fallback),BrowserHijacking,0.2,0.544,0.4848
+ciot_k1_paper,CICIoT2023,dự phòng (fallback),CommandInjection,0.1,0.544,0.4848
+ciot_k1_paper,CICIoT2023,dự phòng (fallback),DDoS-ACK_Fragmentation,1.0,0.544,0.4848
+ciot_k1_paper,CICIoT2023,dự phòng (fallback),DDoS-HTTP_Flood,0.6,0.544,0.4848
+ciot_k1_paper,CICIoT2023,dự phòng (fallback),DDoS-ICMP_Flood,1.0,0.544,0.4848
+ciot_k1_paper,CICIoT2023,dự phòng (fallback),DDoS-ICMP_Fragmentation,0.9167,0.544,0.4848
+ciot_k1_paper,CICIoT2023,dự phòng (fallback),DDoS-PSHACK_FLOOD,0.9583,0.544,0.4848
+ciot_k1_paper,CICIoT2023,dự phòng (fallback),DDoS-RSTFINFLOOD,1.0,0.544,0.4848
+ciot_k1_paper,CICIoT2023,dự phòng (fallback),DDoS-SYN_Flood,0.25,0.544,0.4848
+ciot_k1_paper,CICIoT2023,dự phòng (fallback),DDoS-SlowLoris,0.9,0.544,0.4848
+ciot_k1_paper,CICIoT2023,dự phòng (fallback),DDoS-SynonymousIP_Flood,0.3636,0.544,0.4848
+ciot_k1_paper,CICIoT2023,dự phòng (fallback),DDoS-TCP_Flood,0.52,0.544,0.4848
+ciot_k1_paper,CICIoT2023,dự phòng (fallback),DDoS-UDP_Flood,0.5172,0.544,0.4848
+ciot_k1_paper,CICIoT2023,dự phòng (fallback),DDoS-UDP_Fragmentation,0.9091,0.544,0.4848
+ciot_k1_paper,CICIoT2023,dự phòng (fallback),DNS_Spoofing,0.3636,0.544,0.4848
+ciot_k1_paper,CICIoT2023,dự phòng (fallback),DictionaryBruteForce,0.0,0.544,0.4848
+ciot_k1_paper,CICIoT2023,dự phòng (fallback),DoS-HTTP_Flood,0.8,0.544,0.4848
+ciot_k1_paper,CICIoT2023,dự phòng (fallback),DoS-SYN_Flood,0.4706,0.544,0.4848
+ciot_k1_paper,CICIoT2023,dự phòng (fallback),DoS-TCP_Flood,0.6316,0.544,0.4848
+ciot_k1_paper,CICIoT2023,dự phòng (fallback),DoS-UDP_Flood,0.7619,0.544,0.4848
+ciot_k1_paper,CICIoT2023,dự phòng (fallback),MITM-ArpSpoofing,0.2727,0.544,0.4848
+ciot_k1_paper,CICIoT2023,dự phòng (fallback),Mirai-greeth_flood,0.6923,0.544,0.4848
+ciot_k1_paper,CICIoT2023,dự phòng (fallback),Mirai-greip_flood,0.5385,0.544,0.4848
+ciot_k1_paper,CICIoT2023,dự phòng (fallback),Mirai-udpplain,1.0,0.544,0.4848
+ciot_k1_paper,CICIoT2023,dự phòng (fallback),Recon-HostDiscovery,0.3,0.544,0.4848
+ciot_k1_paper,CICIoT2023,dự phòng (fallback),Recon-OSScan,0.1,0.544,0.4848
+ciot_k1_paper,CICIoT2023,dự phòng (fallback),Recon-PingSweep,0.2,0.544,0.4848
+ciot_k1_paper,CICIoT2023,dự phòng (fallback),Recon-PortScan,0.3,0.544,0.4848
+ciot_k1_paper,CICIoT2023,dự phòng (fallback),SqlInjection,0.1,0.544,0.4848
+ciot_k1_paper,CICIoT2023,dự phòng (fallback),Uploading_Attack,0.2,0.544,0.4848
+ciot_k1_paper,CICIoT2023,dự phòng (fallback),VulnerabilityScan,0.2727,0.544,0.4848
+ciot_k1_paper,CICIoT2023,dự phòng (fallback),XSS,0.1,0.544,0.4848
+ciot_k5_g8,CICIoT2023,nghiêm ngặt (strict),BENIGN,0.0,0.674,0.5344
+ciot_k5_g8,CICIoT2023,nghiêm ngặt (strict),BruteForce,0.1,0.674,0.5344
+ciot_k5_g8,CICIoT2023,nghiêm ngặt (strict),DDoS,0.6835,0.674,0.5344
+ciot_k5_g8,CICIoT2023,nghiêm ngặt (strict),DoS,0.8358,0.674,0.5344
+ciot_k5_g8,CICIoT2023,nghiêm ngặt (strict),Mirai,1.0,0.674,0.5344
+ciot_k5_g8,CICIoT2023,nghiêm ngặt (strict),Recon,0.7255,0.674,0.5344
+ciot_k5_g8,CICIoT2023,nghiêm ngặt (strict),Spoofing,0.3636,0.674,0.5344
+ciot_k5_g8,CICIoT2023,nghiêm ngặt (strict),Web,0.5667,0.674,0.5344
+ciot_k5_g8,CICIoT2023,dự phòng (fallback),BENIGN,0.0,0.674,0.5344
+ciot_k5_g8,CICIoT2023,dự phòng (fallback),BruteForce,0.1,0.674,0.5344
+ciot_k5_g8,CICIoT2023,dự phòng (fallback),DDoS,0.6835,0.674,0.5344
+ciot_k5_g8,CICIoT2023,dự phòng (fallback),DoS,0.8358,0.674,0.5344
+ciot_k5_g8,CICIoT2023,dự phòng (fallback),Mirai,1.0,0.674,0.5344
+ciot_k5_g8,CICIoT2023,dự phòng (fallback),Recon,0.7255,0.674,0.5344
+ciot_k5_g8,CICIoT2023,dự phòng (fallback),Spoofing,0.3636,0.674,0.5344
+ciot_k5_g8,CICIoT2023,dự phòng (fallback),Web,0.5667,0.674,0.5344
+ciot_k5_kb1000,CICIoT2023,nghiêm ngặt (strict),BENIGN,0.0,0.586,0.5335
+ciot_k5_kb1000,CICIoT2023,nghiêm ngặt (strict),Backdoor_Malware,0.1,0.586,0.5335
+ciot_k5_kb1000,CICIoT2023,nghiêm ngặt (strict),BrowserHijacking,0.2,0.586,0.5335
+ciot_k5_kb1000,CICIoT2023,nghiêm ngặt (strict),CommandInjection,0.1,0.586,0.5335
+ciot_k5_kb1000,CICIoT2023,nghiêm ngặt (strict),DDoS-ACK_Fragmentation,1.0,0.586,0.5335
+ciot_k5_kb1000,CICIoT2023,nghiêm ngặt (strict),DDoS-HTTP_Flood,0.8,0.586,0.5335
+ciot_k5_kb1000,CICIoT2023,nghiêm ngặt (strict),DDoS-ICMP_Flood,1.0,0.586,0.5335
+ciot_k5_kb1000,CICIoT2023,nghiêm ngặt (strict),DDoS-ICMP_Fragmentation,0.9167,0.586,0.5335
+ciot_k5_kb1000,CICIoT2023,nghiêm ngặt (strict),DDoS-PSHACK_FLOOD,1.0,0.586,0.5335
+ciot_k5_kb1000,CICIoT2023,nghiêm ngặt (strict),DDoS-RSTFINFLOOD,1.0,0.586,0.5335
+ciot_k5_kb1000,CICIoT2023,nghiêm ngặt (strict),DDoS-SYN_Flood,0.5417,0.586,0.5335
+ciot_k5_kb1000,CICIoT2023,nghiêm ngặt (strict),DDoS-SlowLoris,0.9,0.586,0.5335
+ciot_k5_kb1000,CICIoT2023,nghiêm ngặt (strict),DDoS-SynonymousIP_Flood,0.1364,0.586,0.5335
+ciot_k5_kb1000,CICIoT2023,nghiêm ngặt (strict),DDoS-TCP_Flood,0.4,0.586,0.5335
+ciot_k5_kb1000,CICIoT2023,nghiêm ngặt (strict),DDoS-UDP_Flood,0.5172,0.586,0.5335
+ciot_k5_kb1000,CICIoT2023,nghiêm ngặt (strict),DDoS-UDP_Fragmentation,1.0,0.586,0.5335
+ciot_k5_kb1000,CICIoT2023,nghiêm ngặt (strict),DNS_Spoofing,0.5455,0.586,0.5335
+ciot_k5_kb1000,CICIoT2023,nghiêm ngặt (strict),DictionaryBruteForce,0.3,0.586,0.5335
+ciot_k5_kb1000,CICIoT2023,nghiêm ngặt (strict),DoS-HTTP_Flood,1.0,0.586,0.5335
+ciot_k5_kb1000,CICIoT2023,nghiêm ngặt (strict),DoS-SYN_Flood,0.6471,0.586,0.5335
+ciot_k5_kb1000,CICIoT2023,nghiêm ngặt (strict),DoS-TCP_Flood,0.8947,0.586,0.5335
+ciot_k5_kb1000,CICIoT2023,nghiêm ngặt (strict),DoS-UDP_Flood,0.8095,0.586,0.5335
+ciot_k5_kb1000,CICIoT2023,nghiêm ngặt (strict),MITM-ArpSpoofing,0.3636,0.586,0.5335
+ciot_k5_kb1000,CICIoT2023,nghiêm ngặt (strict),Mirai-greeth_flood,0.6154,0.586,0.5335
+ciot_k5_kb1000,CICIoT2023,nghiêm ngặt (strict),Mirai-greip_flood,0.6154,0.586,0.5335
+ciot_k5_kb1000,CICIoT2023,nghiêm ngặt (strict),Mirai-udpplain,1.0,0.586,0.5335
+ciot_k5_kb1000,CICIoT2023,nghiêm ngặt (strict),Recon-HostDiscovery,0.5,0.586,0.5335
+ciot_k5_kb1000,CICIoT2023,nghiêm ngặt (strict),Recon-OSScan,0.1,0.586,0.5335
+ciot_k5_kb1000,CICIoT2023,nghiêm ngặt (strict),Recon-PingSweep,0.2,0.586,0.5335
+ciot_k5_kb1000,CICIoT2023,nghiêm ngặt (strict),Recon-PortScan,0.1,0.586,0.5335
+ciot_k5_kb1000,CICIoT2023,nghiêm ngặt (strict),SqlInjection,0.1,0.586,0.5335
+ciot_k5_kb1000,CICIoT2023,nghiêm ngặt (strict),Uploading_Attack,0.1,0.586,0.5335
+ciot_k5_kb1000,CICIoT2023,nghiêm ngặt (strict),VulnerabilityScan,0.6364,0.586,0.5335
+ciot_k5_kb1000,CICIoT2023,nghiêm ngặt (strict),XSS,0.0,0.586,0.5335
+ciot_k5_kb1000,CICIoT2023,dự phòng (fallback),BENIGN,0.0,0.588,0.5365
+ciot_k5_kb1000,CICIoT2023,dự phòng (fallback),Backdoor_Malware,0.1,0.588,0.5365
+ciot_k5_kb1000,CICIoT2023,dự phòng (fallback),BrowserHijacking,0.2,0.588,0.5365
+ciot_k5_kb1000,CICIoT2023,dự phòng (fallback),CommandInjection,0.1,0.588,0.5365
+ciot_k5_kb1000,CICIoT2023,dự phòng (fallback),DDoS-ACK_Fragmentation,1.0,0.588,0.5365
+ciot_k5_kb1000,CICIoT2023,dự phòng (fallback),DDoS-HTTP_Flood,0.8,0.588,0.5365
+ciot_k5_kb1000,CICIoT2023,dự phòng (fallback),DDoS-ICMP_Flood,1.0,0.588,0.5365
+ciot_k5_kb1000,CICIoT2023,dự phòng (fallback),DDoS-ICMP_Fragmentation,0.9167,0.588,0.5365
+ciot_k5_kb1000,CICIoT2023,dự phòng (fallback),DDoS-PSHACK_FLOOD,1.0,0.588,0.5365
+ciot_k5_kb1000,CICIoT2023,dự phòng (fallback),DDoS-RSTFINFLOOD,1.0,0.588,0.5365
+ciot_k5_kb1000,CICIoT2023,dự phòng (fallback),DDoS-SYN_Flood,0.5417,0.588,0.5365
+ciot_k5_kb1000,CICIoT2023,dự phòng (fallback),DDoS-SlowLoris,0.9,0.588,0.5365
+ciot_k5_kb1000,CICIoT2023,dự phòng (fallback),DDoS-SynonymousIP_Flood,0.1364,0.588,0.5365
+ciot_k5_kb1000,CICIoT2023,dự phòng (fallback),DDoS-TCP_Flood,0.4,0.588,0.5365
+ciot_k5_kb1000,CICIoT2023,dự phòng (fallback),DDoS-UDP_Flood,0.5172,0.588,0.5365
+ciot_k5_kb1000,CICIoT2023,dự phòng (fallback),DDoS-UDP_Fragmentation,1.0,0.588,0.5365
+ciot_k5_kb1000,CICIoT2023,dự phòng (fallback),DNS_Spoofing,0.5455,0.588,0.5365
+ciot_k5_kb1000,CICIoT2023,dự phòng (fallback),DictionaryBruteForce,0.3,0.588,0.5365
+ciot_k5_kb1000,CICIoT2023,dự phòng (fallback),DoS-HTTP_Flood,1.0,0.588,0.5365
+ciot_k5_kb1000,CICIoT2023,dự phòng (fallback),DoS-SYN_Flood,0.6471,0.588,0.5365
+ciot_k5_kb1000,CICIoT2023,dự phòng (fallback),DoS-TCP_Flood,0.8947,0.588,0.5365
+ciot_k5_kb1000,CICIoT2023,dự phòng (fallback),DoS-UDP_Flood,0.8095,0.588,0.5365
+ciot_k5_kb1000,CICIoT2023,dự phòng (fallback),MITM-ArpSpoofing,0.3636,0.588,0.5365
+ciot_k5_kb1000,CICIoT2023,dự phòng (fallback),Mirai-greeth_flood,0.6154,0.588,0.5365
+ciot_k5_kb1000,CICIoT2023,dự phòng (fallback),Mirai-greip_flood,0.6154,0.588,0.5365
+ciot_k5_kb1000,CICIoT2023,dự phòng (fallback),Mirai-udpplain,1.0,0.588,0.5365
+ciot_k5_kb1000,CICIoT2023,dự phòng (fallback),Recon-HostDiscovery,0.5,0.588,0.5365
+ciot_k5_kb1000,CICIoT2023,dự phòng (fallback),Recon-OSScan,0.1,0.588,0.5365
+ciot_k5_kb1000,CICIoT2023,dự phòng (fallback),Recon-PingSweep,0.2,0.588,0.5365
+ciot_k5_kb1000,CICIoT2023,dự phòng (fallback),Recon-PortScan,0.1,0.588,0.5365
+ciot_k5_kb1000,CICIoT2023,dự phòng (fallback),SqlInjection,0.1,0.588,0.5365
+ciot_k5_kb1000,CICIoT2023,dự phòng (fallback),Uploading_Attack,0.2,0.588,0.5365
+ciot_k5_kb1000,CICIoT2023,dự phòng (fallback),VulnerabilityScan,0.6364,0.588,0.5365
+ciot_k5_kb1000,CICIoT2023,dự phòng (fallback),XSS,0.0,0.588,0.5365
+ciot_k5_paper,CICIoT2023,nghiêm ngặt (strict),BENIGN,0.0714,0.518,0.4617
+ciot_k5_paper,CICIoT2023,nghiêm ngặt (strict),Backdoor_Malware,0.0,0.518,0.4617
+ciot_k5_paper,CICIoT2023,nghiêm ngặt (strict),BrowserHijacking,0.0,0.518,0.4617
+ciot_k5_paper,CICIoT2023,nghiêm ngặt (strict),CommandInjection,0.1,0.518,0.4617
+ciot_k5_paper,CICIoT2023,nghiêm ngặt (strict),DDoS-ACK_Fragmentation,1.0,0.518,0.4617
+ciot_k5_paper,CICIoT2023,nghiêm ngặt (strict),DDoS-HTTP_Flood,0.7,0.518,0.4617
+ciot_k5_paper,CICIoT2023,nghiêm ngặt (strict),DDoS-ICMP_Flood,1.0,0.518,0.4617
+ciot_k5_paper,CICIoT2023,nghiêm ngặt (strict),DDoS-ICMP_Fragmentation,0.9167,0.518,0.4617
+ciot_k5_paper,CICIoT2023,nghiêm ngặt (strict),DDoS-PSHACK_FLOOD,0.9167,0.518,0.4617
+ciot_k5_paper,CICIoT2023,nghiêm ngặt (strict),DDoS-RSTFINFLOOD,0.9167,0.518,0.4617
+ciot_k5_paper,CICIoT2023,nghiêm ngặt (strict),DDoS-SYN_Flood,0.5417,0.518,0.4617
+ciot_k5_paper,CICIoT2023,nghiêm ngặt (strict),DDoS-SlowLoris,0.8,0.518,0.4617
+ciot_k5_paper,CICIoT2023,nghiêm ngặt (strict),DDoS-SynonymousIP_Flood,0.1364,0.518,0.4617
+ciot_k5_paper,CICIoT2023,nghiêm ngặt (strict),DDoS-TCP_Flood,0.08,0.518,0.4617
+ciot_k5_paper,CICIoT2023,nghiêm ngặt (strict),DDoS-UDP_Flood,0.3793,0.518,0.4617
+ciot_k5_paper,CICIoT2023,nghiêm ngặt (strict),DDoS-UDP_Fragmentation,1.0,0.518,0.4617
+ciot_k5_paper,CICIoT2023,nghiêm ngặt (strict),DNS_Spoofing,0.2727,0.518,0.4617
+ciot_k5_paper,CICIoT2023,nghiêm ngặt (strict),DictionaryBruteForce,0.0,0.518,0.4617
+ciot_k5_paper,CICIoT2023,nghiêm ngặt (strict),DoS-HTTP_Flood,0.8,0.518,0.4617
+ciot_k5_paper,CICIoT2023,nghiêm ngặt (strict),DoS-SYN_Flood,0.6471,0.518,0.4617
+ciot_k5_paper,CICIoT2023,nghiêm ngặt (strict),DoS-TCP_Flood,0.9474,0.518,0.4617
+ciot_k5_paper,CICIoT2023,nghiêm ngặt (strict),DoS-UDP_Flood,0.8571,0.518,0.4617
+ciot_k5_paper,CICIoT2023,nghiêm ngặt (strict),MITM-ArpSpoofing,0.1818,0.518,0.4617
+ciot_k5_paper,CICIoT2023,nghiêm ngặt (strict),Mirai-greeth_flood,0.2308,0.518,0.4617
+ciot_k5_paper,CICIoT2023,nghiêm ngặt (strict),Mirai-greip_flood,0.8462,0.518,0.4617
+ciot_k5_paper,CICIoT2023,nghiêm ngặt (strict),Mirai-udpplain,1.0,0.518,0.4617
+ciot_k5_paper,CICIoT2023,nghiêm ngặt (strict),Recon-HostDiscovery,0.5,0.518,0.4617
+ciot_k5_paper,CICIoT2023,nghiêm ngặt (strict),Recon-OSScan,0.1,0.518,0.4617
+ciot_k5_paper,CICIoT2023,nghiêm ngặt (strict),Recon-PingSweep,0.1,0.518,0.4617
+ciot_k5_paper,CICIoT2023,nghiêm ngặt (strict),Recon-PortScan,0.2,0.518,0.4617
+ciot_k5_paper,CICIoT2023,nghiêm ngặt (strict),SqlInjection,0.0,0.518,0.4617
+ciot_k5_paper,CICIoT2023,nghiêm ngặt (strict),Uploading_Attack,0.0,0.518,0.4617
+ciot_k5_paper,CICIoT2023,nghiêm ngặt (strict),VulnerabilityScan,0.4545,0.518,0.4617
+ciot_k5_paper,CICIoT2023,nghiêm ngặt (strict),XSS,0.0,0.518,0.4617
+ciot_k5_paper,CICIoT2023,dự phòng (fallback),BENIGN,0.1429,0.52,0.4638
+ciot_k5_paper,CICIoT2023,dự phòng (fallback),Backdoor_Malware,0.0,0.52,0.4638
+ciot_k5_paper,CICIoT2023,dự phòng (fallback),BrowserHijacking,0.0,0.52,0.4638
+ciot_k5_paper,CICIoT2023,dự phòng (fallback),CommandInjection,0.1,0.52,0.4638
+ciot_k5_paper,CICIoT2023,dự phòng (fallback),DDoS-ACK_Fragmentation,1.0,0.52,0.4638
+ciot_k5_paper,CICIoT2023,dự phòng (fallback),DDoS-HTTP_Flood,0.7,0.52,0.4638
+ciot_k5_paper,CICIoT2023,dự phòng (fallback),DDoS-ICMP_Flood,1.0,0.52,0.4638
+ciot_k5_paper,CICIoT2023,dự phòng (fallback),DDoS-ICMP_Fragmentation,0.9167,0.52,0.4638
+ciot_k5_paper,CICIoT2023,dự phòng (fallback),DDoS-PSHACK_FLOOD,0.9167,0.52,0.4638
+ciot_k5_paper,CICIoT2023,dự phòng (fallback),DDoS-RSTFINFLOOD,0.9167,0.52,0.4638
+ciot_k5_paper,CICIoT2023,dự phòng (fallback),DDoS-SYN_Flood,0.5417,0.52,0.4638
+ciot_k5_paper,CICIoT2023,dự phòng (fallback),DDoS-SlowLoris,0.8,0.52,0.4638
+ciot_k5_paper,CICIoT2023,dự phòng (fallback),DDoS-SynonymousIP_Flood,0.1364,0.52,0.4638
+ciot_k5_paper,CICIoT2023,dự phòng (fallback),DDoS-TCP_Flood,0.08,0.52,0.4638
+ciot_k5_paper,CICIoT2023,dự phòng (fallback),DDoS-UDP_Flood,0.3793,0.52,0.4638
+ciot_k5_paper,CICIoT2023,dự phòng (fallback),DDoS-UDP_Fragmentation,1.0,0.52,0.4638
+ciot_k5_paper,CICIoT2023,dự phòng (fallback),DNS_Spoofing,0.2727,0.52,0.4638
+ciot_k5_paper,CICIoT2023,dự phòng (fallback),DictionaryBruteForce,0.0,0.52,0.4638
+ciot_k5_paper,CICIoT2023,dự phòng (fallback),DoS-HTTP_Flood,0.8,0.52,0.4638
+ciot_k5_paper,CICIoT2023,dự phòng (fallback),DoS-SYN_Flood,0.6471,0.52,0.4638
+ciot_k5_paper,CICIoT2023,dự phòng (fallback),DoS-TCP_Flood,0.9474,0.52,0.4638
+ciot_k5_paper,CICIoT2023,dự phòng (fallback),DoS-UDP_Flood,0.8571,0.52,0.4638
+ciot_k5_paper,CICIoT2023,dự phòng (fallback),MITM-ArpSpoofing,0.1818,0.52,0.4638
+ciot_k5_paper,CICIoT2023,dự phòng (fallback),Mirai-greeth_flood,0.2308,0.52,0.4638
+ciot_k5_paper,CICIoT2023,dự phòng (fallback),Mirai-greip_flood,0.8462,0.52,0.4638
+ciot_k5_paper,CICIoT2023,dự phòng (fallback),Mirai-udpplain,1.0,0.52,0.4638
+ciot_k5_paper,CICIoT2023,dự phòng (fallback),Recon-HostDiscovery,0.5,0.52,0.4638
+ciot_k5_paper,CICIoT2023,dự phòng (fallback),Recon-OSScan,0.1,0.52,0.4638
+ciot_k5_paper,CICIoT2023,dự phòng (fallback),Recon-PingSweep,0.1,0.52,0.4638
+ciot_k5_paper,CICIoT2023,dự phòng (fallback),Recon-PortScan,0.2,0.52,0.4638
+ciot_k5_paper,CICIoT2023,dự phòng (fallback),SqlInjection,0.0,0.52,0.4638
+ciot_k5_paper,CICIoT2023,dự phòng (fallback),Uploading_Attack,0.0,0.52,0.4638
+ciot_k5_paper,CICIoT2023,dự phòng (fallback),VulnerabilityScan,0.4545,0.52,0.4638
+ciot_k5_paper,CICIoT2023,dự phòng (fallback),XSS,0.0,0.52,0.4638
+ciot_k5_u2,CICIoT2023,nghiêm ngặt (strict),BENIGN,0.0714,0.528,0.4674
+ciot_k5_u2,CICIoT2023,nghiêm ngặt (strict),Backdoor_Malware,0.0,0.528,0.4674
+ciot_k5_u2,CICIoT2023,nghiêm ngặt (strict),BrowserHijacking,0.0,0.528,0.4674
+ciot_k5_u2,CICIoT2023,nghiêm ngặt (strict),CommandInjection,0.1,0.528,0.4674
+ciot_k5_u2,CICIoT2023,nghiêm ngặt (strict),DDoS-ACK_Fragmentation,1.0,0.528,0.4674
+ciot_k5_u2,CICIoT2023,nghiêm ngặt (strict),DDoS-HTTP_Flood,0.7,0.528,0.4674
+ciot_k5_u2,CICIoT2023,nghiêm ngặt (strict),DDoS-ICMP_Flood,1.0,0.528,0.4674
+ciot_k5_u2,CICIoT2023,nghiêm ngặt (strict),DDoS-ICMP_Fragmentation,0.8333,0.528,0.4674
+ciot_k5_u2,CICIoT2023,nghiêm ngặt (strict),DDoS-PSHACK_FLOOD,0.9167,0.528,0.4674
+ciot_k5_u2,CICIoT2023,nghiêm ngặt (strict),DDoS-RSTFINFLOOD,0.9583,0.528,0.4674
+ciot_k5_u2,CICIoT2023,nghiêm ngặt (strict),DDoS-SYN_Flood,0.5833,0.528,0.4674
+ciot_k5_u2,CICIoT2023,nghiêm ngặt (strict),DDoS-SlowLoris,0.8,0.528,0.4674
+ciot_k5_u2,CICIoT2023,nghiêm ngặt (strict),DDoS-SynonymousIP_Flood,0.1364,0.528,0.4674
+ciot_k5_u2,CICIoT2023,nghiêm ngặt (strict),DDoS-TCP_Flood,0.2,0.528,0.4674
+ciot_k5_u2,CICIoT2023,nghiêm ngặt (strict),DDoS-UDP_Flood,0.4483,0.528,0.4674
+ciot_k5_u2,CICIoT2023,nghiêm ngặt (strict),DDoS-UDP_Fragmentation,1.0,0.528,0.4674
+ciot_k5_u2,CICIoT2023,nghiêm ngặt (strict),DNS_Spoofing,0.2727,0.528,0.4674
+ciot_k5_u2,CICIoT2023,nghiêm ngặt (strict),DictionaryBruteForce,0.1,0.528,0.4674
+ciot_k5_u2,CICIoT2023,nghiêm ngặt (strict),DoS-HTTP_Flood,0.8,0.528,0.4674
+ciot_k5_u2,CICIoT2023,nghiêm ngặt (strict),DoS-SYN_Flood,0.5294,0.528,0.4674
+ciot_k5_u2,CICIoT2023,nghiêm ngặt (strict),DoS-TCP_Flood,0.9474,0.528,0.4674
+ciot_k5_u2,CICIoT2023,nghiêm ngặt (strict),DoS-UDP_Flood,0.8571,0.528,0.4674
+ciot_k5_u2,CICIoT2023,nghiêm ngặt (strict),MITM-ArpSpoofing,0.1818,0.528,0.4674
+ciot_k5_u2,CICIoT2023,nghiêm ngặt (strict),Mirai-greeth_flood,0.2308,0.528,0.4674
+ciot_k5_u2,CICIoT2023,nghiêm ngặt (strict),Mirai-greip_flood,0.7692,0.528,0.4674
+ciot_k5_u2,CICIoT2023,nghiêm ngặt (strict),Mirai-udpplain,1.0,0.528,0.4674
+ciot_k5_u2,CICIoT2023,nghiêm ngặt (strict),Recon-HostDiscovery,0.5,0.528,0.4674
+ciot_k5_u2,CICIoT2023,nghiêm ngặt (strict),Recon-OSScan,0.1,0.528,0.4674
+ciot_k5_u2,CICIoT2023,nghiêm ngặt (strict),Recon-PingSweep,0.1,0.528,0.4674
+ciot_k5_u2,CICIoT2023,nghiêm ngặt (strict),Recon-PortScan,0.3,0.528,0.4674
+ciot_k5_u2,CICIoT2023,nghiêm ngặt (strict),SqlInjection,0.0,0.528,0.4674
+ciot_k5_u2,CICIoT2023,nghiêm ngặt (strict),Uploading_Attack,0.0,0.528,0.4674
+ciot_k5_u2,CICIoT2023,nghiêm ngặt (strict),VulnerabilityScan,0.4545,0.528,0.4674
+ciot_k5_u2,CICIoT2023,nghiêm ngặt (strict),XSS,0.0,0.528,0.4674
+ciot_k5_u2,CICIoT2023,dự phòng (fallback),BENIGN,0.1429,0.53,0.4695
+ciot_k5_u2,CICIoT2023,dự phòng (fallback),Backdoor_Malware,0.0,0.53,0.4695
+ciot_k5_u2,CICIoT2023,dự phòng (fallback),BrowserHijacking,0.0,0.53,0.4695
+ciot_k5_u2,CICIoT2023,dự phòng (fallback),CommandInjection,0.1,0.53,0.4695
+ciot_k5_u2,CICIoT2023,dự phòng (fallback),DDoS-ACK_Fragmentation,1.0,0.53,0.4695
+ciot_k5_u2,CICIoT2023,dự phòng (fallback),DDoS-HTTP_Flood,0.7,0.53,0.4695
+ciot_k5_u2,CICIoT2023,dự phòng (fallback),DDoS-ICMP_Flood,1.0,0.53,0.4695
+ciot_k5_u2,CICIoT2023,dự phòng (fallback),DDoS-ICMP_Fragmentation,0.8333,0.53,0.4695
+ciot_k5_u2,CICIoT2023,dự phòng (fallback),DDoS-PSHACK_FLOOD,0.9167,0.53,0.4695
+ciot_k5_u2,CICIoT2023,dự phòng (fallback),DDoS-RSTFINFLOOD,0.9583,0.53,0.4695
+ciot_k5_u2,CICIoT2023,dự phòng (fallback),DDoS-SYN_Flood,0.5833,0.53,0.4695
+ciot_k5_u2,CICIoT2023,dự phòng (fallback),DDoS-SlowLoris,0.8,0.53,0.4695
+ciot_k5_u2,CICIoT2023,dự phòng (fallback),DDoS-SynonymousIP_Flood,0.1364,0.53,0.4695
+ciot_k5_u2,CICIoT2023,dự phòng (fallback),DDoS-TCP_Flood,0.2,0.53,0.4695
+ciot_k5_u2,CICIoT2023,dự phòng (fallback),DDoS-UDP_Flood,0.4483,0.53,0.4695
+ciot_k5_u2,CICIoT2023,dự phòng (fallback),DDoS-UDP_Fragmentation,1.0,0.53,0.4695
+ciot_k5_u2,CICIoT2023,dự phòng (fallback),DNS_Spoofing,0.2727,0.53,0.4695
+ciot_k5_u2,CICIoT2023,dự phòng (fallback),DictionaryBruteForce,0.1,0.53,0.4695
+ciot_k5_u2,CICIoT2023,dự phòng (fallback),DoS-HTTP_Flood,0.8,0.53,0.4695
+ciot_k5_u2,CICIoT2023,dự phòng (fallback),DoS-SYN_Flood,0.5294,0.53,0.4695
+ciot_k5_u2,CICIoT2023,dự phòng (fallback),DoS-TCP_Flood,0.9474,0.53,0.4695
+ciot_k5_u2,CICIoT2023,dự phòng (fallback),DoS-UDP_Flood,0.8571,0.53,0.4695
+ciot_k5_u2,CICIoT2023,dự phòng (fallback),MITM-ArpSpoofing,0.1818,0.53,0.4695
+ciot_k5_u2,CICIoT2023,dự phòng (fallback),Mirai-greeth_flood,0.2308,0.53,0.4695
+ciot_k5_u2,CICIoT2023,dự phòng (fallback),Mirai-greip_flood,0.7692,0.53,0.4695
+ciot_k5_u2,CICIoT2023,dự phòng (fallback),Mirai-udpplain,1.0,0.53,0.4695
+ciot_k5_u2,CICIoT2023,dự phòng (fallback),Recon-HostDiscovery,0.5,0.53,0.4695
+ciot_k5_u2,CICIoT2023,dự phòng (fallback),Recon-OSScan,0.1,0.53,0.4695
+ciot_k5_u2,CICIoT2023,dự phòng (fallback),Recon-PingSweep,0.1,0.53,0.4695
+ciot_k5_u2,CICIoT2023,dự phòng (fallback),Recon-PortScan,0.3,0.53,0.4695
+ciot_k5_u2,CICIoT2023,dự phòng (fallback),SqlInjection,0.0,0.53,0.4695
+ciot_k5_u2,CICIoT2023,dự phòng (fallback),Uploading_Attack,0.0,0.53,0.4695
+ciot_k5_u2,CICIoT2023,dự phòng (fallback),VulnerabilityScan,0.4545,0.53,0.4695
+ciot_k5_u2,CICIoT2023,dự phòng (fallback),XSS,0.0,0.53,0.4695
+cse18_k1_align_knn,CSE-CIC-IDS2018,nghiêm ngặt (strict),BENIGN,0.9404,0.954,0.9867
+cse18_k1_align_knn,CSE-CIC-IDS2018,nghiêm ngặt (strict),Botnet Ares,1.0,0.954,0.9867
+cse18_k1_align_knn,CSE-CIC-IDS2018,nghiêm ngặt (strict),DDoS-HOIC,1.0,0.954,0.9867
+cse18_k1_align_knn,CSE-CIC-IDS2018,nghiêm ngặt (strict),DDoS-LOIC-HTTP,1.0,0.954,0.9867
+cse18_k1_align_knn,CSE-CIC-IDS2018,nghiêm ngặt (strict),DDoS-LOIC-UDP,1.0,0.954,0.9867
+cse18_k1_align_knn,CSE-CIC-IDS2018,nghiêm ngặt (strict),DoS GoldenEye,1.0,0.954,0.9867
+cse18_k1_align_knn,CSE-CIC-IDS2018,nghiêm ngặt (strict),DoS Hulk,1.0,0.954,0.9867
+cse18_k1_align_knn,CSE-CIC-IDS2018,nghiêm ngặt (strict),DoS Slowloris,1.0,0.954,0.9867
+cse18_k1_align_knn,CSE-CIC-IDS2018,nghiêm ngặt (strict),Infiltration,1.0,0.954,0.9867
+cse18_k1_align_knn,CSE-CIC-IDS2018,nghiêm ngặt (strict),SSH-BruteForce,1.0,0.954,0.9867
+cse18_k1_align_knn,CSE-CIC-IDS2018,nghiêm ngặt (strict),Web Attack - Brute Force,1.0,0.954,0.9867
+cse18_k1_align_knn,CSE-CIC-IDS2018,nghiêm ngặt (strict),Web Attack - XSS,0.9,0.954,0.9867
+cse18_k1_alignnorm_knn,CSE-CIC-IDS2018,nghiêm ngặt (strict),BENIGN,0.9268,0.944,0.9856
+cse18_k1_alignnorm_knn,CSE-CIC-IDS2018,nghiêm ngặt (strict),Botnet Ares,1.0,0.944,0.9856
+cse18_k1_alignnorm_knn,CSE-CIC-IDS2018,nghiêm ngặt (strict),DDoS-HOIC,1.0,0.944,0.9856
+cse18_k1_alignnorm_knn,CSE-CIC-IDS2018,nghiêm ngặt (strict),DDoS-LOIC-HTTP,1.0,0.944,0.9856
+cse18_k1_alignnorm_knn,CSE-CIC-IDS2018,nghiêm ngặt (strict),DDoS-LOIC-UDP,1.0,0.944,0.9856
+cse18_k1_alignnorm_knn,CSE-CIC-IDS2018,nghiêm ngặt (strict),DoS GoldenEye,1.0,0.944,0.9856
+cse18_k1_alignnorm_knn,CSE-CIC-IDS2018,nghiêm ngặt (strict),DoS Hulk,1.0,0.944,0.9856
+cse18_k1_alignnorm_knn,CSE-CIC-IDS2018,nghiêm ngặt (strict),DoS Slowloris,1.0,0.944,0.9856
+cse18_k1_alignnorm_knn,CSE-CIC-IDS2018,nghiêm ngặt (strict),Infiltration,1.0,0.944,0.9856
+cse18_k1_alignnorm_knn,CSE-CIC-IDS2018,nghiêm ngặt (strict),SSH-BruteForce,1.0,0.944,0.9856
+cse18_k1_alignnorm_knn,CSE-CIC-IDS2018,nghiêm ngặt (strict),Web Attack - Brute Force,1.0,0.944,0.9856
+cse18_k1_alignnorm_knn,CSE-CIC-IDS2018,nghiêm ngặt (strict),Web Attack - XSS,0.9,0.944,0.9856
+cse18_k1_base_knn,CSE-CIC-IDS2018,nghiêm ngặt (strict),BENIGN,0.9621,0.968,0.9816
+cse18_k1_base_knn,CSE-CIC-IDS2018,nghiêm ngặt (strict),Botnet Ares,1.0,0.968,0.9816
+cse18_k1_base_knn,CSE-CIC-IDS2018,nghiêm ngặt (strict),DDoS-HOIC,1.0,0.968,0.9816
+cse18_k1_base_knn,CSE-CIC-IDS2018,nghiêm ngặt (strict),DDoS-LOIC-HTTP,0.9167,0.968,0.9816
+cse18_k1_base_knn,CSE-CIC-IDS2018,nghiêm ngặt (strict),DDoS-LOIC-UDP,1.0,0.968,0.9816
+cse18_k1_base_knn,CSE-CIC-IDS2018,nghiêm ngặt (strict),DoS GoldenEye,1.0,0.968,0.9816
+cse18_k1_base_knn,CSE-CIC-IDS2018,nghiêm ngặt (strict),DoS Hulk,1.0,0.968,0.9816
+cse18_k1_base_knn,CSE-CIC-IDS2018,nghiêm ngặt (strict),DoS Slowloris,1.0,0.968,0.9816
+cse18_k1_base_knn,CSE-CIC-IDS2018,nghiêm ngặt (strict),Infiltration,0.9,0.968,0.9816
+cse18_k1_base_knn,CSE-CIC-IDS2018,nghiêm ngặt (strict),SSH-BruteForce,1.0,0.968,0.9816
+cse18_k1_base_knn,CSE-CIC-IDS2018,nghiêm ngặt (strict),Web Attack - Brute Force,1.0,0.968,0.9816
+cse18_k1_base_knn,CSE-CIC-IDS2018,nghiêm ngặt (strict),Web Attack - XSS,1.0,0.968,0.9816
+cse18_k1_gram,CSE-CIC-IDS2018,nghiêm ngặt (strict),BENIGN,0.206,0.37,0.7622
+cse18_k1_gram,CSE-CIC-IDS2018,nghiêm ngặt (strict),Botnet Ares,1.0,0.37,0.7622
+cse18_k1_gram,CSE-CIC-IDS2018,nghiêm ngặt (strict),DDoS-HOIC,1.0,0.37,0.7622
+cse18_k1_gram,CSE-CIC-IDS2018,nghiêm ngặt (strict),DDoS-LOIC-HTTP,0.75,0.37,0.7622
+cse18_k1_gram,CSE-CIC-IDS2018,nghiêm ngặt (strict),DDoS-LOIC-UDP,1.0,0.37,0.7622
+cse18_k1_gram,CSE-CIC-IDS2018,nghiêm ngặt (strict),DoS GoldenEye,0.5,0.37,0.7622
+cse18_k1_gram,CSE-CIC-IDS2018,nghiêm ngặt (strict),DoS Hulk,1.0,0.37,0.7622
+cse18_k1_gram,CSE-CIC-IDS2018,nghiêm ngặt (strict),DoS Slowloris,1.0,0.37,0.7622
+cse18_k1_gram,CSE-CIC-IDS2018,nghiêm ngặt (strict),Infiltration,1.0,0.37,0.7622
+cse18_k1_gram,CSE-CIC-IDS2018,nghiêm ngặt (strict),SSH-BruteForce,0.0909,0.37,0.7622
+cse18_k1_gram,CSE-CIC-IDS2018,nghiêm ngặt (strict),Web Attack - Brute Force,0.6,0.37,0.7622
+cse18_k1_gram,CSE-CIC-IDS2018,nghiêm ngặt (strict),Web Attack - XSS,1.0,0.37,0.7622
+cse18_k1_gram,CSE-CIC-IDS2018,dự phòng (fallback),BENIGN,0.206,0.37,0.7622
+cse18_k1_gram,CSE-CIC-IDS2018,dự phòng (fallback),Botnet Ares,1.0,0.37,0.7622
+cse18_k1_gram,CSE-CIC-IDS2018,dự phòng (fallback),DDoS-HOIC,1.0,0.37,0.7622
+cse18_k1_gram,CSE-CIC-IDS2018,dự phòng (fallback),DDoS-LOIC-HTTP,0.75,0.37,0.7622
+cse18_k1_gram,CSE-CIC-IDS2018,dự phòng (fallback),DDoS-LOIC-UDP,1.0,0.37,0.7622
+cse18_k1_gram,CSE-CIC-IDS2018,dự phòng (fallback),DoS GoldenEye,0.5,0.37,0.7622
+cse18_k1_gram,CSE-CIC-IDS2018,dự phòng (fallback),DoS Hulk,1.0,0.37,0.7622
+cse18_k1_gram,CSE-CIC-IDS2018,dự phòng (fallback),DoS Slowloris,1.0,0.37,0.7622
+cse18_k1_gram,CSE-CIC-IDS2018,dự phòng (fallback),Infiltration,1.0,0.37,0.7622
+cse18_k1_gram,CSE-CIC-IDS2018,dự phòng (fallback),SSH-BruteForce,0.0909,0.37,0.7622
+cse18_k1_gram,CSE-CIC-IDS2018,dự phòng (fallback),Web Attack - Brute Force,0.6,0.37,0.7622
+cse18_k1_gram,CSE-CIC-IDS2018,dự phòng (fallback),Web Attack - XSS,1.0,0.37,0.7622
+cse18_k1_kb1000,CSE-CIC-IDS2018,nghiêm ngặt (strict),BENIGN,0.5854,0.692,0.9602
+cse18_k1_kb1000,CSE-CIC-IDS2018,nghiêm ngặt (strict),Botnet Ares,1.0,0.692,0.9602
+cse18_k1_kb1000,CSE-CIC-IDS2018,nghiêm ngặt (strict),DDoS-HOIC,0.9375,0.692,0.9602
+cse18_k1_kb1000,CSE-CIC-IDS2018,nghiêm ngặt (strict),DDoS-LOIC-HTTP,1.0,0.692,0.9602
+cse18_k1_kb1000,CSE-CIC-IDS2018,nghiêm ngặt (strict),DDoS-LOIC-UDP,1.0,0.692,0.9602
+cse18_k1_kb1000,CSE-CIC-IDS2018,nghiêm ngặt (strict),DoS GoldenEye,1.0,0.692,0.9602
+cse18_k1_kb1000,CSE-CIC-IDS2018,nghiêm ngặt (strict),DoS Hulk,1.0,0.692,0.9602
+cse18_k1_kb1000,CSE-CIC-IDS2018,nghiêm ngặt (strict),DoS Slowloris,1.0,0.692,0.9602
+cse18_k1_kb1000,CSE-CIC-IDS2018,nghiêm ngặt (strict),Infiltration,1.0,0.692,0.9602
+cse18_k1_kb1000,CSE-CIC-IDS2018,nghiêm ngặt (strict),SSH-BruteForce,1.0,0.692,0.9602
+cse18_k1_kb1000,CSE-CIC-IDS2018,nghiêm ngặt (strict),Web Attack - Brute Force,1.0,0.692,0.9602
+cse18_k1_kb1000,CSE-CIC-IDS2018,nghiêm ngặt (strict),Web Attack - XSS,1.0,0.692,0.9602
+cse18_k1_kb1000,CSE-CIC-IDS2018,dự phòng (fallback),BENIGN,0.981,0.986,0.9984
+cse18_k1_kb1000,CSE-CIC-IDS2018,dự phòng (fallback),Botnet Ares,1.0,0.986,0.9984
+cse18_k1_kb1000,CSE-CIC-IDS2018,dự phòng (fallback),DDoS-HOIC,1.0,0.986,0.9984
+cse18_k1_kb1000,CSE-CIC-IDS2018,dự phòng (fallback),DDoS-LOIC-HTTP,1.0,0.986,0.9984
+cse18_k1_kb1000,CSE-CIC-IDS2018,dự phòng (fallback),DDoS-LOIC-UDP,1.0,0.986,0.9984
+cse18_k1_kb1000,CSE-CIC-IDS2018,dự phòng (fallback),DoS GoldenEye,1.0,0.986,0.9984
+cse18_k1_kb1000,CSE-CIC-IDS2018,dự phòng (fallback),DoS Hulk,1.0,0.986,0.9984
+cse18_k1_kb1000,CSE-CIC-IDS2018,dự phòng (fallback),DoS Slowloris,1.0,0.986,0.9984
+cse18_k1_kb1000,CSE-CIC-IDS2018,dự phòng (fallback),Infiltration,1.0,0.986,0.9984
+cse18_k1_kb1000,CSE-CIC-IDS2018,dự phòng (fallback),SSH-BruteForce,1.0,0.986,0.9984
+cse18_k1_kb1000,CSE-CIC-IDS2018,dự phòng (fallback),Web Attack - Brute Force,1.0,0.986,0.9984
+cse18_k1_kb1000,CSE-CIC-IDS2018,dự phòng (fallback),Web Attack - XSS,1.0,0.986,0.9984
+cse18_k1_kb1000_knn,CSE-CIC-IDS2018,nghiêm ngặt (strict),BENIGN,0.9837,0.988,0.9986
+cse18_k1_kb1000_knn,CSE-CIC-IDS2018,nghiêm ngặt (strict),Botnet Ares,1.0,0.988,0.9986
+cse18_k1_kb1000_knn,CSE-CIC-IDS2018,nghiêm ngặt (strict),DDoS-HOIC,1.0,0.988,0.9986
+cse18_k1_kb1000_knn,CSE-CIC-IDS2018,nghiêm ngặt (strict),DDoS-LOIC-HTTP,1.0,0.988,0.9986
+cse18_k1_kb1000_knn,CSE-CIC-IDS2018,nghiêm ngặt (strict),DDoS-LOIC-UDP,1.0,0.988,0.9986
+cse18_k1_kb1000_knn,CSE-CIC-IDS2018,nghiêm ngặt (strict),DoS GoldenEye,1.0,0.988,0.9986
+cse18_k1_kb1000_knn,CSE-CIC-IDS2018,nghiêm ngặt (strict),DoS Hulk,1.0,0.988,0.9986
+cse18_k1_kb1000_knn,CSE-CIC-IDS2018,nghiêm ngặt (strict),DoS Slowloris,1.0,0.988,0.9986
+cse18_k1_kb1000_knn,CSE-CIC-IDS2018,nghiêm ngặt (strict),Infiltration,1.0,0.988,0.9986
+cse18_k1_kb1000_knn,CSE-CIC-IDS2018,nghiêm ngặt (strict),SSH-BruteForce,1.0,0.988,0.9986
+cse18_k1_kb1000_knn,CSE-CIC-IDS2018,nghiêm ngặt (strict),Web Attack - Brute Force,1.0,0.988,0.9986
+cse18_k1_kb1000_knn,CSE-CIC-IDS2018,nghiêm ngặt (strict),Web Attack - XSS,1.0,0.988,0.9986
+cse18_k1_kb500_knn,CSE-CIC-IDS2018,nghiêm ngặt (strict),BENIGN,0.9783,0.982,0.9912
+cse18_k1_kb500_knn,CSE-CIC-IDS2018,nghiêm ngặt (strict),Botnet Ares,1.0,0.982,0.9912
+cse18_k1_kb500_knn,CSE-CIC-IDS2018,nghiêm ngặt (strict),DDoS-HOIC,1.0,0.982,0.9912
+cse18_k1_kb500_knn,CSE-CIC-IDS2018,nghiêm ngặt (strict),DDoS-LOIC-HTTP,0.9167,0.982,0.9912
+cse18_k1_kb500_knn,CSE-CIC-IDS2018,nghiêm ngặt (strict),DDoS-LOIC-UDP,1.0,0.982,0.9912
+cse18_k1_kb500_knn,CSE-CIC-IDS2018,nghiêm ngặt (strict),DoS GoldenEye,1.0,0.982,0.9912
+cse18_k1_kb500_knn,CSE-CIC-IDS2018,nghiêm ngặt (strict),DoS Hulk,1.0,0.982,0.9912
+cse18_k1_kb500_knn,CSE-CIC-IDS2018,nghiêm ngặt (strict),DoS Slowloris,1.0,0.982,0.9912
+cse18_k1_kb500_knn,CSE-CIC-IDS2018,nghiêm ngặt (strict),Infiltration,1.0,0.982,0.9912
+cse18_k1_kb500_knn,CSE-CIC-IDS2018,nghiêm ngặt (strict),SSH-BruteForce,1.0,0.982,0.9912
+cse18_k1_kb500_knn,CSE-CIC-IDS2018,nghiêm ngặt (strict),Web Attack - Brute Force,1.0,0.982,0.9912
+cse18_k1_kb500_knn,CSE-CIC-IDS2018,nghiêm ngặt (strict),Web Attack - XSS,1.0,0.982,0.9912
+cse18_k1_norm_knn,CSE-CIC-IDS2018,nghiêm ngặt (strict),BENIGN,0.9024,0.928,0.9919
+cse18_k1_norm_knn,CSE-CIC-IDS2018,nghiêm ngặt (strict),Botnet Ares,1.0,0.928,0.9919
+cse18_k1_norm_knn,CSE-CIC-IDS2018,nghiêm ngặt (strict),DDoS-HOIC,1.0,0.928,0.9919
+cse18_k1_norm_knn,CSE-CIC-IDS2018,nghiêm ngặt (strict),DDoS-LOIC-HTTP,1.0,0.928,0.9919
+cse18_k1_norm_knn,CSE-CIC-IDS2018,nghiêm ngặt (strict),DDoS-LOIC-UDP,1.0,0.928,0.9919
+cse18_k1_norm_knn,CSE-CIC-IDS2018,nghiêm ngặt (strict),DoS GoldenEye,1.0,0.928,0.9919
+cse18_k1_norm_knn,CSE-CIC-IDS2018,nghiêm ngặt (strict),DoS Hulk,1.0,0.928,0.9919
+cse18_k1_norm_knn,CSE-CIC-IDS2018,nghiêm ngặt (strict),DoS Slowloris,1.0,0.928,0.9919
+cse18_k1_norm_knn,CSE-CIC-IDS2018,nghiêm ngặt (strict),Infiltration,1.0,0.928,0.9919
+cse18_k1_norm_knn,CSE-CIC-IDS2018,nghiêm ngặt (strict),SSH-BruteForce,1.0,0.928,0.9919
+cse18_k1_norm_knn,CSE-CIC-IDS2018,nghiêm ngặt (strict),Web Attack - Brute Force,1.0,0.928,0.9919
+cse18_k1_norm_knn,CSE-CIC-IDS2018,nghiêm ngặt (strict),Web Attack - XSS,1.0,0.928,0.9919
+cse18_k1_paper,CSE-CIC-IDS2018,nghiêm ngặt (strict),BENIGN,0.439,0.58,0.9328
+cse18_k1_paper,CSE-CIC-IDS2018,nghiêm ngặt (strict),Botnet Ares,1.0,0.58,0.9328
+cse18_k1_paper,CSE-CIC-IDS2018,nghiêm ngặt (strict),DDoS-HOIC,0.9375,0.58,0.9328
+cse18_k1_paper,CSE-CIC-IDS2018,nghiêm ngặt (strict),DDoS-LOIC-HTTP,0.9167,0.58,0.9328
+cse18_k1_paper,CSE-CIC-IDS2018,nghiêm ngặt (strict),DDoS-LOIC-UDP,1.0,0.58,0.9328
+cse18_k1_paper,CSE-CIC-IDS2018,nghiêm ngặt (strict),DoS GoldenEye,1.0,0.58,0.9328
+cse18_k1_paper,CSE-CIC-IDS2018,nghiêm ngặt (strict),DoS Hulk,1.0,0.58,0.9328
+cse18_k1_paper,CSE-CIC-IDS2018,nghiêm ngặt (strict),DoS Slowloris,1.0,0.58,0.9328
+cse18_k1_paper,CSE-CIC-IDS2018,nghiêm ngặt (strict),Infiltration,0.9,0.58,0.9328
+cse18_k1_paper,CSE-CIC-IDS2018,nghiêm ngặt (strict),SSH-BruteForce,1.0,0.58,0.9328
+cse18_k1_paper,CSE-CIC-IDS2018,nghiêm ngặt (strict),Web Attack - Brute Force,1.0,0.58,0.9328
+cse18_k1_paper,CSE-CIC-IDS2018,nghiêm ngặt (strict),Web Attack - XSS,1.0,0.58,0.9328
+cse18_k1_paper,CSE-CIC-IDS2018,dự phòng (fallback),BENIGN,0.9512,0.96,0.9807
+cse18_k1_paper,CSE-CIC-IDS2018,dự phòng (fallback),Botnet Ares,1.0,0.96,0.9807
+cse18_k1_paper,CSE-CIC-IDS2018,dự phòng (fallback),DDoS-HOIC,1.0,0.96,0.9807
+cse18_k1_paper,CSE-CIC-IDS2018,dự phòng (fallback),DDoS-LOIC-HTTP,0.9167,0.96,0.9807
+cse18_k1_paper,CSE-CIC-IDS2018,dự phòng (fallback),DDoS-LOIC-UDP,1.0,0.96,0.9807
+cse18_k1_paper,CSE-CIC-IDS2018,dự phòng (fallback),DoS GoldenEye,1.0,0.96,0.9807
+cse18_k1_paper,CSE-CIC-IDS2018,dự phòng (fallback),DoS Hulk,1.0,0.96,0.9807
+cse18_k1_paper,CSE-CIC-IDS2018,dự phòng (fallback),DoS Slowloris,1.0,0.96,0.9807
+cse18_k1_paper,CSE-CIC-IDS2018,dự phòng (fallback),Infiltration,0.9,0.96,0.9807
+cse18_k1_paper,CSE-CIC-IDS2018,dự phòng (fallback),SSH-BruteForce,1.0,0.96,0.9807
+cse18_k1_paper,CSE-CIC-IDS2018,dự phòng (fallback),Web Attack - Brute Force,1.0,0.96,0.9807
+cse18_k1_paper,CSE-CIC-IDS2018,dự phòng (fallback),Web Attack - XSS,1.0,0.96,0.9807
+cse18_k1_u0_knn,CSE-CIC-IDS2018,nghiêm ngặt (strict),BENIGN,0.9404,0.952,0.9798
+cse18_k1_u0_knn,CSE-CIC-IDS2018,nghiêm ngặt (strict),Botnet Ares,1.0,0.952,0.9798
+cse18_k1_u0_knn,CSE-CIC-IDS2018,nghiêm ngặt (strict),DDoS-HOIC,1.0,0.952,0.9798
+cse18_k1_u0_knn,CSE-CIC-IDS2018,nghiêm ngặt (strict),DDoS-LOIC-HTTP,0.9167,0.952,0.9798
+cse18_k1_u0_knn,CSE-CIC-IDS2018,nghiêm ngặt (strict),DDoS-LOIC-UDP,1.0,0.952,0.9798
+cse18_k1_u0_knn,CSE-CIC-IDS2018,nghiêm ngặt (strict),DoS GoldenEye,1.0,0.952,0.9798
+cse18_k1_u0_knn,CSE-CIC-IDS2018,nghiêm ngặt (strict),DoS Hulk,1.0,0.952,0.9798
+cse18_k1_u0_knn,CSE-CIC-IDS2018,nghiêm ngặt (strict),DoS Slowloris,1.0,0.952,0.9798
+cse18_k1_u0_knn,CSE-CIC-IDS2018,nghiêm ngặt (strict),Infiltration,0.9,0.952,0.9798
+cse18_k1_u0_knn,CSE-CIC-IDS2018,nghiêm ngặt (strict),SSH-BruteForce,1.0,0.952,0.9798
+cse18_k1_u0_knn,CSE-CIC-IDS2018,nghiêm ngặt (strict),Web Attack - Brute Force,1.0,0.952,0.9798
+cse18_k1_u0_knn,CSE-CIC-IDS2018,nghiêm ngặt (strict),Web Attack - XSS,1.0,0.952,0.9798
+cse18_k1_u2,CSE-CIC-IDS2018,nghiêm ngặt (strict),BENIGN,0.4444,0.586,0.9384
+cse18_k1_u2,CSE-CIC-IDS2018,nghiêm ngặt (strict),Botnet Ares,1.0,0.586,0.9384
+cse18_k1_u2,CSE-CIC-IDS2018,nghiêm ngặt (strict),DDoS-HOIC,1.0,0.586,0.9384
+cse18_k1_u2,CSE-CIC-IDS2018,nghiêm ngặt (strict),DDoS-LOIC-HTTP,0.9167,0.586,0.9384
+cse18_k1_u2,CSE-CIC-IDS2018,nghiêm ngặt (strict),DDoS-LOIC-UDP,1.0,0.586,0.9384
+cse18_k1_u2,CSE-CIC-IDS2018,nghiêm ngặt (strict),DoS GoldenEye,1.0,0.586,0.9384
+cse18_k1_u2,CSE-CIC-IDS2018,nghiêm ngặt (strict),DoS Hulk,1.0,0.586,0.9384
+cse18_k1_u2,CSE-CIC-IDS2018,nghiêm ngặt (strict),DoS Slowloris,1.0,0.586,0.9384
+cse18_k1_u2,CSE-CIC-IDS2018,nghiêm ngặt (strict),Infiltration,0.9,0.586,0.9384
+cse18_k1_u2,CSE-CIC-IDS2018,nghiêm ngặt (strict),SSH-BruteForce,1.0,0.586,0.9384
+cse18_k1_u2,CSE-CIC-IDS2018,nghiêm ngặt (strict),Web Attack - Brute Force,1.0,0.586,0.9384
+cse18_k1_u2,CSE-CIC-IDS2018,nghiêm ngặt (strict),Web Attack - XSS,1.0,0.586,0.9384
+cse18_k1_u2,CSE-CIC-IDS2018,dự phòng (fallback),BENIGN,0.9593,0.966,0.9813
+cse18_k1_u2,CSE-CIC-IDS2018,dự phòng (fallback),Botnet Ares,1.0,0.966,0.9813
+cse18_k1_u2,CSE-CIC-IDS2018,dự phòng (fallback),DDoS-HOIC,1.0,0.966,0.9813
+cse18_k1_u2,CSE-CIC-IDS2018,dự phòng (fallback),DDoS-LOIC-HTTP,0.9167,0.966,0.9813
+cse18_k1_u2,CSE-CIC-IDS2018,dự phòng (fallback),DDoS-LOIC-UDP,1.0,0.966,0.9813
+cse18_k1_u2,CSE-CIC-IDS2018,dự phòng (fallback),DoS GoldenEye,1.0,0.966,0.9813
+cse18_k1_u2,CSE-CIC-IDS2018,dự phòng (fallback),DoS Hulk,1.0,0.966,0.9813
+cse18_k1_u2,CSE-CIC-IDS2018,dự phòng (fallback),DoS Slowloris,1.0,0.966,0.9813
+cse18_k1_u2,CSE-CIC-IDS2018,dự phòng (fallback),Infiltration,0.9,0.966,0.9813
+cse18_k1_u2,CSE-CIC-IDS2018,dự phòng (fallback),SSH-BruteForce,1.0,0.966,0.9813
+cse18_k1_u2,CSE-CIC-IDS2018,dự phòng (fallback),Web Attack - Brute Force,1.0,0.966,0.9813
+cse18_k1_u2,CSE-CIC-IDS2018,dự phòng (fallback),Web Attack - XSS,1.0,0.966,0.9813
+cse18_k1_u2_knn,CSE-CIC-IDS2018,nghiêm ngặt (strict),BENIGN,0.9675,0.972,0.982
+cse18_k1_u2_knn,CSE-CIC-IDS2018,nghiêm ngặt (strict),Botnet Ares,1.0,0.972,0.982
+cse18_k1_u2_knn,CSE-CIC-IDS2018,nghiêm ngặt (strict),DDoS-HOIC,1.0,0.972,0.982
+cse18_k1_u2_knn,CSE-CIC-IDS2018,nghiêm ngặt (strict),DDoS-LOIC-HTTP,0.9167,0.972,0.982
+cse18_k1_u2_knn,CSE-CIC-IDS2018,nghiêm ngặt (strict),DDoS-LOIC-UDP,1.0,0.972,0.982
+cse18_k1_u2_knn,CSE-CIC-IDS2018,nghiêm ngặt (strict),DoS GoldenEye,1.0,0.972,0.982
+cse18_k1_u2_knn,CSE-CIC-IDS2018,nghiêm ngặt (strict),DoS Hulk,1.0,0.972,0.982
+cse18_k1_u2_knn,CSE-CIC-IDS2018,nghiêm ngặt (strict),DoS Slowloris,1.0,0.972,0.982
+cse18_k1_u2_knn,CSE-CIC-IDS2018,nghiêm ngặt (strict),Infiltration,0.9,0.972,0.982
+cse18_k1_u2_knn,CSE-CIC-IDS2018,nghiêm ngặt (strict),SSH-BruteForce,1.0,0.972,0.982
+cse18_k1_u2_knn,CSE-CIC-IDS2018,nghiêm ngặt (strict),Web Attack - Brute Force,1.0,0.972,0.982
+cse18_k1_u2_knn,CSE-CIC-IDS2018,nghiêm ngặt (strict),Web Attack - XSS,1.0,0.972,0.982
+cse18_k3_paper,CSE-CIC-IDS2018,nghiêm ngặt (strict),BENIGN,0.8049,0.852,0.9685
+cse18_k3_paper,CSE-CIC-IDS2018,nghiêm ngặt (strict),Botnet Ares,1.0,0.852,0.9685
+cse18_k3_paper,CSE-CIC-IDS2018,nghiêm ngặt (strict),DDoS-HOIC,1.0,0.852,0.9685
+cse18_k3_paper,CSE-CIC-IDS2018,nghiêm ngặt (strict),DDoS-LOIC-HTTP,0.9167,0.852,0.9685
+cse18_k3_paper,CSE-CIC-IDS2018,nghiêm ngặt (strict),DDoS-LOIC-UDP,1.0,0.852,0.9685
+cse18_k3_paper,CSE-CIC-IDS2018,nghiêm ngặt (strict),DoS GoldenEye,1.0,0.852,0.9685
+cse18_k3_paper,CSE-CIC-IDS2018,nghiêm ngặt (strict),DoS Hulk,1.0,0.852,0.9685
+cse18_k3_paper,CSE-CIC-IDS2018,nghiêm ngặt (strict),DoS Slowloris,1.0,0.852,0.9685
+cse18_k3_paper,CSE-CIC-IDS2018,nghiêm ngặt (strict),Infiltration,0.9,0.852,0.9685
+cse18_k3_paper,CSE-CIC-IDS2018,nghiêm ngặt (strict),SSH-BruteForce,1.0,0.852,0.9685
+cse18_k3_paper,CSE-CIC-IDS2018,nghiêm ngặt (strict),Web Attack - Brute Force,1.0,0.852,0.9685
+cse18_k3_paper,CSE-CIC-IDS2018,nghiêm ngặt (strict),Web Attack - XSS,1.0,0.852,0.9685
+cse18_k3_paper,CSE-CIC-IDS2018,dự phòng (fallback),BENIGN,0.8076,0.854,0.9687
+cse18_k3_paper,CSE-CIC-IDS2018,dự phòng (fallback),Botnet Ares,1.0,0.854,0.9687
+cse18_k3_paper,CSE-CIC-IDS2018,dự phòng (fallback),DDoS-HOIC,1.0,0.854,0.9687
+cse18_k3_paper,CSE-CIC-IDS2018,dự phòng (fallback),DDoS-LOIC-HTTP,0.9167,0.854,0.9687
+cse18_k3_paper,CSE-CIC-IDS2018,dự phòng (fallback),DDoS-LOIC-UDP,1.0,0.854,0.9687
+cse18_k3_paper,CSE-CIC-IDS2018,dự phòng (fallback),DoS GoldenEye,1.0,0.854,0.9687
+cse18_k3_paper,CSE-CIC-IDS2018,dự phòng (fallback),DoS Hulk,1.0,0.854,0.9687
+cse18_k3_paper,CSE-CIC-IDS2018,dự phòng (fallback),DoS Slowloris,1.0,0.854,0.9687
+cse18_k3_paper,CSE-CIC-IDS2018,dự phòng (fallback),Infiltration,0.9,0.854,0.9687
+cse18_k3_paper,CSE-CIC-IDS2018,dự phòng (fallback),SSH-BruteForce,1.0,0.854,0.9687
+cse18_k3_paper,CSE-CIC-IDS2018,dự phòng (fallback),Web Attack - Brute Force,1.0,0.854,0.9687
+cse18_k3_paper,CSE-CIC-IDS2018,dự phòng (fallback),Web Attack - XSS,1.0,0.854,0.9687
+cse18_k5_align,CSE-CIC-IDS2018,nghiêm ngặt (strict),BENIGN,0.6911,0.77,0.9659
+cse18_k5_align,CSE-CIC-IDS2018,nghiêm ngặt (strict),Botnet Ares,1.0,0.77,0.9659
+cse18_k5_align,CSE-CIC-IDS2018,nghiêm ngặt (strict),DDoS-HOIC,1.0,0.77,0.9659
+cse18_k5_align,CSE-CIC-IDS2018,nghiêm ngặt (strict),DDoS-LOIC-HTTP,1.0,0.77,0.9659
+cse18_k5_align,CSE-CIC-IDS2018,nghiêm ngặt (strict),DDoS-LOIC-UDP,1.0,0.77,0.9659
+cse18_k5_align,CSE-CIC-IDS2018,nghiêm ngặt (strict),DoS GoldenEye,1.0,0.77,0.9659
+cse18_k5_align,CSE-CIC-IDS2018,nghiêm ngặt (strict),DoS Hulk,1.0,0.77,0.9659
+cse18_k5_align,CSE-CIC-IDS2018,nghiêm ngặt (strict),DoS Slowloris,1.0,0.77,0.9659
+cse18_k5_align,CSE-CIC-IDS2018,nghiêm ngặt (strict),Infiltration,1.0,0.77,0.9659
+cse18_k5_align,CSE-CIC-IDS2018,nghiêm ngặt (strict),SSH-BruteForce,1.0,0.77,0.9659
+cse18_k5_align,CSE-CIC-IDS2018,nghiêm ngặt (strict),Web Attack - Brute Force,1.0,0.77,0.9659
+cse18_k5_align,CSE-CIC-IDS2018,nghiêm ngặt (strict),Web Attack - XSS,0.9,0.77,0.9659
+cse18_k5_align,CSE-CIC-IDS2018,dự phòng (fallback),BENIGN,0.6992,0.776,0.9666
+cse18_k5_align,CSE-CIC-IDS2018,dự phòng (fallback),Botnet Ares,1.0,0.776,0.9666
+cse18_k5_align,CSE-CIC-IDS2018,dự phòng (fallback),DDoS-HOIC,1.0,0.776,0.9666
+cse18_k5_align,CSE-CIC-IDS2018,dự phòng (fallback),DDoS-LOIC-HTTP,1.0,0.776,0.9666
+cse18_k5_align,CSE-CIC-IDS2018,dự phòng (fallback),DDoS-LOIC-UDP,1.0,0.776,0.9666
+cse18_k5_align,CSE-CIC-IDS2018,dự phòng (fallback),DoS GoldenEye,1.0,0.776,0.9666
+cse18_k5_align,CSE-CIC-IDS2018,dự phòng (fallback),DoS Hulk,1.0,0.776,0.9666
+cse18_k5_align,CSE-CIC-IDS2018,dự phòng (fallback),DoS Slowloris,1.0,0.776,0.9666
+cse18_k5_align,CSE-CIC-IDS2018,dự phòng (fallback),Infiltration,1.0,0.776,0.9666
+cse18_k5_align,CSE-CIC-IDS2018,dự phòng (fallback),SSH-BruteForce,1.0,0.776,0.9666
+cse18_k5_align,CSE-CIC-IDS2018,dự phòng (fallback),Web Attack - Brute Force,1.0,0.776,0.9666
+cse18_k5_align,CSE-CIC-IDS2018,dự phòng (fallback),Web Attack - XSS,0.9,0.776,0.9666
+cse18_k5_align_knn,CSE-CIC-IDS2018,nghiêm ngặt (strict),BENIGN,0.9648,0.972,0.9887
+cse18_k5_align_knn,CSE-CIC-IDS2018,nghiêm ngặt (strict),Botnet Ares,1.0,0.972,0.9887
+cse18_k5_align_knn,CSE-CIC-IDS2018,nghiêm ngặt (strict),DDoS-HOIC,1.0,0.972,0.9887
+cse18_k5_align_knn,CSE-CIC-IDS2018,nghiêm ngặt (strict),DDoS-LOIC-HTTP,1.0,0.972,0.9887
+cse18_k5_align_knn,CSE-CIC-IDS2018,nghiêm ngặt (strict),DDoS-LOIC-UDP,1.0,0.972,0.9887
+cse18_k5_align_knn,CSE-CIC-IDS2018,nghiêm ngặt (strict),DoS GoldenEye,1.0,0.972,0.9887
+cse18_k5_align_knn,CSE-CIC-IDS2018,nghiêm ngặt (strict),DoS Hulk,1.0,0.972,0.9887
+cse18_k5_align_knn,CSE-CIC-IDS2018,nghiêm ngặt (strict),DoS Slowloris,1.0,0.972,0.9887
+cse18_k5_align_knn,CSE-CIC-IDS2018,nghiêm ngặt (strict),Infiltration,1.0,0.972,0.9887
+cse18_k5_align_knn,CSE-CIC-IDS2018,nghiêm ngặt (strict),SSH-BruteForce,1.0,0.972,0.9887
+cse18_k5_align_knn,CSE-CIC-IDS2018,nghiêm ngặt (strict),Web Attack - Brute Force,1.0,0.972,0.9887
+cse18_k5_align_knn,CSE-CIC-IDS2018,nghiêm ngặt (strict),Web Attack - XSS,0.9,0.972,0.9887
+cse18_k5_alignkb1000u2_knn,CSE-CIC-IDS2018,nghiêm ngặt (strict),BENIGN,0.9756,0.98,0.9896
+cse18_k5_alignkb1000u2_knn,CSE-CIC-IDS2018,nghiêm ngặt (strict),Botnet Ares,1.0,0.98,0.9896
+cse18_k5_alignkb1000u2_knn,CSE-CIC-IDS2018,nghiêm ngặt (strict),DDoS-HOIC,1.0,0.98,0.9896
+cse18_k5_alignkb1000u2_knn,CSE-CIC-IDS2018,nghiêm ngặt (strict),DDoS-LOIC-HTTP,1.0,0.98,0.9896
+cse18_k5_alignkb1000u2_knn,CSE-CIC-IDS2018,nghiêm ngặt (strict),DDoS-LOIC-UDP,1.0,0.98,0.9896
+cse18_k5_alignkb1000u2_knn,CSE-CIC-IDS2018,nghiêm ngặt (strict),DoS GoldenEye,1.0,0.98,0.9896
+cse18_k5_alignkb1000u2_knn,CSE-CIC-IDS2018,nghiêm ngặt (strict),DoS Hulk,1.0,0.98,0.9896
+cse18_k5_alignkb1000u2_knn,CSE-CIC-IDS2018,nghiêm ngặt (strict),DoS Slowloris,1.0,0.98,0.9896
+cse18_k5_alignkb1000u2_knn,CSE-CIC-IDS2018,nghiêm ngặt (strict),Infiltration,1.0,0.98,0.9896
+cse18_k5_alignkb1000u2_knn,CSE-CIC-IDS2018,nghiêm ngặt (strict),SSH-BruteForce,1.0,0.98,0.9896
+cse18_k5_alignkb1000u2_knn,CSE-CIC-IDS2018,nghiêm ngặt (strict),Web Attack - Brute Force,1.0,0.98,0.9896
+cse18_k5_alignkb1000u2_knn,CSE-CIC-IDS2018,nghiêm ngặt (strict),Web Attack - XSS,0.9,0.98,0.9896
+cse18_k5_alignnorm_knn,CSE-CIC-IDS2018,nghiêm ngặt (strict),BENIGN,0.9268,0.944,0.9899
+cse18_k5_alignnorm_knn,CSE-CIC-IDS2018,nghiêm ngặt (strict),Botnet Ares,1.0,0.944,0.9899
+cse18_k5_alignnorm_knn,CSE-CIC-IDS2018,nghiêm ngặt (strict),DDoS-HOIC,1.0,0.944,0.9899
+cse18_k5_alignnorm_knn,CSE-CIC-IDS2018,nghiêm ngặt (strict),DDoS-LOIC-HTTP,1.0,0.944,0.9899
+cse18_k5_alignnorm_knn,CSE-CIC-IDS2018,nghiêm ngặt (strict),DDoS-LOIC-UDP,1.0,0.944,0.9899
+cse18_k5_alignnorm_knn,CSE-CIC-IDS2018,nghiêm ngặt (strict),DoS GoldenEye,1.0,0.944,0.9899
+cse18_k5_alignnorm_knn,CSE-CIC-IDS2018,nghiêm ngặt (strict),DoS Hulk,0.9524,0.944,0.9899
+cse18_k5_alignnorm_knn,CSE-CIC-IDS2018,nghiêm ngặt (strict),DoS Slowloris,1.0,0.944,0.9899
+cse18_k5_alignnorm_knn,CSE-CIC-IDS2018,nghiêm ngặt (strict),Infiltration,1.0,0.944,0.9899
+cse18_k5_alignnorm_knn,CSE-CIC-IDS2018,nghiêm ngặt (strict),SSH-BruteForce,1.0,0.944,0.9899
+cse18_k5_alignnorm_knn,CSE-CIC-IDS2018,nghiêm ngặt (strict),Web Attack - Brute Force,1.0,0.944,0.9899
+cse18_k5_alignnorm_knn,CSE-CIC-IDS2018,nghiêm ngặt (strict),Web Attack - XSS,1.0,0.944,0.9899
+cse18_k5_base_knn,CSE-CIC-IDS2018,nghiêm ngặt (strict),BENIGN,0.8564,0.892,0.9811
+cse18_k5_base_knn,CSE-CIC-IDS2018,nghiêm ngặt (strict),Botnet Ares,1.0,0.892,0.9811
+cse18_k5_base_knn,CSE-CIC-IDS2018,nghiêm ngặt (strict),DDoS-HOIC,1.0,0.892,0.9811
+cse18_k5_base_knn,CSE-CIC-IDS2018,nghiêm ngặt (strict),DDoS-LOIC-HTTP,0.9167,0.892,0.9811
+cse18_k5_base_knn,CSE-CIC-IDS2018,nghiêm ngặt (strict),DDoS-LOIC-UDP,1.0,0.892,0.9811
+cse18_k5_base_knn,CSE-CIC-IDS2018,nghiêm ngặt (strict),DoS GoldenEye,1.0,0.892,0.9811
+cse18_k5_base_knn,CSE-CIC-IDS2018,nghiêm ngặt (strict),DoS Hulk,1.0,0.892,0.9811
+cse18_k5_base_knn,CSE-CIC-IDS2018,nghiêm ngặt (strict),DoS Slowloris,1.0,0.892,0.9811
+cse18_k5_base_knn,CSE-CIC-IDS2018,nghiêm ngặt (strict),Infiltration,1.0,0.892,0.9811
+cse18_k5_base_knn,CSE-CIC-IDS2018,nghiêm ngặt (strict),SSH-BruteForce,1.0,0.892,0.9811
+cse18_k5_base_knn,CSE-CIC-IDS2018,nghiêm ngặt (strict),Web Attack - Brute Force,1.0,0.892,0.9811
+cse18_k5_base_knn,CSE-CIC-IDS2018,nghiêm ngặt (strict),Web Attack - XSS,1.0,0.892,0.9811
+cse18_k5_gram,CSE-CIC-IDS2018,nghiêm ngặt (strict),BENIGN,0.561,0.674,0.9565
+cse18_k5_gram,CSE-CIC-IDS2018,nghiêm ngặt (strict),Botnet Ares,1.0,0.674,0.9565
+cse18_k5_gram,CSE-CIC-IDS2018,nghiêm ngặt (strict),DDoS-HOIC,1.0,0.674,0.9565
+cse18_k5_gram,CSE-CIC-IDS2018,nghiêm ngặt (strict),DDoS-LOIC-HTTP,0.9167,0.674,0.9565
+cse18_k5_gram,CSE-CIC-IDS2018,nghiêm ngặt (strict),DDoS-LOIC-UDP,1.0,0.674,0.9565
+cse18_k5_gram,CSE-CIC-IDS2018,nghiêm ngặt (strict),DoS GoldenEye,1.0,0.674,0.9565
+cse18_k5_gram,CSE-CIC-IDS2018,nghiêm ngặt (strict),DoS Hulk,1.0,0.674,0.9565
+cse18_k5_gram,CSE-CIC-IDS2018,nghiêm ngặt (strict),DoS Slowloris,1.0,0.674,0.9565
+cse18_k5_gram,CSE-CIC-IDS2018,nghiêm ngặt (strict),Infiltration,1.0,0.674,0.9565
+cse18_k5_gram,CSE-CIC-IDS2018,nghiêm ngặt (strict),SSH-BruteForce,1.0,0.674,0.9565
+cse18_k5_gram,CSE-CIC-IDS2018,nghiêm ngặt (strict),Web Attack - Brute Force,1.0,0.674,0.9565
+cse18_k5_gram,CSE-CIC-IDS2018,nghiêm ngặt (strict),Web Attack - XSS,1.0,0.674,0.9565
+cse18_k5_gram,CSE-CIC-IDS2018,dự phòng (fallback),BENIGN,0.561,0.674,0.9565
+cse18_k5_gram,CSE-CIC-IDS2018,dự phòng (fallback),Botnet Ares,1.0,0.674,0.9565
+cse18_k5_gram,CSE-CIC-IDS2018,dự phòng (fallback),DDoS-HOIC,1.0,0.674,0.9565
+cse18_k5_gram,CSE-CIC-IDS2018,dự phòng (fallback),DDoS-LOIC-HTTP,0.9167,0.674,0.9565
+cse18_k5_gram,CSE-CIC-IDS2018,dự phòng (fallback),DDoS-LOIC-UDP,1.0,0.674,0.9565
+cse18_k5_gram,CSE-CIC-IDS2018,dự phòng (fallback),DoS GoldenEye,1.0,0.674,0.9565
+cse18_k5_gram,CSE-CIC-IDS2018,dự phòng (fallback),DoS Hulk,1.0,0.674,0.9565
+cse18_k5_gram,CSE-CIC-IDS2018,dự phòng (fallback),DoS Slowloris,1.0,0.674,0.9565
+cse18_k5_gram,CSE-CIC-IDS2018,dự phòng (fallback),Infiltration,1.0,0.674,0.9565
+cse18_k5_gram,CSE-CIC-IDS2018,dự phòng (fallback),SSH-BruteForce,1.0,0.674,0.9565
+cse18_k5_gram,CSE-CIC-IDS2018,dự phòng (fallback),Web Attack - Brute Force,1.0,0.674,0.9565
+cse18_k5_gram,CSE-CIC-IDS2018,dự phòng (fallback),Web Attack - XSS,1.0,0.674,0.9565
+cse18_k5_kb1000,CSE-CIC-IDS2018,nghiêm ngặt (strict),BENIGN,0.9295,0.946,0.9872
+cse18_k5_kb1000,CSE-CIC-IDS2018,nghiêm ngặt (strict),Botnet Ares,1.0,0.946,0.9872
+cse18_k5_kb1000,CSE-CIC-IDS2018,nghiêm ngặt (strict),DDoS-HOIC,1.0,0.946,0.9872
+cse18_k5_kb1000,CSE-CIC-IDS2018,nghiêm ngặt (strict),DDoS-LOIC-HTTP,0.9167,0.946,0.9872
+cse18_k5_kb1000,CSE-CIC-IDS2018,nghiêm ngặt (strict),DDoS-LOIC-UDP,1.0,0.946,0.9872
+cse18_k5_kb1000,CSE-CIC-IDS2018,nghiêm ngặt (strict),DoS GoldenEye,1.0,0.946,0.9872
+cse18_k5_kb1000,CSE-CIC-IDS2018,nghiêm ngặt (strict),DoS Hulk,1.0,0.946,0.9872
+cse18_k5_kb1000,CSE-CIC-IDS2018,nghiêm ngặt (strict),DoS Slowloris,1.0,0.946,0.9872
+cse18_k5_kb1000,CSE-CIC-IDS2018,nghiêm ngặt (strict),Infiltration,1.0,0.946,0.9872
+cse18_k5_kb1000,CSE-CIC-IDS2018,nghiêm ngặt (strict),SSH-BruteForce,1.0,0.946,0.9872
+cse18_k5_kb1000,CSE-CIC-IDS2018,nghiêm ngặt (strict),Web Attack - Brute Force,1.0,0.946,0.9872
+cse18_k5_kb1000,CSE-CIC-IDS2018,nghiêm ngặt (strict),Web Attack - XSS,1.0,0.946,0.9872
+cse18_k5_kb1000,CSE-CIC-IDS2018,dự phòng (fallback),BENIGN,0.9458,0.96,0.9955
+cse18_k5_kb1000,CSE-CIC-IDS2018,dự phòng (fallback),Botnet Ares,1.0,0.96,0.9955
+cse18_k5_kb1000,CSE-CIC-IDS2018,dự phòng (fallback),DDoS-HOIC,1.0,0.96,0.9955
+cse18_k5_kb1000,CSE-CIC-IDS2018,dự phòng (fallback),DDoS-LOIC-HTTP,1.0,0.96,0.9955
+cse18_k5_kb1000,CSE-CIC-IDS2018,dự phòng (fallback),DDoS-LOIC-UDP,1.0,0.96,0.9955
+cse18_k5_kb1000,CSE-CIC-IDS2018,dự phòng (fallback),DoS GoldenEye,1.0,0.96,0.9955
+cse18_k5_kb1000,CSE-CIC-IDS2018,dự phòng (fallback),DoS Hulk,1.0,0.96,0.9955
+cse18_k5_kb1000,CSE-CIC-IDS2018,dự phòng (fallback),DoS Slowloris,1.0,0.96,0.9955
+cse18_k5_kb1000,CSE-CIC-IDS2018,dự phòng (fallback),Infiltration,1.0,0.96,0.9955
+cse18_k5_kb1000,CSE-CIC-IDS2018,dự phòng (fallback),SSH-BruteForce,1.0,0.96,0.9955
+cse18_k5_kb1000,CSE-CIC-IDS2018,dự phòng (fallback),Web Attack - Brute Force,1.0,0.96,0.9955
+cse18_k5_kb1000,CSE-CIC-IDS2018,dự phòng (fallback),Web Attack - XSS,1.0,0.96,0.9955
+cse18_k5_kb1000_knn,CSE-CIC-IDS2018,nghiêm ngặt (strict),BENIGN,0.9675,0.974,0.989
+cse18_k5_kb1000_knn,CSE-CIC-IDS2018,nghiêm ngặt (strict),Botnet Ares,1.0,0.974,0.989
+cse18_k5_kb1000_knn,CSE-CIC-IDS2018,nghiêm ngặt (strict),DDoS-HOIC,1.0,0.974,0.989
+cse18_k5_kb1000_knn,CSE-CIC-IDS2018,nghiêm ngặt (strict),DDoS-LOIC-HTTP,1.0,0.974,0.989
+cse18_k5_kb1000_knn,CSE-CIC-IDS2018,nghiêm ngặt (strict),DDoS-LOIC-UDP,1.0,0.974,0.989
+cse18_k5_kb1000_knn,CSE-CIC-IDS2018,nghiêm ngặt (strict),DoS GoldenEye,1.0,0.974,0.989
+cse18_k5_kb1000_knn,CSE-CIC-IDS2018,nghiêm ngặt (strict),DoS Hulk,1.0,0.974,0.989
+cse18_k5_kb1000_knn,CSE-CIC-IDS2018,nghiêm ngặt (strict),DoS Slowloris,1.0,0.974,0.989
+cse18_k5_kb1000_knn,CSE-CIC-IDS2018,nghiêm ngặt (strict),Infiltration,0.9,0.974,0.989
+cse18_k5_kb1000_knn,CSE-CIC-IDS2018,nghiêm ngặt (strict),SSH-BruteForce,1.0,0.974,0.989
+cse18_k5_kb1000_knn,CSE-CIC-IDS2018,nghiêm ngặt (strict),Web Attack - Brute Force,1.0,0.974,0.989
+cse18_k5_kb1000_knn,CSE-CIC-IDS2018,nghiêm ngặt (strict),Web Attack - XSS,1.0,0.974,0.989
+cse18_k5_kb1000_u2_gram,CSE-CIC-IDS2018,nghiêm ngặt (strict),BENIGN,0.9295,0.946,0.9858
+cse18_k5_kb1000_u2_gram,CSE-CIC-IDS2018,nghiêm ngặt (strict),Botnet Ares,1.0,0.946,0.9858
+cse18_k5_kb1000_u2_gram,CSE-CIC-IDS2018,nghiêm ngặt (strict),DDoS-HOIC,1.0,0.946,0.9858
+cse18_k5_kb1000_u2_gram,CSE-CIC-IDS2018,nghiêm ngặt (strict),DDoS-LOIC-HTTP,1.0,0.946,0.9858
+cse18_k5_kb1000_u2_gram,CSE-CIC-IDS2018,nghiêm ngặt (strict),DDoS-LOIC-UDP,1.0,0.946,0.9858
+cse18_k5_kb1000_u2_gram,CSE-CIC-IDS2018,nghiêm ngặt (strict),DoS GoldenEye,1.0,0.946,0.9858
+cse18_k5_kb1000_u2_gram,CSE-CIC-IDS2018,nghiêm ngặt (strict),DoS Hulk,1.0,0.946,0.9858
+cse18_k5_kb1000_u2_gram,CSE-CIC-IDS2018,nghiêm ngặt (strict),DoS Slowloris,1.0,0.946,0.9858
+cse18_k5_kb1000_u2_gram,CSE-CIC-IDS2018,nghiêm ngặt (strict),Infiltration,1.0,0.946,0.9858
+cse18_k5_kb1000_u2_gram,CSE-CIC-IDS2018,nghiêm ngặt (strict),SSH-BruteForce,1.0,0.946,0.9858
+cse18_k5_kb1000_u2_gram,CSE-CIC-IDS2018,nghiêm ngặt (strict),Web Attack - Brute Force,0.9,0.946,0.9858
+cse18_k5_kb1000_u2_gram,CSE-CIC-IDS2018,nghiêm ngặt (strict),Web Attack - XSS,1.0,0.946,0.9858
+cse18_k5_kb1000_u2_gram,CSE-CIC-IDS2018,dự phòng (fallback),BENIGN,0.9295,0.946,0.9858
+cse18_k5_kb1000_u2_gram,CSE-CIC-IDS2018,dự phòng (fallback),Botnet Ares,1.0,0.946,0.9858
+cse18_k5_kb1000_u2_gram,CSE-CIC-IDS2018,dự phòng (fallback),DDoS-HOIC,1.0,0.946,0.9858
+cse18_k5_kb1000_u2_gram,CSE-CIC-IDS2018,dự phòng (fallback),DDoS-LOIC-HTTP,1.0,0.946,0.9858
+cse18_k5_kb1000_u2_gram,CSE-CIC-IDS2018,dự phòng (fallback),DDoS-LOIC-UDP,1.0,0.946,0.9858
+cse18_k5_kb1000_u2_gram,CSE-CIC-IDS2018,dự phòng (fallback),DoS GoldenEye,1.0,0.946,0.9858
+cse18_k5_kb1000_u2_gram,CSE-CIC-IDS2018,dự phòng (fallback),DoS Hulk,1.0,0.946,0.9858
+cse18_k5_kb1000_u2_gram,CSE-CIC-IDS2018,dự phòng (fallback),DoS Slowloris,1.0,0.946,0.9858
+cse18_k5_kb1000_u2_gram,CSE-CIC-IDS2018,dự phòng (fallback),Infiltration,1.0,0.946,0.9858
+cse18_k5_kb1000_u2_gram,CSE-CIC-IDS2018,dự phòng (fallback),SSH-BruteForce,1.0,0.946,0.9858
+cse18_k5_kb1000_u2_gram,CSE-CIC-IDS2018,dự phòng (fallback),Web Attack - Brute Force,0.9,0.946,0.9858
+cse18_k5_kb1000_u2_gram,CSE-CIC-IDS2018,dự phòng (fallback),Web Attack - XSS,1.0,0.946,0.9858
+cse18_k5_kb500_knn,CSE-CIC-IDS2018,nghiêm ngặt (strict),BENIGN,0.9593,0.966,0.9813
+cse18_k5_kb500_knn,CSE-CIC-IDS2018,nghiêm ngặt (strict),Botnet Ares,1.0,0.966,0.9813
+cse18_k5_kb500_knn,CSE-CIC-IDS2018,nghiêm ngặt (strict),DDoS-HOIC,1.0,0.966,0.9813
+cse18_k5_kb500_knn,CSE-CIC-IDS2018,nghiêm ngặt (strict),DDoS-LOIC-HTTP,0.9167,0.966,0.9813
+cse18_k5_kb500_knn,CSE-CIC-IDS2018,nghiêm ngặt (strict),DDoS-LOIC-UDP,1.0,0.966,0.9813
+cse18_k5_kb500_knn,CSE-CIC-IDS2018,nghiêm ngặt (strict),DoS GoldenEye,1.0,0.966,0.9813
+cse18_k5_kb500_knn,CSE-CIC-IDS2018,nghiêm ngặt (strict),DoS Hulk,1.0,0.966,0.9813
+cse18_k5_kb500_knn,CSE-CIC-IDS2018,nghiêm ngặt (strict),DoS Slowloris,1.0,0.966,0.9813
+cse18_k5_kb500_knn,CSE-CIC-IDS2018,nghiêm ngặt (strict),Infiltration,0.9,0.966,0.9813
+cse18_k5_kb500_knn,CSE-CIC-IDS2018,nghiêm ngặt (strict),SSH-BruteForce,1.0,0.966,0.9813
+cse18_k5_kb500_knn,CSE-CIC-IDS2018,nghiêm ngặt (strict),Web Attack - Brute Force,1.0,0.966,0.9813
+cse18_k5_kb500_knn,CSE-CIC-IDS2018,nghiêm ngặt (strict),Web Attack - XSS,1.0,0.966,0.9813
+cse18_k5_norm_knn,CSE-CIC-IDS2018,nghiêm ngặt (strict),BENIGN,0.832,0.872,0.9707
+cse18_k5_norm_knn,CSE-CIC-IDS2018,nghiêm ngặt (strict),Botnet Ares,1.0,0.872,0.9707
+cse18_k5_norm_knn,CSE-CIC-IDS2018,nghiêm ngặt (strict),DDoS-HOIC,1.0,0.872,0.9707
+cse18_k5_norm_knn,CSE-CIC-IDS2018,nghiêm ngặt (strict),DDoS-LOIC-HTTP,0.9167,0.872,0.9707
+cse18_k5_norm_knn,CSE-CIC-IDS2018,nghiêm ngặt (strict),DDoS-LOIC-UDP,1.0,0.872,0.9707
+cse18_k5_norm_knn,CSE-CIC-IDS2018,nghiêm ngặt (strict),DoS GoldenEye,1.0,0.872,0.9707
+cse18_k5_norm_knn,CSE-CIC-IDS2018,nghiêm ngặt (strict),DoS Hulk,1.0,0.872,0.9707
+cse18_k5_norm_knn,CSE-CIC-IDS2018,nghiêm ngặt (strict),DoS Slowloris,1.0,0.872,0.9707
+cse18_k5_norm_knn,CSE-CIC-IDS2018,nghiêm ngặt (strict),Infiltration,1.0,0.872,0.9707
+cse18_k5_norm_knn,CSE-CIC-IDS2018,nghiêm ngặt (strict),SSH-BruteForce,1.0,0.872,0.9707
+cse18_k5_norm_knn,CSE-CIC-IDS2018,nghiêm ngặt (strict),Web Attack - Brute Force,1.0,0.872,0.9707
+cse18_k5_norm_knn,CSE-CIC-IDS2018,nghiêm ngặt (strict),Web Attack - XSS,0.9,0.872,0.9707
+cse18_k5_paper,CSE-CIC-IDS2018,nghiêm ngặt (strict),BENIGN,0.6856,0.764,0.9585
+cse18_k5_paper,CSE-CIC-IDS2018,nghiêm ngặt (strict),Botnet Ares,1.0,0.764,0.9585
+cse18_k5_paper,CSE-CIC-IDS2018,nghiêm ngặt (strict),DDoS-HOIC,1.0,0.764,0.9585
+cse18_k5_paper,CSE-CIC-IDS2018,nghiêm ngặt (strict),DDoS-LOIC-HTTP,0.9167,0.764,0.9585
+cse18_k5_paper,CSE-CIC-IDS2018,nghiêm ngặt (strict),DDoS-LOIC-UDP,1.0,0.764,0.9585
+cse18_k5_paper,CSE-CIC-IDS2018,nghiêm ngặt (strict),DoS GoldenEye,1.0,0.764,0.9585
+cse18_k5_paper,CSE-CIC-IDS2018,nghiêm ngặt (strict),DoS Hulk,1.0,0.764,0.9585
+cse18_k5_paper,CSE-CIC-IDS2018,nghiêm ngặt (strict),DoS Slowloris,1.0,0.764,0.9585
+cse18_k5_paper,CSE-CIC-IDS2018,nghiêm ngặt (strict),Infiltration,0.9,0.764,0.9585
+cse18_k5_paper,CSE-CIC-IDS2018,nghiêm ngặt (strict),SSH-BruteForce,1.0,0.764,0.9585
+cse18_k5_paper,CSE-CIC-IDS2018,nghiêm ngặt (strict),Web Attack - Brute Force,1.0,0.764,0.9585
+cse18_k5_paper,CSE-CIC-IDS2018,nghiêm ngặt (strict),Web Attack - XSS,1.0,0.764,0.9585
+cse18_k5_paper,CSE-CIC-IDS2018,dự phòng (fallback),BENIGN,0.6965,0.772,0.9594
+cse18_k5_paper,CSE-CIC-IDS2018,dự phòng (fallback),Botnet Ares,1.0,0.772,0.9594
+cse18_k5_paper,CSE-CIC-IDS2018,dự phòng (fallback),DDoS-HOIC,1.0,0.772,0.9594
+cse18_k5_paper,CSE-CIC-IDS2018,dự phòng (fallback),DDoS-LOIC-HTTP,0.9167,0.772,0.9594
+cse18_k5_paper,CSE-CIC-IDS2018,dự phòng (fallback),DDoS-LOIC-UDP,1.0,0.772,0.9594
+cse18_k5_paper,CSE-CIC-IDS2018,dự phòng (fallback),DoS GoldenEye,1.0,0.772,0.9594
+cse18_k5_paper,CSE-CIC-IDS2018,dự phòng (fallback),DoS Hulk,1.0,0.772,0.9594
+cse18_k5_paper,CSE-CIC-IDS2018,dự phòng (fallback),DoS Slowloris,1.0,0.772,0.9594
+cse18_k5_paper,CSE-CIC-IDS2018,dự phòng (fallback),Infiltration,0.9,0.772,0.9594
+cse18_k5_paper,CSE-CIC-IDS2018,dự phòng (fallback),SSH-BruteForce,1.0,0.772,0.9594
+cse18_k5_paper,CSE-CIC-IDS2018,dự phòng (fallback),Web Attack - Brute Force,1.0,0.772,0.9594
+cse18_k5_paper,CSE-CIC-IDS2018,dự phòng (fallback),Web Attack - XSS,1.0,0.772,0.9594
+cse18_k5_raw_knn,CSE-CIC-IDS2018,nghiêm ngặt (strict),BENIGN,0.7805,0.834,0.9664
+cse18_k5_raw_knn,CSE-CIC-IDS2018,nghiêm ngặt (strict),Botnet Ares,1.0,0.834,0.9664
+cse18_k5_raw_knn,CSE-CIC-IDS2018,nghiêm ngặt (strict),DDoS-HOIC,1.0,0.834,0.9664
+cse18_k5_raw_knn,CSE-CIC-IDS2018,nghiêm ngặt (strict),DDoS-LOIC-HTTP,0.9167,0.834,0.9664
+cse18_k5_raw_knn,CSE-CIC-IDS2018,nghiêm ngặt (strict),DDoS-LOIC-UDP,1.0,0.834,0.9664
+cse18_k5_raw_knn,CSE-CIC-IDS2018,nghiêm ngặt (strict),DoS GoldenEye,1.0,0.834,0.9664
+cse18_k5_raw_knn,CSE-CIC-IDS2018,nghiêm ngặt (strict),DoS Hulk,1.0,0.834,0.9664
+cse18_k5_raw_knn,CSE-CIC-IDS2018,nghiêm ngặt (strict),DoS Slowloris,1.0,0.834,0.9664
+cse18_k5_raw_knn,CSE-CIC-IDS2018,nghiêm ngặt (strict),Infiltration,1.0,0.834,0.9664
+cse18_k5_raw_knn,CSE-CIC-IDS2018,nghiêm ngặt (strict),SSH-BruteForce,1.0,0.834,0.9664
+cse18_k5_raw_knn,CSE-CIC-IDS2018,nghiêm ngặt (strict),Web Attack - Brute Force,1.0,0.834,0.9664
+cse18_k5_raw_knn,CSE-CIC-IDS2018,nghiêm ngặt (strict),Web Attack - XSS,0.9,0.834,0.9664
+cse18_k5_u0_knn,CSE-CIC-IDS2018,nghiêm ngặt (strict),BENIGN,0.8537,0.89,0.9809
+cse18_k5_u0_knn,CSE-CIC-IDS2018,nghiêm ngặt (strict),Botnet Ares,1.0,0.89,0.9809
+cse18_k5_u0_knn,CSE-CIC-IDS2018,nghiêm ngặt (strict),DDoS-HOIC,1.0,0.89,0.9809
+cse18_k5_u0_knn,CSE-CIC-IDS2018,nghiêm ngặt (strict),DDoS-LOIC-HTTP,0.9167,0.89,0.9809
+cse18_k5_u0_knn,CSE-CIC-IDS2018,nghiêm ngặt (strict),DDoS-LOIC-UDP,1.0,0.89,0.9809
+cse18_k5_u0_knn,CSE-CIC-IDS2018,nghiêm ngặt (strict),DoS GoldenEye,1.0,0.89,0.9809
+cse18_k5_u0_knn,CSE-CIC-IDS2018,nghiêm ngặt (strict),DoS Hulk,1.0,0.89,0.9809
+cse18_k5_u0_knn,CSE-CIC-IDS2018,nghiêm ngặt (strict),DoS Slowloris,1.0,0.89,0.9809
+cse18_k5_u0_knn,CSE-CIC-IDS2018,nghiêm ngặt (strict),Infiltration,1.0,0.89,0.9809
+cse18_k5_u0_knn,CSE-CIC-IDS2018,nghiêm ngặt (strict),SSH-BruteForce,1.0,0.89,0.9809
+cse18_k5_u0_knn,CSE-CIC-IDS2018,nghiêm ngặt (strict),Web Attack - Brute Force,1.0,0.89,0.9809
+cse18_k5_u0_knn,CSE-CIC-IDS2018,nghiêm ngặt (strict),Web Attack - XSS,1.0,0.89,0.9809
+cse18_k5_u2,CSE-CIC-IDS2018,nghiêm ngặt (strict),BENIGN,0.8753,0.904,0.9743
+cse18_k5_u2,CSE-CIC-IDS2018,nghiêm ngặt (strict),Botnet Ares,1.0,0.904,0.9743
+cse18_k5_u2,CSE-CIC-IDS2018,nghiêm ngặt (strict),DDoS-HOIC,1.0,0.904,0.9743
+cse18_k5_u2,CSE-CIC-IDS2018,nghiêm ngặt (strict),DDoS-LOIC-HTTP,0.9167,0.904,0.9743
+cse18_k5_u2,CSE-CIC-IDS2018,nghiêm ngặt (strict),DDoS-LOIC-UDP,1.0,0.904,0.9743
+cse18_k5_u2,CSE-CIC-IDS2018,nghiêm ngặt (strict),DoS GoldenEye,1.0,0.904,0.9743
+cse18_k5_u2,CSE-CIC-IDS2018,nghiêm ngặt (strict),DoS Hulk,1.0,0.904,0.9743
+cse18_k5_u2,CSE-CIC-IDS2018,nghiêm ngặt (strict),DoS Slowloris,1.0,0.904,0.9743
+cse18_k5_u2,CSE-CIC-IDS2018,nghiêm ngặt (strict),Infiltration,0.9,0.904,0.9743
+cse18_k5_u2,CSE-CIC-IDS2018,nghiêm ngặt (strict),SSH-BruteForce,1.0,0.904,0.9743
+cse18_k5_u2,CSE-CIC-IDS2018,nghiêm ngặt (strict),Web Attack - Brute Force,1.0,0.904,0.9743
+cse18_k5_u2,CSE-CIC-IDS2018,nghiêm ngặt (strict),Web Attack - XSS,1.0,0.904,0.9743
+cse18_k5_u2,CSE-CIC-IDS2018,dự phòng (fallback),BENIGN,0.8889,0.914,0.9755
+cse18_k5_u2,CSE-CIC-IDS2018,dự phòng (fallback),Botnet Ares,1.0,0.914,0.9755
+cse18_k5_u2,CSE-CIC-IDS2018,dự phòng (fallback),DDoS-HOIC,1.0,0.914,0.9755
+cse18_k5_u2,CSE-CIC-IDS2018,dự phòng (fallback),DDoS-LOIC-HTTP,0.9167,0.914,0.9755
+cse18_k5_u2,CSE-CIC-IDS2018,dự phòng (fallback),DDoS-LOIC-UDP,1.0,0.914,0.9755
+cse18_k5_u2,CSE-CIC-IDS2018,dự phòng (fallback),DoS GoldenEye,1.0,0.914,0.9755
+cse18_k5_u2,CSE-CIC-IDS2018,dự phòng (fallback),DoS Hulk,1.0,0.914,0.9755
+cse18_k5_u2,CSE-CIC-IDS2018,dự phòng (fallback),DoS Slowloris,1.0,0.914,0.9755
+cse18_k5_u2,CSE-CIC-IDS2018,dự phòng (fallback),Infiltration,0.9,0.914,0.9755
+cse18_k5_u2,CSE-CIC-IDS2018,dự phòng (fallback),SSH-BruteForce,1.0,0.914,0.9755
+cse18_k5_u2,CSE-CIC-IDS2018,dự phòng (fallback),Web Attack - Brute Force,1.0,0.914,0.9755
+cse18_k5_u2,CSE-CIC-IDS2018,dự phòng (fallback),Web Attack - XSS,1.0,0.914,0.9755
+cse18_k5_u2_knn,CSE-CIC-IDS2018,nghiêm ngặt (strict),BENIGN,0.9431,0.956,0.9883
+cse18_k5_u2_knn,CSE-CIC-IDS2018,nghiêm ngặt (strict),Botnet Ares,1.0,0.956,0.9883
+cse18_k5_u2_knn,CSE-CIC-IDS2018,nghiêm ngặt (strict),DDoS-HOIC,1.0,0.956,0.9883
+cse18_k5_u2_knn,CSE-CIC-IDS2018,nghiêm ngặt (strict),DDoS-LOIC-HTTP,0.9167,0.956,0.9883
+cse18_k5_u2_knn,CSE-CIC-IDS2018,nghiêm ngặt (strict),DDoS-LOIC-UDP,1.0,0.956,0.9883
+cse18_k5_u2_knn,CSE-CIC-IDS2018,nghiêm ngặt (strict),DoS GoldenEye,1.0,0.956,0.9883
+cse18_k5_u2_knn,CSE-CIC-IDS2018,nghiêm ngặt (strict),DoS Hulk,1.0,0.956,0.9883
+cse18_k5_u2_knn,CSE-CIC-IDS2018,nghiêm ngặt (strict),DoS Slowloris,1.0,0.956,0.9883
+cse18_k5_u2_knn,CSE-CIC-IDS2018,nghiêm ngặt (strict),Infiltration,1.0,0.956,0.9883
+cse18_k5_u2_knn,CSE-CIC-IDS2018,nghiêm ngặt (strict),SSH-BruteForce,1.0,0.956,0.9883
+cse18_k5_u2_knn,CSE-CIC-IDS2018,nghiêm ngặt (strict),Web Attack - Brute Force,1.0,0.956,0.9883
+cse18_k5_u2_knn,CSE-CIC-IDS2018,nghiêm ngặt (strict),Web Attack - XSS,1.0,0.956,0.9883
+cse18o_k1_align_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),BENIGN,0.6375,0.724,0.8272
+cse18o_k1_align_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),Bot,1.0,0.724,0.8272
+cse18o_k1_align_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),Brute Force -Web,0.6,0.724,0.8272
+cse18o_k1_align_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),Brute Force -XSS,0.7,0.724,0.8272
+cse18o_k1_align_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),DDOS attack-HOIC,1.0,0.724,0.8272
+cse18o_k1_align_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),DDOS attack-LOIC-UDP,1.0,0.724,0.8272
+cse18o_k1_align_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),DDoS attacks-LOIC-HTTP,1.0,0.724,0.8272
+cse18o_k1_align_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),DoS attacks-GoldenEye,1.0,0.724,0.8272
+cse18o_k1_align_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),DoS attacks-Hulk,1.0,0.724,0.8272
+cse18o_k1_align_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),DoS attacks-SlowHTTPTest,1.0,0.724,0.8272
+cse18o_k1_align_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),DoS attacks-Slowloris,1.0,0.724,0.8272
+cse18o_k1_align_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),FTP-BruteForce,0.0714,0.724,0.8272
+cse18o_k1_align_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),Infilteration,0.5714,0.724,0.8272
+cse18o_k1_align_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),SSH-Bruteforce,1.0,0.724,0.8272
+cse18o_k1_alignkb1000_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),BENIGN,0.6278,0.724,0.8479
+cse18o_k1_alignkb1000_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),Bot,1.0,0.724,0.8479
+cse18o_k1_alignkb1000_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),Brute Force -Web,0.9,0.724,0.8479
+cse18o_k1_alignkb1000_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),Brute Force -XSS,0.7,0.724,0.8479
+cse18o_k1_alignkb1000_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),DDOS attack-HOIC,1.0,0.724,0.8479
+cse18o_k1_alignkb1000_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),DDOS attack-LOIC-UDP,1.0,0.724,0.8479
+cse18o_k1_alignkb1000_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),DDoS attacks-LOIC-HTTP,1.0,0.724,0.8479
+cse18o_k1_alignkb1000_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),DoS attacks-GoldenEye,1.0,0.724,0.8479
+cse18o_k1_alignkb1000_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),DoS attacks-Hulk,1.0,0.724,0.8479
+cse18o_k1_alignkb1000_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),DoS attacks-SlowHTTPTest,1.0,0.724,0.8479
+cse18o_k1_alignkb1000_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),DoS attacks-Slowloris,1.0,0.724,0.8479
+cse18o_k1_alignkb1000_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),FTP-BruteForce,0.0714,0.724,0.8479
+cse18o_k1_alignkb1000_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),Infilteration,0.5714,0.724,0.8479
+cse18o_k1_alignkb1000_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),SSH-Bruteforce,1.0,0.724,0.8479
+cse18o_k1_alignnorm_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),BENIGN,0.6117,0.704,0.8151
+cse18o_k1_alignnorm_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),Bot,1.0,0.704,0.8151
+cse18o_k1_alignnorm_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),Brute Force -Web,0.6,0.704,0.8151
+cse18o_k1_alignnorm_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),Brute Force -XSS,0.7,0.704,0.8151
+cse18o_k1_alignnorm_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),DDOS attack-HOIC,1.0,0.704,0.8151
+cse18o_k1_alignnorm_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),DDOS attack-LOIC-UDP,1.0,0.704,0.8151
+cse18o_k1_alignnorm_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),DDoS attacks-LOIC-HTTP,1.0,0.704,0.8151
+cse18o_k1_alignnorm_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),DoS attacks-GoldenEye,1.0,0.704,0.8151
+cse18o_k1_alignnorm_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),DoS attacks-Hulk,1.0,0.704,0.8151
+cse18o_k1_alignnorm_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),DoS attacks-SlowHTTPTest,1.0,0.704,0.8151
+cse18o_k1_alignnorm_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),DoS attacks-Slowloris,1.0,0.704,0.8151
+cse18o_k1_alignnorm_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),FTP-BruteForce,0.0714,0.704,0.8151
+cse18o_k1_alignnorm_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),Infilteration,0.4286,0.704,0.8151
+cse18o_k1_alignnorm_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),SSH-Bruteforce,1.0,0.704,0.8151
+cse18o_k1_base_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),BENIGN,0.5728,0.686,0.8312
+cse18o_k1_base_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),Bot,1.0,0.686,0.8312
+cse18o_k1_base_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),Brute Force -Web,0.7,0.686,0.8312
+cse18o_k1_base_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),Brute Force -XSS,0.7,0.686,0.8312
+cse18o_k1_base_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),DDOS attack-HOIC,1.0,0.686,0.8312
+cse18o_k1_base_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),DDOS attack-LOIC-UDP,1.0,0.686,0.8312
+cse18o_k1_base_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),DDoS attacks-LOIC-HTTP,1.0,0.686,0.8312
+cse18o_k1_base_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),DoS attacks-GoldenEye,1.0,0.686,0.8312
+cse18o_k1_base_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),DoS attacks-Hulk,0.95,0.686,0.8312
+cse18o_k1_base_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),DoS attacks-SlowHTTPTest,1.0,0.686,0.8312
+cse18o_k1_base_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),DoS attacks-Slowloris,1.0,0.686,0.8312
+cse18o_k1_base_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),FTP-BruteForce,0.0714,0.686,0.8312
+cse18o_k1_base_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),Infilteration,0.6429,0.686,0.8312
+cse18o_k1_base_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),SSH-Bruteforce,1.0,0.686,0.8312
+cse18o_k1_kb1000_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),BENIGN,0.6861,0.756,0.8419
+cse18o_k1_kb1000_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),Bot,1.0,0.756,0.8419
+cse18o_k1_kb1000_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),Brute Force -Web,0.9,0.756,0.8419
+cse18o_k1_kb1000_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),Brute Force -XSS,0.7,0.756,0.8419
+cse18o_k1_kb1000_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),DDOS attack-HOIC,1.0,0.756,0.8419
+cse18o_k1_kb1000_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),DDOS attack-LOIC-UDP,1.0,0.756,0.8419
+cse18o_k1_kb1000_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),DDoS attacks-LOIC-HTTP,1.0,0.756,0.8419
+cse18o_k1_kb1000_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),DoS attacks-GoldenEye,1.0,0.756,0.8419
+cse18o_k1_kb1000_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),DoS attacks-Hulk,1.0,0.756,0.8419
+cse18o_k1_kb1000_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),DoS attacks-SlowHTTPTest,1.0,0.756,0.8419
+cse18o_k1_kb1000_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),DoS attacks-Slowloris,1.0,0.756,0.8419
+cse18o_k1_kb1000_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),FTP-BruteForce,0.0714,0.756,0.8419
+cse18o_k1_kb1000_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),Infilteration,0.4286,0.756,0.8419
+cse18o_k1_kb1000_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),SSH-Bruteforce,1.0,0.756,0.8419
+cse18o_k1_kb500_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),BENIGN,0.6311,0.724,0.8425
+cse18o_k1_kb500_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),Bot,1.0,0.724,0.8425
+cse18o_k1_kb500_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),Brute Force -Web,0.8,0.724,0.8425
+cse18o_k1_kb500_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),Brute Force -XSS,0.7,0.724,0.8425
+cse18o_k1_kb500_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),DDOS attack-HOIC,1.0,0.724,0.8425
+cse18o_k1_kb500_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),DDOS attack-LOIC-UDP,1.0,0.724,0.8425
+cse18o_k1_kb500_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),DDoS attacks-LOIC-HTTP,1.0,0.724,0.8425
+cse18o_k1_kb500_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),DoS attacks-GoldenEye,1.0,0.724,0.8425
+cse18o_k1_kb500_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),DoS attacks-Hulk,0.95,0.724,0.8425
+cse18o_k1_kb500_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),DoS attacks-SlowHTTPTest,1.0,0.724,0.8425
+cse18o_k1_kb500_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),DoS attacks-Slowloris,1.0,0.724,0.8425
+cse18o_k1_kb500_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),FTP-BruteForce,0.0,0.724,0.8425
+cse18o_k1_kb500_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),Infilteration,0.7143,0.724,0.8425
+cse18o_k1_kb500_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),SSH-Bruteforce,1.0,0.724,0.8425
+cse18o_k1_norm_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),BENIGN,0.6019,0.694,0.8042
+cse18o_k1_norm_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),Bot,1.0,0.694,0.8042
+cse18o_k1_norm_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),Brute Force -Web,0.6,0.694,0.8042
+cse18o_k1_norm_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),Brute Force -XSS,0.7,0.694,0.8042
+cse18o_k1_norm_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),DDOS attack-HOIC,1.0,0.694,0.8042
+cse18o_k1_norm_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),DDOS attack-LOIC-UDP,1.0,0.694,0.8042
+cse18o_k1_norm_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),DDoS attacks-LOIC-HTTP,1.0,0.694,0.8042
+cse18o_k1_norm_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),DoS attacks-GoldenEye,1.0,0.694,0.8042
+cse18o_k1_norm_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),DoS attacks-Hulk,1.0,0.694,0.8042
+cse18o_k1_norm_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),DoS attacks-SlowHTTPTest,1.0,0.694,0.8042
+cse18o_k1_norm_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),DoS attacks-Slowloris,1.0,0.694,0.8042
+cse18o_k1_norm_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),FTP-BruteForce,0.0714,0.694,0.8042
+cse18o_k1_norm_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),Infilteration,0.2857,0.694,0.8042
+cse18o_k1_norm_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),SSH-Bruteforce,1.0,0.694,0.8042
+cse18o_k1_paper,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),BENIGN,0.4272,0.56,0.7398
+cse18o_k1_paper,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),Bot,0.2941,0.56,0.7398
+cse18o_k1_paper,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),Brute Force -Web,0.7,0.56,0.7398
+cse18o_k1_paper,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),Brute Force -XSS,0.7,0.56,0.7398
+cse18o_k1_paper,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),DDOS attack-HOIC,1.0,0.56,0.7398
+cse18o_k1_paper,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),DDOS attack-LOIC-UDP,1.0,0.56,0.7398
+cse18o_k1_paper,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),DDoS attacks-LOIC-HTTP,1.0,0.56,0.7398
+cse18o_k1_paper,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),DoS attacks-GoldenEye,1.0,0.56,0.7398
+cse18o_k1_paper,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),DoS attacks-Hulk,0.95,0.56,0.7398
+cse18o_k1_paper,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),DoS attacks-SlowHTTPTest,1.0,0.56,0.7398
+cse18o_k1_paper,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),DoS attacks-Slowloris,1.0,0.56,0.7398
+cse18o_k1_paper,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),FTP-BruteForce,0.0714,0.56,0.7398
+cse18o_k1_paper,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),Infilteration,0.2143,0.56,0.7398
+cse18o_k1_paper,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),SSH-Bruteforce,1.0,0.56,0.7398
+cse18o_k1_paper,CSE-CIC-IDS2018 (bản gốc),dự phòng (fallback),BENIGN,0.5728,0.682,0.8219
+cse18o_k1_paper,CSE-CIC-IDS2018 (bản gốc),dự phòng (fallback),Bot,0.9412,0.682,0.8219
+cse18o_k1_paper,CSE-CIC-IDS2018 (bản gốc),dự phòng (fallback),Brute Force -Web,0.7,0.682,0.8219
+cse18o_k1_paper,CSE-CIC-IDS2018 (bản gốc),dự phòng (fallback),Brute Force -XSS,0.7,0.682,0.8219
+cse18o_k1_paper,CSE-CIC-IDS2018 (bản gốc),dự phòng (fallback),DDOS attack-HOIC,1.0,0.682,0.8219
+cse18o_k1_paper,CSE-CIC-IDS2018 (bản gốc),dự phòng (fallback),DDOS attack-LOIC-UDP,1.0,0.682,0.8219
+cse18o_k1_paper,CSE-CIC-IDS2018 (bản gốc),dự phòng (fallback),DDoS attacks-LOIC-HTTP,1.0,0.682,0.8219
+cse18o_k1_paper,CSE-CIC-IDS2018 (bản gốc),dự phòng (fallback),DoS attacks-GoldenEye,1.0,0.682,0.8219
+cse18o_k1_paper,CSE-CIC-IDS2018 (bản gốc),dự phòng (fallback),DoS attacks-Hulk,0.95,0.682,0.8219
+cse18o_k1_paper,CSE-CIC-IDS2018 (bản gốc),dự phòng (fallback),DoS attacks-SlowHTTPTest,1.0,0.682,0.8219
+cse18o_k1_paper,CSE-CIC-IDS2018 (bản gốc),dự phòng (fallback),DoS attacks-Slowloris,1.0,0.682,0.8219
+cse18o_k1_paper,CSE-CIC-IDS2018 (bản gốc),dự phòng (fallback),FTP-BruteForce,0.0714,0.682,0.8219
+cse18o_k1_paper,CSE-CIC-IDS2018 (bản gốc),dự phòng (fallback),Infilteration,0.5714,0.682,0.8219
+cse18o_k1_paper,CSE-CIC-IDS2018 (bản gốc),dự phòng (fallback),SSH-Bruteforce,1.0,0.682,0.8219
+cse18o_k1_u0_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),BENIGN,0.5663,0.68,0.8257
+cse18o_k1_u0_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),Bot,1.0,0.68,0.8257
+cse18o_k1_u0_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),Brute Force -Web,0.7,0.68,0.8257
+cse18o_k1_u0_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),Brute Force -XSS,0.7,0.68,0.8257
+cse18o_k1_u0_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),DDOS attack-HOIC,1.0,0.68,0.8257
+cse18o_k1_u0_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),DDOS attack-LOIC-UDP,1.0,0.68,0.8257
+cse18o_k1_u0_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),DDoS attacks-LOIC-HTTP,1.0,0.68,0.8257
+cse18o_k1_u0_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),DoS attacks-GoldenEye,1.0,0.68,0.8257
+cse18o_k1_u0_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),DoS attacks-Hulk,0.95,0.68,0.8257
+cse18o_k1_u0_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),DoS attacks-SlowHTTPTest,1.0,0.68,0.8257
+cse18o_k1_u0_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),DoS attacks-Slowloris,1.0,0.68,0.8257
+cse18o_k1_u0_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),FTP-BruteForce,0.0714,0.68,0.8257
+cse18o_k1_u0_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),Infilteration,0.5714,0.68,0.8257
+cse18o_k1_u0_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),SSH-Bruteforce,1.0,0.68,0.8257
+cse18o_k1_u2_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),BENIGN,0.7314,0.778,0.8272
+cse18o_k1_u2_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),Bot,1.0,0.778,0.8272
+cse18o_k1_u2_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),Brute Force -Web,0.7,0.778,0.8272
+cse18o_k1_u2_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),Brute Force -XSS,0.7,0.778,0.8272
+cse18o_k1_u2_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),DDOS attack-HOIC,1.0,0.778,0.8272
+cse18o_k1_u2_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),DDOS attack-LOIC-UDP,1.0,0.778,0.8272
+cse18o_k1_u2_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),DDoS attacks-LOIC-HTTP,1.0,0.778,0.8272
+cse18o_k1_u2_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),DoS attacks-GoldenEye,1.0,0.778,0.8272
+cse18o_k1_u2_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),DoS attacks-Hulk,0.95,0.778,0.8272
+cse18o_k1_u2_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),DoS attacks-SlowHTTPTest,1.0,0.778,0.8272
+cse18o_k1_u2_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),DoS attacks-Slowloris,1.0,0.778,0.8272
+cse18o_k1_u2_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),FTP-BruteForce,0.0714,0.778,0.8272
+cse18o_k1_u2_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),Infilteration,0.4286,0.778,0.8272
+cse18o_k1_u2_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),SSH-Bruteforce,1.0,0.778,0.8272
+cse18o_k5_align_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),BENIGN,0.4887,0.64,0.8345
+cse18o_k5_align_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),Bot,1.0,0.64,0.8345
+cse18o_k5_align_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),Brute Force -Web,0.6,0.64,0.8345
+cse18o_k5_align_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),Brute Force -XSS,0.8,0.64,0.8345
+cse18o_k5_align_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),DDOS attack-HOIC,1.0,0.64,0.8345
+cse18o_k5_align_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),DDOS attack-LOIC-UDP,0.9,0.64,0.8345
+cse18o_k5_align_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),DDoS attacks-LOIC-HTTP,1.0,0.64,0.8345
+cse18o_k5_align_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),DoS attacks-GoldenEye,1.0,0.64,0.8345
+cse18o_k5_align_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),DoS attacks-Hulk,1.0,0.64,0.8345
+cse18o_k5_align_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),DoS attacks-SlowHTTPTest,0.9231,0.64,0.8345
+cse18o_k5_align_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),DoS attacks-Slowloris,0.9,0.64,0.8345
+cse18o_k5_align_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),FTP-BruteForce,0.6429,0.64,0.8345
+cse18o_k5_align_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),Infilteration,0.4286,0.64,0.8345
+cse18o_k5_align_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),SSH-Bruteforce,1.0,0.64,0.8345
+cse18o_k5_alignkb1000_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),BENIGN,0.6764,0.752,0.8463
+cse18o_k5_alignkb1000_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),Bot,1.0,0.752,0.8463
+cse18o_k5_alignkb1000_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),Brute Force -Web,0.9,0.752,0.8463
+cse18o_k5_alignkb1000_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),Brute Force -XSS,0.7,0.752,0.8463
+cse18o_k5_alignkb1000_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),DDOS attack-HOIC,1.0,0.752,0.8463
+cse18o_k5_alignkb1000_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),DDOS attack-LOIC-UDP,1.0,0.752,0.8463
+cse18o_k5_alignkb1000_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),DDoS attacks-LOIC-HTTP,1.0,0.752,0.8463
+cse18o_k5_alignkb1000_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),DoS attacks-GoldenEye,1.0,0.752,0.8463
+cse18o_k5_alignkb1000_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),DoS attacks-Hulk,1.0,0.752,0.8463
+cse18o_k5_alignkb1000_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),DoS attacks-SlowHTTPTest,1.0,0.752,0.8463
+cse18o_k5_alignkb1000_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),DoS attacks-Slowloris,1.0,0.752,0.8463
+cse18o_k5_alignkb1000_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),FTP-BruteForce,0.0714,0.752,0.8463
+cse18o_k5_alignkb1000_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),Infilteration,0.5,0.752,0.8463
+cse18o_k5_alignkb1000_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),SSH-Bruteforce,1.0,0.752,0.8463
+cse18o_k5_alignnorm_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),BENIGN,0.4887,0.64,0.8425
+cse18o_k5_alignnorm_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),Bot,1.0,0.64,0.8425
+cse18o_k5_alignnorm_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),Brute Force -Web,0.6,0.64,0.8425
+cse18o_k5_alignnorm_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),Brute Force -XSS,0.8,0.64,0.8425
+cse18o_k5_alignnorm_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),DDOS attack-HOIC,1.0,0.64,0.8425
+cse18o_k5_alignnorm_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),DDOS attack-LOIC-UDP,0.9,0.64,0.8425
+cse18o_k5_alignnorm_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),DDoS attacks-LOIC-HTTP,0.8696,0.64,0.8425
+cse18o_k5_alignnorm_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),DoS attacks-GoldenEye,1.0,0.64,0.8425
+cse18o_k5_alignnorm_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),DoS attacks-Hulk,1.0,0.64,0.8425
+cse18o_k5_alignnorm_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),DoS attacks-SlowHTTPTest,0.9231,0.64,0.8425
+cse18o_k5_alignnorm_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),DoS attacks-Slowloris,1.0,0.64,0.8425
+cse18o_k5_alignnorm_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),FTP-BruteForce,0.6429,0.64,0.8425
+cse18o_k5_alignnorm_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),Infilteration,0.5714,0.64,0.8425
+cse18o_k5_alignnorm_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),SSH-Bruteforce,1.0,0.64,0.8425
+cse18o_k5_base_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),BENIGN,0.6181,0.726,0.8647
+cse18o_k5_base_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),Bot,1.0,0.726,0.8647
+cse18o_k5_base_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),Brute Force -Web,0.7,0.726,0.8647
+cse18o_k5_base_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),Brute Force -XSS,0.8,0.726,0.8647
+cse18o_k5_base_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),DDOS attack-HOIC,1.0,0.726,0.8647
+cse18o_k5_base_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),DDOS attack-LOIC-UDP,1.0,0.726,0.8647
+cse18o_k5_base_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),DDoS attacks-LOIC-HTTP,1.0,0.726,0.8647
+cse18o_k5_base_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),DoS attacks-GoldenEye,1.0,0.726,0.8647
+cse18o_k5_base_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),DoS attacks-Hulk,0.95,0.726,0.8647
+cse18o_k5_base_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),DoS attacks-SlowHTTPTest,0.9231,0.726,0.8647
+cse18o_k5_base_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),DoS attacks-Slowloris,0.9,0.726,0.8647
+cse18o_k5_base_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),FTP-BruteForce,0.6429,0.726,0.8647
+cse18o_k5_base_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),Infilteration,0.5714,0.726,0.8647
+cse18o_k5_base_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),SSH-Bruteforce,1.0,0.726,0.8647
+cse18o_k5_kb1000,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),BENIGN,0.5502,0.668,0.8214
+cse18o_k5_kb1000,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),Bot,1.0,0.668,0.8214
+cse18o_k5_kb1000,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),Brute Force -Web,0.8,0.668,0.8214
+cse18o_k5_kb1000,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),Brute Force -XSS,0.7,0.668,0.8214
+cse18o_k5_kb1000,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),DDOS attack-HOIC,1.0,0.668,0.8214
+cse18o_k5_kb1000,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),DDOS attack-LOIC-UDP,1.0,0.668,0.8214
+cse18o_k5_kb1000,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),DDoS attacks-LOIC-HTTP,1.0,0.668,0.8214
+cse18o_k5_kb1000,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),DoS attacks-GoldenEye,1.0,0.668,0.8214
+cse18o_k5_kb1000,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),DoS attacks-Hulk,0.95,0.668,0.8214
+cse18o_k5_kb1000,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),DoS attacks-SlowHTTPTest,1.0,0.668,0.8214
+cse18o_k5_kb1000,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),DoS attacks-Slowloris,1.0,0.668,0.8214
+cse18o_k5_kb1000,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),FTP-BruteForce,0.0714,0.668,0.8214
+cse18o_k5_kb1000,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),Infilteration,0.4286,0.668,0.8214
+cse18o_k5_kb1000,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),SSH-Bruteforce,1.0,0.668,0.8214
+cse18o_k5_kb1000,CSE-CIC-IDS2018 (bản gốc),dự phòng (fallback),BENIGN,0.6602,0.738,0.8344
+cse18o_k5_kb1000,CSE-CIC-IDS2018 (bản gốc),dự phòng (fallback),Bot,1.0,0.738,0.8344
+cse18o_k5_kb1000,CSE-CIC-IDS2018 (bản gốc),dự phòng (fallback),Brute Force -Web,0.8,0.738,0.8344
+cse18o_k5_kb1000,CSE-CIC-IDS2018 (bản gốc),dự phòng (fallback),Brute Force -XSS,0.7,0.738,0.8344
+cse18o_k5_kb1000,CSE-CIC-IDS2018 (bản gốc),dự phòng (fallback),DDOS attack-HOIC,1.0,0.738,0.8344
+cse18o_k5_kb1000,CSE-CIC-IDS2018 (bản gốc),dự phòng (fallback),DDOS attack-LOIC-UDP,1.0,0.738,0.8344
+cse18o_k5_kb1000,CSE-CIC-IDS2018 (bản gốc),dự phòng (fallback),DDoS attacks-LOIC-HTTP,1.0,0.738,0.8344
+cse18o_k5_kb1000,CSE-CIC-IDS2018 (bản gốc),dự phòng (fallback),DoS attacks-GoldenEye,1.0,0.738,0.8344
+cse18o_k5_kb1000,CSE-CIC-IDS2018 (bản gốc),dự phòng (fallback),DoS attacks-Hulk,0.95,0.738,0.8344
+cse18o_k5_kb1000,CSE-CIC-IDS2018 (bản gốc),dự phòng (fallback),DoS attacks-SlowHTTPTest,1.0,0.738,0.8344
+cse18o_k5_kb1000,CSE-CIC-IDS2018 (bản gốc),dự phòng (fallback),DoS attacks-Slowloris,1.0,0.738,0.8344
+cse18o_k5_kb1000,CSE-CIC-IDS2018 (bản gốc),dự phòng (fallback),FTP-BruteForce,0.0714,0.738,0.8344
+cse18o_k5_kb1000,CSE-CIC-IDS2018 (bản gốc),dự phòng (fallback),Infilteration,0.5,0.738,0.8344
+cse18o_k5_kb1000,CSE-CIC-IDS2018 (bản gốc),dự phòng (fallback),SSH-Bruteforce,1.0,0.738,0.8344
+cse18o_k5_kb1000_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),BENIGN,0.6731,0.748,0.8425
+cse18o_k5_kb1000_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),Bot,1.0,0.748,0.8425
+cse18o_k5_kb1000_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),Brute Force -Web,0.9,0.748,0.8425
+cse18o_k5_kb1000_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),Brute Force -XSS,0.7,0.748,0.8425
+cse18o_k5_kb1000_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),DDOS attack-HOIC,1.0,0.748,0.8425
+cse18o_k5_kb1000_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),DDOS attack-LOIC-UDP,1.0,0.748,0.8425
+cse18o_k5_kb1000_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),DDoS attacks-LOIC-HTTP,1.0,0.748,0.8425
+cse18o_k5_kb1000_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),DoS attacks-GoldenEye,1.0,0.748,0.8425
+cse18o_k5_kb1000_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),DoS attacks-Hulk,0.95,0.748,0.8425
+cse18o_k5_kb1000_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),DoS attacks-SlowHTTPTest,1.0,0.748,0.8425
+cse18o_k5_kb1000_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),DoS attacks-Slowloris,1.0,0.748,0.8425
+cse18o_k5_kb1000_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),FTP-BruteForce,0.0714,0.748,0.8425
+cse18o_k5_kb1000_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),Infilteration,0.5,0.748,0.8425
+cse18o_k5_kb1000_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),SSH-Bruteforce,1.0,0.748,0.8425
+cse18o_k5_kb500_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),BENIGN,0.6084,0.706,0.8327
+cse18o_k5_kb500_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),Bot,1.0,0.706,0.8327
+cse18o_k5_kb500_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),Brute Force -Web,0.9,0.706,0.8327
+cse18o_k5_kb500_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),Brute Force -XSS,0.7,0.706,0.8327
+cse18o_k5_kb500_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),DDOS attack-HOIC,1.0,0.706,0.8327
+cse18o_k5_kb500_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),DDOS attack-LOIC-UDP,1.0,0.706,0.8327
+cse18o_k5_kb500_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),DDoS attacks-LOIC-HTTP,1.0,0.706,0.8327
+cse18o_k5_kb500_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),DoS attacks-GoldenEye,1.0,0.706,0.8327
+cse18o_k5_kb500_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),DoS attacks-Hulk,0.95,0.706,0.8327
+cse18o_k5_kb500_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),DoS attacks-SlowHTTPTest,1.0,0.706,0.8327
+cse18o_k5_kb500_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),DoS attacks-Slowloris,1.0,0.706,0.8327
+cse18o_k5_kb500_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),FTP-BruteForce,0.0714,0.706,0.8327
+cse18o_k5_kb500_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),Infilteration,0.4286,0.706,0.8327
+cse18o_k5_kb500_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),SSH-Bruteforce,1.0,0.706,0.8327
+cse18o_k5_norm_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),BENIGN,0.5955,0.702,0.842
+cse18o_k5_norm_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),Bot,1.0,0.702,0.842
+cse18o_k5_norm_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),Brute Force -Web,0.6,0.702,0.842
+cse18o_k5_norm_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),Brute Force -XSS,0.8,0.702,0.842
+cse18o_k5_norm_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),DDOS attack-HOIC,1.0,0.702,0.842
+cse18o_k5_norm_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),DDOS attack-LOIC-UDP,1.0,0.702,0.842
+cse18o_k5_norm_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),DDoS attacks-LOIC-HTTP,0.8696,0.702,0.842
+cse18o_k5_norm_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),DoS attacks-GoldenEye,1.0,0.702,0.842
+cse18o_k5_norm_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),DoS attacks-Hulk,1.0,0.702,0.842
+cse18o_k5_norm_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),DoS attacks-SlowHTTPTest,0.9231,0.702,0.842
+cse18o_k5_norm_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),DoS attacks-Slowloris,1.0,0.702,0.842
+cse18o_k5_norm_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),FTP-BruteForce,0.6429,0.702,0.842
+cse18o_k5_norm_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),Infilteration,0.3571,0.702,0.842
+cse18o_k5_norm_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),SSH-Bruteforce,1.0,0.702,0.842
+cse18o_k5_paper,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),BENIGN,0.4207,0.598,0.8362
+cse18o_k5_paper,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),Bot,0.9412,0.598,0.8362
+cse18o_k5_paper,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),Brute Force -Web,0.6,0.598,0.8362
+cse18o_k5_paper,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),Brute Force -XSS,0.8,0.598,0.8362
+cse18o_k5_paper,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),DDOS attack-HOIC,1.0,0.598,0.8362
+cse18o_k5_paper,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),DDOS attack-LOIC-UDP,1.0,0.598,0.8362
+cse18o_k5_paper,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),DDoS attacks-LOIC-HTTP,1.0,0.598,0.8362
+cse18o_k5_paper,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),DoS attacks-GoldenEye,1.0,0.598,0.8362
+cse18o_k5_paper,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),DoS attacks-Hulk,0.95,0.598,0.8362
+cse18o_k5_paper,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),DoS attacks-SlowHTTPTest,0.9231,0.598,0.8362
+cse18o_k5_paper,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),DoS attacks-Slowloris,1.0,0.598,0.8362
+cse18o_k5_paper,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),FTP-BruteForce,0.6429,0.598,0.8362
+cse18o_k5_paper,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),Infilteration,0.4286,0.598,0.8362
+cse18o_k5_paper,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),SSH-Bruteforce,1.0,0.598,0.8362
+cse18o_k5_paper,CSE-CIC-IDS2018 (bản gốc),dự phòng (fallback),BENIGN,0.5372,0.676,0.8589
+cse18o_k5_paper,CSE-CIC-IDS2018 (bản gốc),dự phòng (fallback),Bot,1.0,0.676,0.8589
+cse18o_k5_paper,CSE-CIC-IDS2018 (bản gốc),dự phòng (fallback),Brute Force -Web,0.6,0.676,0.8589
+cse18o_k5_paper,CSE-CIC-IDS2018 (bản gốc),dự phòng (fallback),Brute Force -XSS,0.8,0.676,0.8589
+cse18o_k5_paper,CSE-CIC-IDS2018 (bản gốc),dự phòng (fallback),DDOS attack-HOIC,1.0,0.676,0.8589
+cse18o_k5_paper,CSE-CIC-IDS2018 (bản gốc),dự phòng (fallback),DDOS attack-LOIC-UDP,1.0,0.676,0.8589
+cse18o_k5_paper,CSE-CIC-IDS2018 (bản gốc),dự phòng (fallback),DDoS attacks-LOIC-HTTP,1.0,0.676,0.8589
+cse18o_k5_paper,CSE-CIC-IDS2018 (bản gốc),dự phòng (fallback),DoS attacks-GoldenEye,1.0,0.676,0.8589
+cse18o_k5_paper,CSE-CIC-IDS2018 (bản gốc),dự phòng (fallback),DoS attacks-Hulk,0.95,0.676,0.8589
+cse18o_k5_paper,CSE-CIC-IDS2018 (bản gốc),dự phòng (fallback),DoS attacks-SlowHTTPTest,0.9231,0.676,0.8589
+cse18o_k5_paper,CSE-CIC-IDS2018 (bản gốc),dự phòng (fallback),DoS attacks-Slowloris,1.0,0.676,0.8589
+cse18o_k5_paper,CSE-CIC-IDS2018 (bản gốc),dự phòng (fallback),FTP-BruteForce,0.6429,0.676,0.8589
+cse18o_k5_paper,CSE-CIC-IDS2018 (bản gốc),dự phòng (fallback),Infilteration,0.5714,0.676,0.8589
+cse18o_k5_paper,CSE-CIC-IDS2018 (bản gốc),dự phòng (fallback),SSH-Bruteforce,1.0,0.676,0.8589
+cse18o_k5_raw_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),BENIGN,0.5761,0.696,0.8559
+cse18o_k5_raw_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),Bot,1.0,0.696,0.8559
+cse18o_k5_raw_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),Brute Force -Web,0.6,0.696,0.8559
+cse18o_k5_raw_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),Brute Force -XSS,0.8,0.696,0.8559
+cse18o_k5_raw_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),DDOS attack-HOIC,1.0,0.696,0.8559
+cse18o_k5_raw_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),DDOS attack-LOIC-UDP,1.0,0.696,0.8559
+cse18o_k5_raw_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),DDoS attacks-LOIC-HTTP,0.8696,0.696,0.8559
+cse18o_k5_raw_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),DoS attacks-GoldenEye,1.0,0.696,0.8559
+cse18o_k5_raw_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),DoS attacks-Hulk,1.0,0.696,0.8559
+cse18o_k5_raw_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),DoS attacks-SlowHTTPTest,0.9231,0.696,0.8559
+cse18o_k5_raw_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),DoS attacks-Slowloris,1.0,0.696,0.8559
+cse18o_k5_raw_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),FTP-BruteForce,0.6429,0.696,0.8559
+cse18o_k5_raw_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),Infilteration,0.5714,0.696,0.8559
+cse18o_k5_raw_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),SSH-Bruteforce,1.0,0.696,0.8559
+cse18o_k5_u0_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),BENIGN,0.6278,0.728,0.8552
+cse18o_k5_u0_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),Bot,1.0,0.728,0.8552
+cse18o_k5_u0_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),Brute Force -Web,0.7,0.728,0.8552
+cse18o_k5_u0_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),Brute Force -XSS,0.8,0.728,0.8552
+cse18o_k5_u0_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),DDOS attack-HOIC,1.0,0.728,0.8552
+cse18o_k5_u0_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),DDOS attack-LOIC-UDP,1.0,0.728,0.8552
+cse18o_k5_u0_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),DDoS attacks-LOIC-HTTP,1.0,0.728,0.8552
+cse18o_k5_u0_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),DoS attacks-GoldenEye,1.0,0.728,0.8552
+cse18o_k5_u0_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),DoS attacks-Hulk,0.95,0.728,0.8552
+cse18o_k5_u0_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),DoS attacks-SlowHTTPTest,0.9231,0.728,0.8552
+cse18o_k5_u0_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),DoS attacks-Slowloris,0.9,0.728,0.8552
+cse18o_k5_u0_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),FTP-BruteForce,0.6429,0.728,0.8552
+cse18o_k5_u0_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),Infilteration,0.4286,0.728,0.8552
+cse18o_k5_u0_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),SSH-Bruteforce,1.0,0.728,0.8552
+cse18o_k5_u2,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),BENIGN,0.6117,0.706,0.8245
+cse18o_k5_u2,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),Bot,0.9412,0.706,0.8245
+cse18o_k5_u2,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),Brute Force -Web,0.6,0.706,0.8245
+cse18o_k5_u2,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),Brute Force -XSS,0.8,0.706,0.8245
+cse18o_k5_u2,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),DDOS attack-HOIC,0.96,0.706,0.8245
+cse18o_k5_u2,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),DDOS attack-LOIC-UDP,0.9,0.706,0.8245
+cse18o_k5_u2,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),DDoS attacks-LOIC-HTTP,1.0,0.706,0.8245
+cse18o_k5_u2,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),DoS attacks-GoldenEye,1.0,0.706,0.8245
+cse18o_k5_u2,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),DoS attacks-Hulk,0.95,0.706,0.8245
+cse18o_k5_u2,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),DoS attacks-SlowHTTPTest,0.9231,0.706,0.8245
+cse18o_k5_u2,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),DoS attacks-Slowloris,1.0,0.706,0.8245
+cse18o_k5_u2,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),FTP-BruteForce,0.6429,0.706,0.8245
+cse18o_k5_u2,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),Infilteration,0.2143,0.706,0.8245
+cse18o_k5_u2,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),SSH-Bruteforce,1.0,0.706,0.8245
+cse18o_k5_u2,CSE-CIC-IDS2018 (bản gốc),dự phòng (fallback),BENIGN,0.754,0.802,0.854
+cse18o_k5_u2,CSE-CIC-IDS2018 (bản gốc),dự phòng (fallback),Bot,1.0,0.802,0.854
+cse18o_k5_u2,CSE-CIC-IDS2018 (bản gốc),dự phòng (fallback),Brute Force -Web,0.6,0.802,0.854
+cse18o_k5_u2,CSE-CIC-IDS2018 (bản gốc),dự phòng (fallback),Brute Force -XSS,0.8,0.802,0.854
+cse18o_k5_u2,CSE-CIC-IDS2018 (bản gốc),dự phòng (fallback),DDOS attack-HOIC,1.0,0.802,0.854
+cse18o_k5_u2,CSE-CIC-IDS2018 (bản gốc),dự phòng (fallback),DDOS attack-LOIC-UDP,1.0,0.802,0.854
+cse18o_k5_u2,CSE-CIC-IDS2018 (bản gốc),dự phòng (fallback),DDoS attacks-LOIC-HTTP,1.0,0.802,0.854
+cse18o_k5_u2,CSE-CIC-IDS2018 (bản gốc),dự phòng (fallback),DoS attacks-GoldenEye,1.0,0.802,0.854
+cse18o_k5_u2,CSE-CIC-IDS2018 (bản gốc),dự phòng (fallback),DoS attacks-Hulk,0.95,0.802,0.854
+cse18o_k5_u2,CSE-CIC-IDS2018 (bản gốc),dự phòng (fallback),DoS attacks-SlowHTTPTest,0.9231,0.802,0.854
+cse18o_k5_u2,CSE-CIC-IDS2018 (bản gốc),dự phòng (fallback),DoS attacks-Slowloris,1.0,0.802,0.854
+cse18o_k5_u2,CSE-CIC-IDS2018 (bản gốc),dự phòng (fallback),FTP-BruteForce,0.6429,0.802,0.854
+cse18o_k5_u2,CSE-CIC-IDS2018 (bản gốc),dự phòng (fallback),Infilteration,0.2857,0.802,0.854
+cse18o_k5_u2,CSE-CIC-IDS2018 (bản gốc),dự phòng (fallback),SSH-Bruteforce,1.0,0.802,0.854
+cse18o_k5_u2_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),BENIGN,0.8155,0.842,0.8635
+cse18o_k5_u2_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),Bot,1.0,0.842,0.8635
+cse18o_k5_u2_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),Brute Force -Web,0.7,0.842,0.8635
+cse18o_k5_u2_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),Brute Force -XSS,0.8,0.842,0.8635
+cse18o_k5_u2_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),DDOS attack-HOIC,1.0,0.842,0.8635
+cse18o_k5_u2_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),DDOS attack-LOIC-UDP,1.0,0.842,0.8635
+cse18o_k5_u2_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),DDoS attacks-LOIC-HTTP,1.0,0.842,0.8635
+cse18o_k5_u2_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),DoS attacks-GoldenEye,1.0,0.842,0.8635
+cse18o_k5_u2_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),DoS attacks-Hulk,0.95,0.842,0.8635
+cse18o_k5_u2_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),DoS attacks-SlowHTTPTest,0.9231,0.842,0.8635
+cse18o_k5_u2_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),DoS attacks-Slowloris,0.9,0.842,0.8635
+cse18o_k5_u2_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),FTP-BruteForce,0.6429,0.842,0.8635
+cse18o_k5_u2_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),Infilteration,0.3571,0.842,0.8635
+cse18o_k5_u2_knn,CSE-CIC-IDS2018 (bản gốc),nghiêm ngặt (strict),SSH-Bruteforce,1.0,0.842,0.8635

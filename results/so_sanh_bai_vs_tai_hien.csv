@@ -1,0 +1,53 @@
+﻿Bảng/Hình trong bài,Bộ dữ liệu,Phương pháp / thiết lập,Chỉ số,Giá trị trong bài,Giá trị tái hiện,Giá trị tái hiện nếu gán nhãn dự phòng,Chênh lệch (tái hiện − bài),Mức khớp,Số luồng đánh giá,Ghi chú
+Bảng 7,CIC-IDS2017,RLFE-IDS 1-shot,Accuracy,98.56%,77.82%,99.55%,-20.74 điểm %,Lệch lớn (>15 điểm %),5.312 luồng,"prompt Bảng 2, KB động; 21.82% câu trả lời không có nhãn hợp lệ (tính là sai); 2.000 luồng đầu: 75.90% (fallback 99.55%)"
+Bảng 8,CIC-IDS2017,RLFE-IDS 1-shot,Recall (detection recall),99.79%,99.41%,,-0.38 điểm %,Khớp (≤2 điểm %),5.312 luồng,macro recall 77.67%; benign FPR 26.98%
+Bảng 7,CIC-IDS2017,RLFE-IDS 3-shot,Accuracy,98.45%,98.85%,99.55%,+0.40 điểm %,Khớp (≤2 điểm %),2.000 luồng,"prompt Bảng 2, KB động; 0.70% câu trả lời không có nhãn hợp lệ (tính là sai)"
+Bảng 8,CIC-IDS2017,RLFE-IDS 3-shot,Recall (detection recall),99.68%,100.00%,,+0.32 điểm %,Khớp (≤2 điểm %),2.000 luồng,macro recall 85.20%; benign FPR 0.68%
+Bảng 7,CIC-IDS2017,RLFE-IDS 5-shot,Accuracy,98.02%,97.00%,99.70%,-1.02 điểm %,Khớp (≤2 điểm %),2.000 luồng,"prompt Bảng 2, KB động; 2.70% câu trả lời không có nhãn hợp lệ (tính là sai)"
+Bảng 8,CIC-IDS2017,RLFE-IDS 5-shot,Recall (detection recall),99.23%,100.00%,,+0.77 điểm %,Khớp (≤2 điểm %),2.000 luồng,macro recall 90.58%; benign FPR 3.65%
+Bảng 7,CSE-CIC-IDS2018,RLFE-IDS 1-shot,Accuracy,93.68%,62.45%,95.02%,-31.23 điểm %,Lệch lớn (>15 điểm %),10.000 luồng,"prompt Bảng 2, KB động; 32.58% câu trả lời không có nhãn hợp lệ (tính là sai); 2.000 luồng đầu: 55.45% (fallback 96.25%)"
+Bảng 8,CSE-CIC-IDS2018,RLFE-IDS 1-shot,Recall (detection recall),98.46%,100.00%,,+1.54 điểm %,Khớp (≤2 điểm %),10.000 luồng,macro recall 94.83%; benign FPR 39.55%
+Bảng 7,CSE-CIC-IDS2018,RLFE-IDS 3-shot,Accuracy,93.25%,88.83%,88.88%,-4.42 điểm %,Gần (≤5 điểm %),10.000 luồng,"prompt Bảng 2, KB động; 0.10% câu trả lời không có nhãn hợp lệ (tính là sai); 2.000 luồng đầu: 88.80% (fallback 88.85%)"
+Bảng 8,CSE-CIC-IDS2018,RLFE-IDS 3-shot,Recall (detection recall),98.56%,100.00%,,+1.44 điểm %,Khớp (≤2 điểm %),10.000 luồng,macro recall 97.54%; benign FPR 11.78%
+Bảng 7,CSE-CIC-IDS2018,RLFE-IDS 5-shot,Accuracy,92.42%,68.86%,69.41%,-23.56 điểm %,Lệch lớn (>15 điểm %),10.000 luồng,"prompt Bảng 2, KB động; 0.60% câu trả lời không có nhãn hợp lệ (tính là sai); 2.000 luồng đầu: 69.10% (fallback 69.70%)"
+Bảng 8,CSE-CIC-IDS2018,RLFE-IDS 5-shot,Recall (detection recall),98.12%,100.00%,,+1.88 điểm %,Khớp (≤2 điểm %),10.000 luồng,macro recall 94.66%; benign FPR 32.80%
+Bảng 7,CICIoT2023,RLFE-IDS 1-shot,Accuracy,98.59%,67.14%,67.35%,-31.45 điểm %,Lệch lớn (>15 điểm %),10.000 luồng,"prompt Bảng 2, KB động; 0.40% câu trả lời không có nhãn hợp lệ (tính là sai); 2.000 luồng đầu: 67.40% (fallback 67.65%)"
+Bảng 8,CICIoT2023,RLFE-IDS 1-shot,Recall (detection recall),99.33%,99.93%,,+0.60 điểm %,Khớp (≤2 điểm %),10.000 luồng,macro recall 52.43%; benign FPR 78.30%
+Bảng 7,CICIoT2023,RLFE-IDS 3-shot,Accuracy,98.69%,63.62%,63.65%,-35.07 điểm %,Lệch lớn (>15 điểm %),10.000 luồng,"prompt Bảng 2, KB động; 0.16% câu trả lời không có nhãn hợp lệ (tính là sai); 2.000 luồng đầu: 63.35% (fallback 63.35%)"
+Bảng 8,CICIoT2023,RLFE-IDS 3-shot,Recall (detection recall),99.37%,99.97%,,+0.60 điểm %,Khớp (≤2 điểm %),10.000 luồng,macro recall 46.15%; benign FPR 94.04%
+Bảng 7,CICIoT2023,RLFE-IDS 5-shot,Accuracy,98.81%,61.81%,61.89%,-37.00 điểm %,Lệch lớn (>15 điểm %),10.000 luồng,"prompt Bảng 2, KB động; 0.16% câu trả lời không có nhãn hợp lệ (tính là sai); 2.000 luồng đầu: 61.55% (fallback 61.75%)"
+Bảng 8,CICIoT2023,RLFE-IDS 5-shot,Recall (detection recall),99.11%,99.99%,,+0.88 điểm %,Khớp (≤2 điểm %),10.000 luồng,macro recall 48.45%; benign FPR 94.89%
+Bảng 7,CIC-DDoS2019,RLFE-IDS 1/3/5-shot,Accuracy,99.00%,chưa chạy,,,Không so được,chưa có dữ liệu,dữ liệu chưa có trên máy chạy
+Bổ sung (không có trong bài),CIC-IDS2017,"RLFE-IDS 1-shot, prompt strict",Accuracy,98.56%,49.80%,99.45%,-48.76 điểm %,Lệch lớn (>15 điểm %),2.000 luồng,thêm 'Answer with one label from the samples only.'; không nhãn 49.65%
+Bổ sung (không có trong bài),CIC-IDS2017,"RLFE-IDS 3-shot, prompt strict",Accuracy,98.45%,97.60%,99.80%,-0.85 điểm %,Khớp (≤2 điểm %),2.000 luồng,thêm 'Answer with one label from the samples only.'; không nhãn 2.20%
+Bổ sung (không có trong bài),CIC-IDS2017,"RLFE-IDS 5-shot, prompt strict",Accuracy,98.02%,69.85%,99.65%,-28.17 điểm %,Lệch lớn (>15 điểm %),2.000 luồng,thêm 'Answer with one label from the samples only.'; không nhãn 29.80%
+Bảng 4,CIC-IDS2017,"Khoảng cách Euclid, 5-shot",Accuracy,98.02%,97.00%,99.70%,-1.02 điểm %,Khớp (≤2 điểm %),2.000 luồng,detection recall 100.00% (bài 99.23%)
+Bảng 4,CIC-IDS2017,"Khoảng cách Mahalanobis (Σ Ledoit-Wolf trên KB ban đầu), 5-shot",Accuracy,93.32%,85.10%,87.55%,-8.22 điểm %,Lệch vừa (≤15 điểm %),2.000 luồng,detection recall 96.87% (bài 87.13%)
+Bảng 5,CIC-IDS2017,"LLM-IDS (LoRA, 100k luồng train)",Accuracy,99.36%,99.66%,,+0.30 điểm %,Khớp (≤2 điểm %),test 10.000 luồng,train 100631 luồng (bài: toàn bộ 80%)
+Bảng 5,CIC-IDS2017,"LLM-IDS (LoRA, 100k luồng train)",F1-score (weighted),99.60%,99.66%,,+0.06 điểm %,Khớp (≤2 điểm %),test 10.000 luồng,macro F1 85.13%
+Bảng 5,CIC-IDS2017,"LLM-IDS (LoRA, 10k luồng train)",Accuracy,99.36%,98.68%,,-0.68 điểm %,Khớp (≤2 điểm %),test 10.000 luồng,train 10652 luồng (bài: toàn bộ 80%)
+Bảng 5,CIC-IDS2017,"LLM-IDS (LoRA, 10k luồng train)",F1-score (weighted),99.60%,98.70%,,-0.90 điểm %,Khớp (≤2 điểm %),test 10.000 luồng,macro F1 71.53%
+Bảng 5,CIC-IDS2017,SVM,Accuracy,98.18%,99.49%,,+1.31 điểm %,Khớp (≤2 điểm %),toàn bộ test (565.576 luồng),weighted F1 99.42%; 1 seed
+Bảng 5,CIC-IDS2017,RF,Accuracy,96.76%,99.86%,,+3.10 điểm %,Gần (≤5 điểm %),toàn bộ test (565.576 luồng),weighted F1 99.86%; 1 seed
+Bảng 5,CIC-IDS2017,DST-IDS*,Accuracy,99.38%,99.79%,,+0.41 điểm %,Khớp (≤2 điểm %),toàn bộ test (565.576 luồng),* tự cài lại theo mô tả (không có code công khai); weighted F1 99.77%; 1 seed
+Bảng 5,CIC-IDS2017,SICNN*,Accuracy,98.63%,99.50%,,+0.87 điểm %,Khớp (≤2 điểm %),toàn bộ test (565.576 luồng),* tự cài lại theo mô tả (không có code công khai); weighted F1 99.51%; 1 seed
+Bảng 5,CIC-IDS2017,CL-SKD*,Accuracy,99.33%,99.76%,,+0.43 điểm %,Khớp (≤2 điểm %),toàn bộ test (565.576 luồng),* tự cài lại theo mô tả (không có code công khai); weighted F1 99.74%; 1 seed
+Bảng 5,CIC-IDS2017,BT-TPF*,Accuracy,99.60%,99.64%,,+0.04 điểm %,Khớp (≤2 điểm %),toàn bộ test (565.576 luồng),* tự cài lại theo mô tả (không có code công khai); weighted F1 99.62%; 1 seed
+Bảng 6,CIC-IDS2017,FC-Net* 5-shot,Accuracy,94.13%,93.90% ± 0.46,,-0.23 điểm %,Khớp (≤2 điểm %),"toàn bộ test, 5 lần rút support","* tự cài lại theo mô tả; 15-way 5-shot, support rút từ train"
+Bảng 6,CIC-IDS2017,FS-IDS* 5-shot,Accuracy,97.51%,95.77% ± 0.41,,-1.74 điểm %,Khớp (≤2 điểm %),"toàn bộ test, 5 lần rút support","* tự cài lại theo mô tả; 15-way 5-shot, support rút từ train"
+Bảng 6,CIC-IDS2017,MAML* 5-shot,Accuracy,92.19%,96.07% ± 0.31,,+3.88 điểm %,Gần (≤5 điểm %),"toàn bộ test, 5 lần rút support","* tự cài lại theo mô tả; 15-way 5-shot, support rút từ train"
+Bảng 6,CIC-IDS2017,BFS-NID* 5-shot,Accuracy,93.17%,75.27% ± 5.41,,-17.90 điểm %,Lệch lớn (>15 điểm %),"toàn bộ test, 5 lần rút support","* tự cài lại theo mô tả; 15-way 5-shot, support rút từ train"
+Bảng 9,CIC-IDS2017,"LLM, không RAG (prompt có danh sách nhãn)",Accuracy,26.83%,1.60%,1.60%,-25.23 điểm %,Lệch lớn (>15 điểm %),2.000 luồng,
+Bảng 9,CIC-IDS2017,"RAG + bge-large-en-v1.5, 5-shot",Accuracy,82.52%,74.70%,75.45%,-7.82 điểm %,Lệch vừa (≤15 điểm %),2.000 luồng,
+Bảng 9,CIC-IDS2017,"RAG + FE-Net, 5-shot",Accuracy,98.02%,97.00%,99.70%,-1.02 điểm %,Khớp (≤2 điểm %),2.000 luồng,
+Hình 7,CIC-IDS2017,FE-Net v3 (prototype theo episode),Train accuracy đỉnh,97.55%,99.80%,,+2.25 điểm %,Gần (≤5 điểm %),150 epoch,test accuracy (nearest prototype) cuối 99.79%
+Hình 6/7,CIC-IDS2017,FE-Net v1 (đúng mô tả bài: prototype cập nhật mỗi epoch),Test accuracy (min–max qua các epoch),—,18.02–98.02%,,,Không ổn định,65 epoch,không hội tụ; giữ làm bằng chứng
+Đối chứng (không có trong bài),CIC-IDS2017,"FE-Net + 1-NN, không dùng LLM",Accuracy,98.56% (RLFE-IDS 1-shot),99.50%,,,Không so được,565.576 luồng (toàn bộ test),KB tĩnh 100/lớp; detection recall 99.94%
+Đối chứng (không có trong bài),CIC-IDS2017,"FE-Net + 3-NN, không dùng LLM",Accuracy,98.45% (RLFE-IDS 3-shot),99.60%,,,Không so được,565.576 luồng (toàn bộ test),KB tĩnh 100/lớp; detection recall 99.95%
+Đối chứng (không có trong bài),CIC-IDS2017,"FE-Net + 5-NN, không dùng LLM",Accuracy,98.02% (RLFE-IDS 5-shot),99.62%,,,Không so được,565.576 luồng (toàn bộ test),KB tĩnh 100/lớp; detection recall 99.95%
+Đối chứng (không có trong bài),CSE-CIC-IDS2018,"FE-Net + 1-NN, không dùng LLM",Accuracy,93.68% (RLFE-IDS 1-shot),96.12%,,,Không so được,63.193.849 luồng (toàn bộ test),KB tĩnh 100/lớp; detection recall 99.89%
+Đối chứng (không có trong bài),CSE-CIC-IDS2018,"FE-Net + 3-NN, không dùng LLM",Accuracy,93.25% (RLFE-IDS 3-shot),92.35%,,,Không so được,63.193.849 luồng (toàn bộ test),KB tĩnh 100/lớp; detection recall 99.88%
+Đối chứng (không có trong bài),CSE-CIC-IDS2018,"FE-Net + 5-NN, không dùng LLM",Accuracy,92.42% (RLFE-IDS 5-shot),90.53%,,,Không so được,63.193.849 luồng (toàn bộ test),KB tĩnh 100/lớp; detection recall 99.89%
+Đối chứng (không có trong bài),CICIoT2023,"FE-Net + 1-NN, không dùng LLM",Accuracy,98.59% (RLFE-IDS 1-shot),67.92%,,,Không so được,46.772.260 luồng (toàn bộ test),KB tĩnh 100/lớp; detection recall 99.83%
+Đối chứng (không có trong bài),CICIoT2023,"FE-Net + 3-NN, không dùng LLM",Accuracy,98.69% (RLFE-IDS 3-shot),68.44%,,,Không so được,46.772.260 luồng (toàn bộ test),KB tĩnh 100/lớp; detection recall 99.59%
+Đối chứng (không có trong bài),CICIoT2023,"FE-Net + 5-NN, không dùng LLM",Accuracy,98.81% (RLFE-IDS 5-shot),68.54%,,,Không so được,46.772.260 luồng (toàn bộ test),KB tĩnh 100/lớp; detection recall 99.59%

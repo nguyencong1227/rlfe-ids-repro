@@ -1,0 +1,24 @@
+# Môi trường conda tham khảo (đã dùng: Python 3.11.17, aarch64, CUDA 13). Cài torch theo CUDA của máy bạn.
+name: rlfe-ids
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - pip
+  - pip:
+      - numpy==1.26.4
+      - pandas==3.0.1
+      - scikit-learn==1.2.2
+      - scipy==1.17.1
+      - PyYAML==6.0.3
+      - requests==2.34.2
+      - transformers==4.40.2
+      - peft==0.11.1
+      - accelerate==0.30.1
+      - sentence-transformers==2.7.0
+      - sentencepiece==0.2.2
+      - tokenizers==0.19.1
+      - safetensors==0.8.0
+      - protobuf==7.36.2
+      - pytest
+      - -e .

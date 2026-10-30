@@ -1,0 +1,79 @@
+# Bảng 5: baseline giám sát (CIC-IDS2017 80/20, toàn bộ test) + LLM-IDS (LoRA ChatGLM3-6B).
+# Mô hình * (dstids, sicnn, clskd, bttpf) là tự cài lại theo mô tả. LLM-IDS: train trên mẫu con của 80% train, test 10.000 luồng.
+runs:
+- name: rf
+  command: baseline-sup
+  args:
+    model: rf
+    ds: cic17o
+    threads: 6
+- name: svm
+  command: baseline-sup
+  args:
+    model: svm
+    ds: cic17o
+    threads: 6
+- name: dstids
+  command: baseline-sup
+  args:
+    model: dstids
+    ds: cic17o
+    threads: 6
+- name: sicnn
+  command: baseline-sup
+  args:
+    model: sicnn
+    ds: cic17o
+    threads: 6
+- name: clskd
+  command: baseline-sup
+  args:
+    model: clskd
+    ds: cic17o
+    threads: 6
+- name: bttpf
+  command: baseline-sup
+  args:
+    model: bttpf
+    ds: cic17o
+    threads: 6
+- name: llmids_10k_train
+  command: llmids
+  args:
+    _pos: train
+    ds: cic17o
+    n_train: 10000
+    bs: 1
+    accum: 16
+    mem_frac: 0.16
+- name: llmids_10k_test
+  command: llmids
+  args:
+    _pos: test
+    ds: cic17o
+    n_test: 10000
+    mem_frac: 0.16
+- name: llmids_100k_train
+  command: llmids
+  args:
+    _pos: train
+    ds: cic17o
+    tag: _100k
+    n_train: 100000
+    bs: 1
+    accum: 16
+    mem_frac: 0.16
+    max_hours: 23
+- name: llmids_100k_test
+  command: llmids
+  args:
+    _pos: test
+    ds: cic17o
+    tag: _100k
+    n_test: 10000
+    mem_frac: 0.16
+- name: t5_eval_hypotheses
+  command: baseline-extra
+  args:
+    part: t5
+    threads: 6

@@ -1,0 +1,25 @@
+# Bảng 9: ablation (CIC-IDS2017, 2.000 luồng). k=0: LLM không RAG (prompt có danh sách nhãn để phân tích được câu trả lời).
+defaults:
+  command: rag
+  args:
+    protocol: prefix
+    ds: cic17o
+    n: 2000
+    server: http://127.0.0.1:8090
+runs:
+- name: no_rag
+  args:
+    k: 0
+    embed: none
+    update: 0
+    norag: list
+    tag: abl_cic17o_norag
+- name: rag_bge_k5
+  args:
+    k: 5
+    embed: bge
+    tag: abl_cic17o_k5_bge
+- name: rag_fenet_k5
+  args:
+    k: 5
+    embed: fenet

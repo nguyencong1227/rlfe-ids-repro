@@ -1,0 +1,694 @@
+# Thí nghiệm giả thuyết trên tập 500 luồng phân tầng (sel500.npy, seed 0) — LỰA CHỌN của nhóm tái hiện để chạy nhanh,
+# KHÔNG phải protocol của bài. Mỗi run tương ứng một file runs/rag500/<tag>.jsonl; tham số lấy đúng từ <tag>.done.json của lần chạy.
+# engine=knn: không gọi LLM (đối chứng). Đánh giá: rlfe-ids evaluate-subset "runs/rag500/*.jsonl" --out runs/rag500/summary500.json
+defaults:
+  command: rag
+  args:
+    protocol: subset
+    sel: sel500
+    bs: 8
+    server: http://127.0.0.1:8094
+runs:
+- name: c17_k0_gram
+  args:
+    ds: cic17o
+    k: 0
+    grammar: all
+    norag: paper
+    tag: c17_k0_gram
+- name: c17_k0_list
+  args:
+    ds: cic17o
+    k: 0
+    tag: c17_k0_list
+- name: c17_k0_paper
+  args:
+    ds: cic17o
+    k: 0
+    max_new: 96
+    norag: paper
+    tag: c17_k0_paper
+- name: c17_k1_gram
+  args:
+    ds: cic17o
+    k: 1
+    grammar: all
+    tag: c17_k1_gram
+- name: c17_k1_paper
+  args:
+    ds: cic17o
+    k: 1
+    tag: c17_k1_paper
+- name: c17_k1_sys
+  args:
+    ds: cic17o
+    k: 1
+    prompt: sys
+    tag: c17_k1_sys
+- name: c17_k1_sysgram
+  args:
+    ds: cic17o
+    k: 1
+    prompt: sys
+    grammar: all
+    tag: c17_k1_sysgram
+  note: không chạy trong lần tái hiện (bị bỏ qua); tham số suy từ tên
+- name: c17_k3_paper
+  args:
+    ds: cic17o
+    k: 3
+    tag: c17_k3_paper
+- name: c17_k5_bge_full
+  args:
+    ds: cic17o
+    embed: bge
+    tag: c17_k5_bge_full
+- name: c17_k5_bge_nonzero
+  args:
+    ds: cic17o
+    embed: bge
+    bgetext: nonzero
+    tag: c17_k5_bge_nonzero
+- name: c17_k5_bge_values
+  args:
+    ds: cic17o
+    embed: bge
+    bgetext: values
+    tag: c17_k5_bge_values
+  note: không chạy trong lần tái hiện (bị bỏ qua); tham số suy từ tên
+- name: c17_k5_gram
+  args:
+    ds: cic17o
+    grammar: all
+    tag: c17_k5_gram
+- name: c17_k5_mahal_diag
+  args:
+    ds: cic17o
+    dist: mahal
+    cov: diag
+    tag: c17_k5_mahal_diag
+- name: c17_k5_mahal_kb
+  args:
+    ds: cic17o
+    dist: mahal
+    tag: c17_k5_mahal_kb
+- name: c17_k5_mahal_train
+  args:
+    ds: cic17o
+    dist: mahal
+    cov: train
+    tag: c17_k5_mahal_train
+- name: c17_k5_paper
+  args:
+    ds: cic17o
+    tag: c17_k5_paper
+- name: c17_k5_sys
+  args:
+    ds: cic17o
+    prompt: sys
+    tag: c17_k5_sys
+  note: không chạy trong lần tái hiện (bị bỏ qua); tham số suy từ tên
+- name: cic17o_k1_base_knn
+  args:
+    ds: cic17o
+    k: 1
+    engine: knn
+    device: cpu
+    tag: cic17o_k1_base_knn
+- name: cic17o_k1_u0_knn
+  args:
+    ds: cic17o
+    k: 1
+    update: 0
+    engine: knn
+    device: cpu
+    tag: cic17o_k1_u0_knn
+- name: cic17o_k1_u2_knn
+  args:
+    ds: cic17o
+    k: 1
+    update: 2
+    engine: knn
+    device: cpu
+    tag: cic17o_k1_u2_knn
+- name: cic17o_k5_base_knn
+  args:
+    ds: cic17o
+    engine: knn
+    device: cpu
+    tag: cic17o_k5_base_knn
+- name: cic17o_k5_u0_knn
+  args:
+    ds: cic17o
+    update: 0
+    engine: knn
+    device: cpu
+    tag: cic17o_k5_u0_knn
+- name: cic17o_k5_u2_knn
+  args:
+    ds: cic17o
+    update: 2
+    engine: knn
+    device: cpu
+    tag: cic17o_k5_u2_knn
+- name: ciot23_k1_base_knn
+  args:
+    ds: ciot23
+    k: 1
+    engine: knn
+    device: cpu
+    tag: ciot23_k1_base_knn
+- name: ciot23_k1_g8_knn
+  args:
+    ds: ciot23
+    k: 1
+    labelmap: g8
+    engine: knn
+    device: cpu
+    tag: ciot23_k1_g8_knn
+- name: ciot23_k1_kb1000_knn
+  args:
+    ds: ciot23
+    k: 1
+    kbn: 1000
+    engine: knn
+    device: cpu
+    tag: ciot23_k1_kb1000_knn
+- name: ciot23_k1_kb500_knn
+  args:
+    ds: ciot23
+    k: 1
+    kbn: 500
+    engine: knn
+    device: cpu
+    tag: ciot23_k1_kb500_knn
+- name: ciot23_k1_norm_knn
+  args:
+    ds: ciot23
+    k: 1
+    norm: target
+    engine: knn
+    device: cpu
+    tag: ciot23_k1_norm_knn
+- name: ciot23_k1_raw_knn
+  args:
+    ds: ciot23
+    k: 1
+    embed: raw
+    engine: knn
+    device: cpu
+    tag: ciot23_k1_raw_knn
+- name: ciot23_k1_u0_knn
+  args:
+    ds: ciot23
+    k: 1
+    update: 0
+    engine: knn
+    device: cpu
+    tag: ciot23_k1_u0_knn
+- name: ciot23_k1_u2_knn
+  args:
+    ds: ciot23
+    k: 1
+    update: 2
+    engine: knn
+    device: cpu
+    tag: ciot23_k1_u2_knn
+- name: ciot23_k5_base_knn
+  args:
+    ds: ciot23
+    engine: knn
+    device: cpu
+    tag: ciot23_k5_base_knn
+- name: ciot23_k5_g8_knn
+  args:
+    ds: ciot23
+    labelmap: g8
+    engine: knn
+    device: cpu
+    tag: ciot23_k5_g8_knn
+- name: ciot23_k5_kb1000_knn
+  args:
+    ds: ciot23
+    kbn: 1000
+    engine: knn
+    device: cpu
+    tag: ciot23_k5_kb1000_knn
+- name: ciot23_k5_kb5000_knn
+  args:
+    ds: ciot23
+    kbn: 5000
+    engine: knn
+    device: cpu
+    tag: ciot23_k5_kb5000_knn
+- name: ciot23_k5_kb500_knn
+  args:
+    ds: ciot23
+    kbn: 500
+    engine: knn
+    device: cpu
+    tag: ciot23_k5_kb500_knn
+- name: ciot23_k5_norm_knn
+  args:
+    ds: ciot23
+    norm: target
+    engine: knn
+    device: cpu
+    tag: ciot23_k5_norm_knn
+- name: ciot23_k5_raw_knn
+  args:
+    ds: ciot23
+    embed: raw
+    engine: knn
+    device: cpu
+    tag: ciot23_k5_raw_knn
+- name: ciot23_k5_rawkb5000_knn
+  args:
+    ds: ciot23
+    embed: raw
+    kbn: 5000
+    engine: knn
+    device: cpu
+    tag: ciot23_k5_rawkb5000_knn
+- name: ciot23_k5_u0_knn
+  args:
+    ds: ciot23
+    update: 0
+    engine: knn
+    device: cpu
+    tag: ciot23_k5_u0_knn
+- name: ciot23_k5_u2_knn
+  args:
+    ds: ciot23
+    update: 2
+    engine: knn
+    device: cpu
+    tag: ciot23_k5_u2_knn
+- name: ciot_k1_paper
+  args:
+    ds: ciot23
+    k: 1
+    tag: ciot_k1_paper
+- name: ciot_k5_g8
+  args:
+    ds: ciot23
+    labelmap: g8
+    tag: ciot_k5_g8
+- name: ciot_k5_gram
+  args:
+    ds: ciot23
+    grammar: all
+    tag: ciot_k5_gram
+  note: không chạy trong lần tái hiện (bị bỏ qua); tham số suy từ tên
+- name: ciot_k5_kb1000
+  args:
+    ds: ciot23
+    kbn: 1000
+    tag: ciot_k5_kb1000
+- name: ciot_k5_paper
+  args:
+    ds: ciot23
+    tag: ciot_k5_paper
+- name: ciot_k5_u2
+  args:
+    ds: ciot23
+    update: 2
+    tag: ciot_k5_u2
+- name: cse18_k1_align_knn
+  args:
+    ds: cse18
+    k: 1
+    align: 1
+    engine: knn
+    device: cpu
+    tag: cse18_k1_align_knn
+- name: cse18_k1_alignnorm_knn
+  args:
+    ds: cse18
+    k: 1
+    align: 1
+    norm: target
+    engine: knn
+    device: cpu
+    tag: cse18_k1_alignnorm_knn
+- name: cse18_k1_base_knn
+  args:
+    ds: cse18
+    k: 1
+    engine: knn
+    device: cpu
+    tag: cse18_k1_base_knn
+- name: cse18_k1_gram
+  args:
+    ds: cse18
+    k: 1
+    grammar: all
+    tag: cse18_k1_gram
+- name: cse18_k1_kb1000
+  args:
+    ds: cse18
+    k: 1
+    kbn: 1000
+    tag: cse18_k1_kb1000
+- name: cse18_k1_kb1000_knn
+  args:
+    ds: cse18
+    k: 1
+    kbn: 1000
+    engine: knn
+    device: cpu
+    tag: cse18_k1_kb1000_knn
+- name: cse18_k1_kb500_knn
+  args:
+    ds: cse18
+    k: 1
+    kbn: 500
+    engine: knn
+    device: cpu
+    tag: cse18_k1_kb500_knn
+- name: cse18_k1_norm_knn
+  args:
+    ds: cse18
+    k: 1
+    norm: target
+    engine: knn
+    device: cpu
+    tag: cse18_k1_norm_knn
+- name: cse18_k1_paper
+  args:
+    ds: cse18
+    k: 1
+    tag: cse18_k1_paper
+- name: cse18_k1_sys
+  args:
+    ds: cse18
+    k: 1
+    prompt: sys
+    tag: cse18_k1_sys
+  note: không chạy trong lần tái hiện (bị bỏ qua); tham số suy từ tên
+- name: cse18_k1_u0_knn
+  args:
+    ds: cse18
+    k: 1
+    update: 0
+    engine: knn
+    device: cpu
+    tag: cse18_k1_u0_knn
+- name: cse18_k1_u2
+  args:
+    ds: cse18
+    k: 1
+    update: 2
+    tag: cse18_k1_u2
+- name: cse18_k1_u2_knn
+  args:
+    ds: cse18
+    k: 1
+    update: 2
+    engine: knn
+    device: cpu
+    tag: cse18_k1_u2_knn
+- name: cse18_k3_paper
+  args:
+    ds: cse18
+    k: 3
+    tag: cse18_k3_paper
+- name: cse18_k5_align
+  args:
+    ds: cse18
+    align: 1
+    tag: cse18_k5_align
+- name: cse18_k5_align_knn
+  args:
+    ds: cse18
+    align: 1
+    engine: knn
+    device: cpu
+    tag: cse18_k5_align_knn
+- name: cse18_k5_alignkb1000u2_knn
+  args:
+    ds: cse18
+    update: 2
+    kbn: 1000
+    align: 1
+    engine: knn
+    device: cpu
+    tag: cse18_k5_alignkb1000u2_knn
+- name: cse18_k5_alignnorm_knn
+  args:
+    ds: cse18
+    align: 1
+    norm: target
+    engine: knn
+    device: cpu
+    tag: cse18_k5_alignnorm_knn
+- name: cse18_k5_base_knn
+  args:
+    ds: cse18
+    engine: knn
+    device: cpu
+    tag: cse18_k5_base_knn
+- name: cse18_k5_gram
+  args:
+    ds: cse18
+    grammar: all
+    tag: cse18_k5_gram
+- name: cse18_k5_kb1000
+  args:
+    ds: cse18
+    kbn: 1000
+    tag: cse18_k5_kb1000
+- name: cse18_k5_kb1000_knn
+  args:
+    ds: cse18
+    kbn: 1000
+    engine: knn
+    device: cpu
+    tag: cse18_k5_kb1000_knn
+- name: cse18_k5_kb1000_u2_gram
+  args:
+    ds: cse18
+    update: 2
+    grammar: all
+    kbn: 1000
+    tag: cse18_k5_kb1000_u2_gram
+- name: cse18_k5_kb500_knn
+  args:
+    ds: cse18
+    kbn: 500
+    engine: knn
+    device: cpu
+    tag: cse18_k5_kb500_knn
+- name: cse18_k5_norm_knn
+  args:
+    ds: cse18
+    norm: target
+    engine: knn
+    device: cpu
+    tag: cse18_k5_norm_knn
+- name: cse18_k5_paper
+  args:
+    ds: cse18
+    tag: cse18_k5_paper
+- name: cse18_k5_raw_knn
+  args:
+    ds: cse18
+    embed: raw
+    engine: knn
+    device: cpu
+    tag: cse18_k5_raw_knn
+- name: cse18_k5_u0_knn
+  args:
+    ds: cse18
+    update: 0
+    engine: knn
+    device: cpu
+    tag: cse18_k5_u0_knn
+- name: cse18_k5_u2
+  args:
+    ds: cse18
+    update: 2
+    tag: cse18_k5_u2
+- name: cse18_k5_u2_knn
+  args:
+    ds: cse18
+    update: 2
+    engine: knn
+    device: cpu
+    tag: cse18_k5_u2_knn
+- name: cse18o_k1_align_knn
+  args:
+    ds: cse18o
+    k: 1
+    align: 1
+    engine: knn
+    device: cpu
+    tag: cse18o_k1_align_knn
+- name: cse18o_k1_alignkb1000_knn
+  args:
+    ds: cse18o
+    k: 1
+    kbn: 1000
+    align: 1
+    engine: knn
+    device: cpu
+    tag: cse18o_k1_alignkb1000_knn
+- name: cse18o_k1_alignnorm_knn
+  args:
+    ds: cse18o
+    k: 1
+    align: 1
+    norm: target
+    engine: knn
+    device: cpu
+    tag: cse18o_k1_alignnorm_knn
+- name: cse18o_k1_base_knn
+  args:
+    ds: cse18o
+    k: 1
+    engine: knn
+    device: cpu
+    tag: cse18o_k1_base_knn
+- name: cse18o_k1_gram
+  args:
+    ds: cse18o
+    k: 1
+    grammar: all
+    tag: cse18o_k1_gram
+  note: không chạy trong lần tái hiện (bị bỏ qua); tham số suy từ tên
+- name: cse18o_k1_kb1000_knn
+  args:
+    ds: cse18o
+    k: 1
+    kbn: 1000
+    engine: knn
+    device: cpu
+    tag: cse18o_k1_kb1000_knn
+- name: cse18o_k1_kb500_knn
+  args:
+    ds: cse18o
+    k: 1
+    kbn: 500
+    engine: knn
+    device: cpu
+    tag: cse18o_k1_kb500_knn
+- name: cse18o_k1_norm_knn
+  args:
+    ds: cse18o
+    k: 1
+    norm: target
+    engine: knn
+    device: cpu
+    tag: cse18o_k1_norm_knn
+- name: cse18o_k1_paper
+  args:
+    ds: cse18o
+    k: 1
+    tag: cse18o_k1_paper
+- name: cse18o_k1_u0_knn
+  args:
+    ds: cse18o
+    k: 1
+    update: 0
+    engine: knn
+    device: cpu
+    tag: cse18o_k1_u0_knn
+- name: cse18o_k1_u2_knn
+  args:
+    ds: cse18o
+    k: 1
+    update: 2
+    engine: knn
+    device: cpu
+    tag: cse18o_k1_u2_knn
+- name: cse18o_k3_paper
+  args:
+    ds: cse18o
+    k: 3
+    tag: cse18o_k3_paper
+  note: không chạy trong lần tái hiện (bị bỏ qua); tham số suy từ tên
+- name: cse18o_k5_align_knn
+  args:
+    ds: cse18o
+    align: 1
+    engine: knn
+    device: cpu
+    tag: cse18o_k5_align_knn
+- name: cse18o_k5_alignkb1000_knn
+  args:
+    ds: cse18o
+    kbn: 1000
+    align: 1
+    engine: knn
+    device: cpu
+    tag: cse18o_k5_alignkb1000_knn
+- name: cse18o_k5_alignnorm_knn
+  args:
+    ds: cse18o
+    align: 1
+    norm: target
+    engine: knn
+    device: cpu
+    tag: cse18o_k5_alignnorm_knn
+- name: cse18o_k5_base_knn
+  args:
+    ds: cse18o
+    engine: knn
+    device: cpu
+    tag: cse18o_k5_base_knn
+- name: cse18o_k5_kb1000
+  args:
+    ds: cse18o
+    kbn: 1000
+    tag: cse18o_k5_kb1000
+- name: cse18o_k5_kb1000_knn
+  args:
+    ds: cse18o
+    kbn: 1000
+    engine: knn
+    device: cpu
+    tag: cse18o_k5_kb1000_knn
+- name: cse18o_k5_kb500_knn
+  args:
+    ds: cse18o
+    kbn: 500
+    engine: knn
+    device: cpu
+    tag: cse18o_k5_kb500_knn
+- name: cse18o_k5_norm_knn
+  args:
+    ds: cse18o
+    norm: target
+    engine: knn
+    device: cpu
+    tag: cse18o_k5_norm_knn
+- name: cse18o_k5_paper
+  args:
+    ds: cse18o
+    tag: cse18o_k5_paper
+- name: cse18o_k5_raw_knn
+  args:
+    ds: cse18o
+    embed: raw
+    engine: knn
+    device: cpu
+    tag: cse18o_k5_raw_knn
+- name: cse18o_k5_u0_knn
+  args:
+    ds: cse18o
+    update: 0
+    engine: knn
+    device: cpu
+    tag: cse18o_k5_u0_knn
+- name: cse18o_k5_u2
+  args:
+    ds: cse18o
+    update: 2
+    tag: cse18o_k5_u2
+- name: cse18o_k5_u2_knn
+  args:
+    ds: cse18o
+    update: 2
+    engine: knn
+    device: cpu
+    tag: cse18o_k5_u2_knn

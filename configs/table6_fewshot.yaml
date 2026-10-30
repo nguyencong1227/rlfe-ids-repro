@@ -1,0 +1,36 @@
+# Bảng 6: baseline few-shot 5-shot (tự cài lại), 15-way, toàn bộ 20% test, 5 lần rút support
+runs:
+- name: fcnet
+  command: baseline-fs
+  args:
+    model: fcnet
+    ds: cic17o
+    episodes: 10000
+    threads: 6
+- name: fsids
+  command: baseline-fs
+  args:
+    model: fsids
+    ds: cic17o
+    episodes: 10000
+    threads: 6
+- name: maml
+  command: baseline-fs
+  args:
+    model: maml
+    ds: cic17o
+    episodes: 10000
+    threads: 6
+- name: bfsnid
+  command: baseline-fs
+  args:
+    model: bfsnid
+    ds: cic17o
+    episodes: 10000
+    threads: 6
+- name: bfsnid_v2
+  command: baseline-extra
+  args:
+    part: bfs
+    threads: 6
+    steps: 3000

@@ -1,0 +1,19 @@
+# Phân tích bổ sung (không có trong bài): thêm câu "Answer with one label from the samples only." vào prompt Bảng 2
+defaults:
+  command: rag
+  args:
+    protocol: prefix
+    ds: cic17o
+    n: 2000
+    prompt: strict
+    server: http://127.0.0.1:8090
+runs:
+- name: strict_k1
+  args:
+    k: 1
+- name: strict_k3
+  args:
+    k: 3
+- name: strict_k5
+  args:
+    k: 5

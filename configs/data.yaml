@@ -1,0 +1,38 @@
+# Nguồn dữ liệu thô cho `rlfe-ids prepare --ds <tên>`; đường dẫn tương đối theo biến môi trường RLFE_RAW_DIR
+# (hoặc dùng ${BIEN} / đường dẫn tuyệt đối). Xem docs/du_lieu.md để biết nơi tải từng bộ.
+datasets:
+  cic17o:
+    description: CIC-IDS2017 bản gốc (MachineLearningCSV, UNB) — dữ liệu chính
+    format: csv
+    files:
+    - CICIDS2017_original_MachineLearningCSV/**/*.csv
+  cic17:
+    description: CIC-IDS2017 improved (Distrinet) — chỉ dùng đối chiếu
+    format: csv
+    files:
+    - CICIDS2017_improved/monday.csv
+    - CICIDS2017_improved/tuesday.csv
+    - CICIDS2017_improved/wednesday.csv
+    - CICIDS2017_improved/thursday.csv
+    - CICIDS2017_improved/friday.csv
+  cse18:
+    description: CSE-CIC-IDS2018 improved (Distrinet, 13 lớp sau gộp)
+    format: csv
+    files:
+    - CSECICIDS2018_improved/*.csv
+  cse18o:
+    description: CSE-CIC-IDS2018 bản gốc (Processed ML, AWS S3 công khai)
+    format: csv_str
+    files:
+    - CSE-CIC-IDS2018_original_ProcessedML/*.csv
+  ciot23:
+    description: CICIoT2023 (34 lớp, 39 đặc trưng) gộp thành một file parquet, cột nhãn fine_class
+    format: parquet
+    files:
+    - CIC_IOT_Dataset2023/rows.parquet
+    label_col: fine_class
+  ddos19:
+    description: 'CIC-DDoS2019 (chưa chạy: chưa có dữ liệu)'
+    format: csv
+    files:
+    - CIC-DDoS2019/**/*.csv

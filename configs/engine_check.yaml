@@ -1,0 +1,20 @@
+# Kiểm tra tương đương engine: llama.cpp q8_0 vs HF transformers bf16 (1-shot, KB tĩnh, 300 luồng CIC-IDS2017)
+defaults:
+  command: rag
+  args:
+    protocol: prefix
+    ds: cic17o
+    k: 1
+    n: 300
+    update: 0
+    bs: 4
+runs:
+- name: llamacpp_q8
+  args:
+    engine: llamacpp
+    tag: chk_llama_q8_k1
+    server: http://127.0.0.1:8093
+- name: hf_bf16
+  args:
+    engine: hf
+    tag: chk_hf_bf16_k1

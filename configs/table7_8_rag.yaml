@@ -1,0 +1,75 @@
+# Bảng 7/8: RLFE-IDS 1/3/5-shot (accuracy / recall). Protocol prefix: n luồng đầu của hoán vị cố định test_perm.npy.
+# Cùng tag (ví dụ cic17o_k1_fenet_euclid_u1) được dùng chung cho 2.000 luồng và toàn bộ test: chạy n lớn hơn sẽ resume tiếp file jsonl.
+# Cần llama-server ChatGLM3-6B q8_0 đang chạy (scripts/serve_llm.sh).
+defaults:
+  command: rag
+  args:
+    protocol: prefix
+    embed: fenet
+    dist: euclid
+    update: 1
+    prompt: paper
+    engine: llamacpp
+    bs: 8
+    server: http://127.0.0.1:8090
+runs:
+- name: cic17o_k1_2000
+  args:
+    ds: cic17o
+    k: 1
+    n: 2000
+- name: cic17o_k3_2000
+  args:
+    ds: cic17o
+    k: 3
+    n: 2000
+- name: cic17o_k5_2000
+  args:
+    ds: cic17o
+    k: 5
+    n: 2000
+- name: cse18_k1_10000
+  args:
+    ds: cse18
+    k: 1
+    n: 10000
+- name: cse18_k3_10000
+  args:
+    ds: cse18
+    k: 3
+    n: 10000
+- name: cse18_k5_10000
+  args:
+    ds: cse18
+    k: 5
+    n: 10000
+- name: ciot23_k1_10000
+  args:
+    ds: ciot23
+    k: 1
+    n: 10000
+- name: ciot23_k3_10000
+  args:
+    ds: ciot23
+    k: 3
+    n: 10000
+- name: ciot23_k5_10000
+  args:
+    ds: ciot23
+    k: 5
+    n: 10000
+- name: cic17o_k1_full
+  args:
+    ds: cic17o
+    k: 1
+    n: 565576
+- name: cic17o_k3_full
+  args:
+    ds: cic17o
+    k: 3
+    n: 565576
+- name: cic17o_k5_full
+  args:
+    ds: cic17o
+    k: 5
+    n: 565576
